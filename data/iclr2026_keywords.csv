@@ -1,0 +1,301 @@
+keyword,count,pct_of_papers
+large language models,423,7.9
+reinforcement learning,408,7.62
+large language model,204,3.81
+llm,201,3.75
+diffusion models,163,3.04
+benchmark,160,2.99
+reasoning,153,2.86
+representation learning,105,1.96
+interpretability,99,1.85
+llms,93,1.74
+generative models,86,1.61
+flow matching,83,1.55
+diffusion model,81,1.51
+video generation,62,1.16
+deep learning,61,1.14
+evaluation,54,1.01
+continual learning,53,0.99
+multimodal large language models,53,0.99
+vision-language models,52,0.97
+diffusion,51,0.95
+generalization,51,0.95
+agent,50,0.93
+language models,50,0.93
+safety,48,0.9
+image generation,48,0.9
+transformers,47,0.88
+alignment,47,0.88
+in-context learning,46,0.86
+mechanistic interpretability,44,0.82
+transformer,43,0.8
+multimodal learning,42,0.78
+graph neural networks,41,0.77
+quantization,41,0.77
+federated learning,41,0.77
+robustness,41,0.77
+uncertainty quantification,41,0.77
+optimization,40,0.75
+llm reasoning,39,0.73
+ai safety,39,0.73
+computer vision,37,0.69
+efficiency,37,0.69
+foundation models,37,0.69
+robotics,36,0.67
+knowledge distillation,36,0.67
+code generation,34,0.63
+self-supervised learning,34,0.63
+contrastive learning,33,0.62
+multimodal large language model,33,0.62
+machine learning,33,0.62
+rl,32,0.6
+dataset,31,0.58
+imitation learning,31,0.58
+test-time scaling,31,0.58
+autonomous driving,30,0.56
+image editing,30,0.56
+pretraining,29,0.54
+vision language models,28,0.52
+fine-tuning,28,0.52
+generative model,28,0.52
+3d gaussian splatting,27,0.5
+privacy,26,0.49
+optimal transport,26,0.49
+llm agent,26,0.49
+agents,25,0.47
+differential privacy,25,0.47
+time series,25,0.47
+generative modeling,25,0.47
+multimodal,25,0.47
+time series forecasting,25,0.47
+multimodal reasoning,25,0.47
+machine unlearning,25,0.47
+spatial reasoning,24,0.45
+causal inference,24,0.45
+llm agents,24,0.45
+chain-of-thought,24,0.45
+benchmarking,24,0.45
+3d reconstruction,23,0.43
+offline reinforcement learning,23,0.43
+ai for science,23,0.43
+scaling laws,23,0.43
+explainability,23,0.43
+conformal prediction,22,0.41
+speculative decoding,22,0.41
+synthetic data,22,0.41
+attention,22,0.41
+mixture of experts,22,0.41
+safety alignment,22,0.41
+calibration,22,0.41
+model compression,22,0.41
+video understanding,22,0.41
+mllm,22,0.41
+grpo,21,0.39
+vision language model,21,0.39
+language model,21,0.39
+post-training,21,0.39
+rlhf,21,0.39
+embodied ai,21,0.39
+discrete diffusion,21,0.39
+novel view synthesis,21,0.39
+exploration,20,0.37
+graph neural network,20,0.37
+neuroscience,20,0.37
+retrieval-augmented generation,20,0.37
+test-time adaptation,20,0.37
+adversarial robustness,20,0.37
+multi-agent system,20,0.37
+text-to-image generation,20,0.37
+diffusion transformer,20,0.37
+vision-language model,20,0.37
+vlm,19,0.35
+mixture-of-experts,19,0.35
+memorization,19,0.35
+world model,19,0.35
+model merging,19,0.35
+deep reinforcement learning,19,0.35
+efficient reasoning,19,0.35
+theory,19,0.35
+clustering,19,0.35
+fairness,19,0.35
+large language models (llms),19,0.35
+sparse attention,19,0.35
+unsupervised learning,18,0.34
+rlvr,18,0.34
+multi-agent systems,18,0.34
+mllms,18,0.34
+rag,18,0.34
+preference optimization,18,0.34
+diffusion language models,18,0.34
+training dynamics,18,0.34
+foundation model,18,0.34
+parameter-efficient fine-tuning,18,0.34
+learning theory,18,0.34
+bayesian optimization,18,0.34
+spiking neural networks,18,0.34
+planning,17,0.32
+robot learning,17,0.32
+lora,17,0.32
+personalization,17,0.32
+sampling,16,0.3
+compression,16,0.3
+3d generation,16,0.3
+inference-time scaling,16,0.3
+online learning,16,0.3
+sparse autoencoders,16,0.3
+multi-agent reinforcement learning,16,0.3
+object detection,16,0.3
+causal discovery,15,0.28
+pre-training,15,0.28
+hallucination,15,0.28
+gaussian splatting,15,0.28
+neural networks,15,0.28
+deep research,15,0.28
+supervised fine-tuning,15,0.28
+mathematical reasoning,15,0.28
+model editing,15,0.28
+uncertainty estimation,15,0.28
+robotic manipulation,15,0.28
+transfer learning,15,0.28
+data synthesis,15,0.28
+multi-task learning,14,0.26
+information theory,14,0.26
+llm-as-a-judge,14,0.26
+preference alignment,14,0.26
+offline rl,14,0.26
+classification,14,0.26
+variational inference,14,0.26
+meta-learning,14,0.26
+combinatorial optimization,14,0.26
+inverse problems,14,0.26
+data selection,14,0.26
+implicit bias,14,0.26
+llm evaluation,13,0.24
+image restoration,13,0.24
+mamba,13,0.24
+memory,13,0.24
+nlp,13,0.24
+geometric deep learning,13,0.24
+large reasoning model,13,0.24
+large vision-language models,13,0.24
+low-rank adaptation,13,0.24
+clip,13,0.24
+policy optimization,13,0.24
+jailbreak,13,0.24
+long context,13,0.24
+visual reasoning,13,0.24
+inference,12,0.22
+generation,12,0.22
+multilingual,12,0.22
+world models,12,0.22
+unlearning,12,0.22
+adversarial attacks,12,0.22
+large reasoning models,12,0.22
+neural tangent kernel,12,0.22
+training-free,12,0.22
+knowledge editing,12,0.22
+dynamical systems,12,0.22
+anomaly detection,12,0.22
+uncertainty,12,0.22
+vlms,12,0.22
+pruning,12,0.22
+question answering,12,0.22
+explainable ai,12,0.22
+stochastic optimization,12,0.22
+kv cache,12,0.22
+vision-language-action models,12,0.22
+sample complexity,12,0.22
+reinforcement learning with verifiable rewards,12,0.22
+diffusion language model,11,0.21
+test-time training,11,0.21
+finetuning,11,0.21
+information retrieval,11,0.21
+efficient training,11,0.21
+sparsity,11,0.21
+equivariance,11,0.21
+deep learning theory,11,0.21
+regularization,11,0.21
+computational neuroscience,11,0.21
+multi-agent,11,0.21
+domain adaptation,11,0.21
+dataset distillation,11,0.21
+adversarial attack,11,0.21
+steering,11,0.21
+vision-language-action model,11,0.21
+catastrophic forgetting,11,0.21
+hallucination detection,11,0.21
+linear attention,11,0.21
+classifier-free guidance,11,0.21
+3d vision,11,0.21
+benchmarks,10,0.19
+optimal control,10,0.19
+security,10,0.19
+learning dynamics,10,0.19
+causality,10,0.19
+curriculum learning,10,0.19
+tool use,10,0.19
+reward models,10,0.19
+expressivity,10,0.19
+semi-supervised learning,10,0.19
+reward modeling,10,0.19
+neural operator,10,0.19
+adversarial training,10,0.19
+retrieval augmented generation,10,0.19
+efficient inference,10,0.19
+natural language processing,10,0.19
+neural combinatorial optimization,10,0.19
+acceleration,10,0.19
+inference acceleration,10,0.19
+diversity,10,0.19
+distillation,10,0.19
+sim-to-real,10,0.19
+dpo,9,0.17
+eeg,9,0.17
+video editing,9,0.17
+scaling,9,0.17
+partial differential equations,9,0.17
+manifold learning,9,0.17
+video diffusion model,9,0.17
+protein design,9,0.17
+scientific discovery,9,0.17
+direct preference optimization,9,0.17
+spiking neural network,9,0.17
+agentic ai,9,0.17
+llm alignment,9,0.17
+molecular dynamics,9,0.17
+information bottleneck,9,0.17
+visual question answering,9,0.17
+autoformalization,9,0.17
+multi-modal,9,0.17
+attention mechanism,9,0.17
+post training,9,0.17
+identifiability,9,0.17
+data curation,9,0.17
+tokenization,9,0.17
+graph learning,9,0.17
+latent reasoning,9,0.17
+graphs,9,0.17
+diffusion distillation,9,0.17
+moe,9,0.17
+multimodal llm,9,0.17
+sequence modeling,9,0.17
+large multimodal models,9,0.17
+value alignment,8,0.15
+geometry,8,0.15
+prompt optimization,8,0.15
+self-improvement,8,0.15
+controllable generation,8,0.15
+autoregressive models,8,0.15
+chain of thought,8,0.15
+topological data analysis,8,0.15
+multimodal llms,8,0.15
+bayesian inference,8,0.15
+multi-modal learning,8,0.15
+medical imaging,8,0.15
+data augmentation,8,0.15
+domain generalization,8,0.15
+web agent,8,0.15
+motion generation,8,0.15
+time series analysis,8,0.15
+llm safety,8,0.15
+math reasoning,8,0.15
