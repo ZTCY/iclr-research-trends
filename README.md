@@ -1,12 +1,40 @@
 # ICLR 2026 Research Trends
 
+<p align="center">
+  <img src="charts/area_distribution.png" width="60%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Stars-1-black?logo=github&logoColor=white" alt="Stars">
+  <img src="https://img.shields.io/badge/Python-3.11%2B-blue" alt="Python">
+  <img src="https://img.shields.io/badge/License-MIT-orange" alt="License">
+</p>
+
 Keyword frequency and topic trend analysis of **5,356 accepted papers** at ICLR 2026, based on author-supplied keywords and OpenReview primary areas.
 
-📊 **[View Full Report](report.md)** | 📈 **[Interactive Charts](charts/)** | 📋 **[Raw Data](data/)**
+📊 **[View Charts](#charts)** | 📋 **[Data](data/)** | 🔗 **[GitHub](https://github.com/ZTCY/iclr2026-research-trends)**
+
+---
+
+## Charts Overview
+
+<p align="center">
+  <img src="charts/keyword_wordcloud.png" width="60%" />
+</p>
+
+<p align="center"><em>Keyword frequency word cloud</em></p>
 
 ---
 
 ## Quick Takeaways
+
+### Research Trend Groups (Treemap)
+
+<p align="center">
+  <img src="charts/trend_groups.png" width="90%" />
+</p>
+
+Thematic grouping of related keywords into 16 major research tracks. Area size represents total keyword hits within each group.
 
 | Rank | Topic | Keyword Hits | Key Signals |
 |:----:|-------|----------:|------|
@@ -25,13 +53,34 @@ Keyword frequency and topic trend analysis of **5,356 accepted papers** at ICLR 
 
 | Keyword | Enrichment |
 |---------|-----------:|
+| mamba | 6.84x |
 | pre-training | 5.70x |
+| optimal control | 5.70x |
+| expressivity | 5.70x |
 | scaling laws | 4.80x |
 | agents | 4.34x |
 | generative modeling | 4.34x |
 | optimal transport | 4.15x |
 
 → **Methodological depth beats application breadth** with reviewers.
+
+### Oral Enrichment Bubble Chart
+
+<p align="center">
+  <img src="charts/oral_enrichment.png" width="90%" />
+</p>
+
+Keywords plotted by total appearances (y-axis) vs. oral enrichment ratio (x-axis). Bubble size represents frequency. Higher enrichment indicates reviewer preference for oral presentation.
+
+**Key insight:** Keywords in the upper-right quadrant (high frequency + high enrichment) represent both popular and prestigious research directions — scaling laws, agents, and generative modeling stand out.
+
+### Top 25 Keywords
+
+<p align="center">
+  <img src="charts/top25_keywords.png" width="90%" />
+</p>
+
+The most frequent keywords across all 5,356 papers. LLM-related terms dominate, followed by reinforcement learning and diffusion/flow models.
 
 ---
 
@@ -40,21 +89,21 @@ Keyword frequency and topic trend analysis of **5,356 accepted papers** at ICLR 
 ```
 iclr2026-research-trends/
 ├── README.md                  ← You are here
-├── report.md                  ← Full analysis report (tables + commentary)
 ├── LICENSE                    ← MIT
 ├── data/
-│   ├── iclr2026_keywords.csv      ← Keyword frequency table (top 200)
-│   ├── iclr2026_areas.csv         ← Primary area distribution
-│   ├── iclr2026_oral_enrichment.csv ← Oral vs Poster keyword enrichment
-│   └── iclr2026_trend_groups.json ← Thematic group definitions + counts
+│   ├── iclr2026_keywords.csv           ← Keyword frequency table (top 200)
+│   ├── iclr2026_areas.csv              ← Primary area distribution
+│   ├── iclr2026_oral_enrichment.csv    ← Oral vs Poster keyword enrichment
+│   └── iclr2026_trend_groups.json      ← Thematic group definitions + counts
 ├── scripts/
 │   ├── analyze.py             ← Main analysis script (keyword extraction + grouping)
-│   └── visualize.py           ← Generate charts (bar charts + treemap)
+│   └── visualize.py           ← Generate charts (matplotlib + AntV)
 └── charts/
-    ├── top_keywords.png       ← Top 50 keyword bar chart
-    ├── trend_groups.png       ← Thematic group comparison
-    ├── area_distribution.png  ← Primary area pie/bar chart
-    └── oral_enrichment.png    ← Oral enrichment scatter/bar chart
+    ├── top25_keywords.png     ← Top 25 keyword bar chart
+    ├── trend_groups.png       ← Thematic group treemap
+    ├── area_distribution.png  ← Primary area donut chart
+    ├── oral_enrichment.png    ← Oral enrichment bubble chart
+    └── keyword_wordcloud.png  ← Keyword frequency word cloud
 ```
 
 ## Data Source
@@ -66,12 +115,12 @@ iclr2026-research-trends/
 
 ```bash
 # 1. Clone this repo + the data source
-git clone https://github.com/YOUR_USERNAME/iclr2026-research-trends.git
+git clone https://github.com/ZTCY/iclr2026-research-trends.git
 cd iclr2026-research-trends
 git clone --depth 1 https://github.com/DmytroLopushanskyy/iclr2026-affiliations.git _source
 
 # 2. Install dependencies
-pip install pandas matplotlib seaborn
+pip install pandas matplotlib seaborn squarify adjustText wordcloud
 
 # 3. Run analysis
 python scripts/analyze.py
@@ -83,9 +132,9 @@ python scripts/visualize.py
 ## Methodology
 
 1. **Keyword extraction**: Author-supplied keywords from the ICLR 2026 submission form (semicolon-separated), lowercased and stripped.
-2. **Thematic grouping**: Related keywords manually grouped into 17 thematic clusters (e.g., "LLM" merges "large language models", "llm", "llms", etc.).
+2. **Thematic grouping**: Related keywords manually grouped into 16 thematic clusters (e.g., "LLM" merges "large language models", "llm", "llms", etc.).
 3. **Oral enrichment**: For each keyword, computed the ratio of its appearance rate in Oral papers vs. Poster papers. Higher enrichment → reviewers value this direction more.
-4. **Coverage estimation**: Keyword hit count is an upper bound on paper coverage (papers can have multiple keywords in the same group).
+4. **Visualization**: Charts generated using matplotlib (bubble chart) and AntV API (treemap, donut, bar chart, word cloud) for publication-quality output.
 
 ## Citation
 
@@ -94,9 +143,9 @@ If you use this analysis, please cite both this repository and the original data
 ```bibtex
 @misc{iclr2026-research-trends,
   title={ICLR 2026 Research Trends: Keyword Frequency and Topic Analysis},
-  author={YOUR NAME},
+  author={ZTCY},
   year={2026},
-  url={https://github.com/YOUR_USERNAME/iclr2026-research-trends}
+  url={https://github.com/ZTCY/iclr2026-research-trends}
 }
 
 @misc{iclr2026-affiliations,
