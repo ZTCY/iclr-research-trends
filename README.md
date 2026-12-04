@@ -1,10 +1,12 @@
 # ICLR Research Trends
 
+[![ICLR Research Trends, 2024–2027. Open the interactive dashboard.](docs/readme-hero.png)](https://ztcy.github.io/iclr-research-trends/)
+
 Explore what authors study and how research topics change across ICLR editions.
 The dashboard analyzes accepted-paper datasets for **2024–2026** and a versioned
 mirror of the **2027 public submission record**.
 
-[Open the dashboard](https://ztcy.github.io/iclr-research-trends/) · [Compare themes over time](https://ztcy.github.io/iclr-research-trends/#history) · [Browse the data](data/)
+[📊 Open the dashboard](https://ztcy.github.io/iclr-research-trends/) · [📈 Compare themes over time](https://ztcy.github.io/iclr-research-trends/#history) · [📁 Browse the data](https://github.com/ZTCY/iclr-research-trends/tree/main/data)
 
 ## Explore the dashboard
 
