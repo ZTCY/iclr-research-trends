@@ -7,6 +7,8 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: update-iclr2027
@@ -43,3 +45,14 @@ jobs:
           git add data charts site/data README.md
           git commit -m "data: refresh ICLR 2027 trends"
           git push
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload dashboard
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - name: Deploy dashboard
+        uses: actions/deploy-pages@v4
