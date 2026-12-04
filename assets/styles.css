@@ -148,7 +148,17 @@ tbody tr:last-child td { border-bottom: 0; }
 .trend-chart svg { display: block; width: 100%; height: auto; }
 .trend-chart .trend-grid { stroke: var(--line); }
 .trend-chart text { fill: var(--muted); font-family: inherit; }
+.trend-selection {
+  margin: 12px 0 0;
+  padding: 8px 12px;
+  border-inline-start: 4px solid var(--accent);
+  background: var(--accent-soft);
+  font-weight: 600;
+}
+.trend-series { cursor: pointer; }
 .trend-series[aria-hidden="true"] { display: none; }
+.trend-chart svg.has-selection .trend-series[aria-pressed="false"]:not(:focus-visible) { opacity: .3; }
+.trend-series:is([aria-pressed="true"], :focus-visible) polyline { stroke-width: 4.5px; }
 .chart-note { color: var(--muted); font-size: 13px; }
 .chart-scroll-note { display: none; }
 .trend-legend { display: flex; flex-wrap: wrap; gap: 10px 18px; margin-top: 14px; color: var(--muted); font-size: 12px; }
@@ -212,9 +222,11 @@ footer p { margin: 0; }
   .tab { padding-inline: 6px; }
   .table-card { padding: var(--space); }
   .chart-card { padding: 10px; }
+  .trend-selection { min-height: calc(3.1em + 16px); }
   .trend-chart text { font-size: 27px; }
   .trend-chart line, .trend-chart polyline { vector-effect: non-scaling-stroke; }
   .trend-chart polyline { stroke-width: 1.5px; }
+  .trend-series:is([aria-pressed="true"], :focus-visible) polyline { stroke-width: 3px; }
   .section-heading { flex-direction: column; align-items: flex-start; gap: 8px; }
   .caveat { max-width: none; text-align: left; }
 }

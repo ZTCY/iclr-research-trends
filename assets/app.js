@@ -196,6 +196,14 @@ function render2025(year) {
     </tbody>`;
 }
 
+function segmentDistanceSquared(point, [startX, startY], [endX, endY]) {
+  const dx = endX - startX;
+  const dy = endY - startY;
+  const position = ((point.x - startX) * dx + (point.y - startY) * dy) / (dx ** 2 + dy ** 2);
+  const fraction = Math.max(0, Math.min(1, position));
+  return (point.x - (startX + fraction * dx)) ** 2 + (point.y - (startY + fraction * dy)) ** 2;
+}
+
 function renderGlobalTrends(data) {
   document.querySelector("#trend-years").innerHTML = data.years
     .map((year) => metric(
@@ -229,12 +237,15 @@ function renderGlobalTrends(data) {
   const yearLabels = data.years.map((year, index) => `
     <text x="${xPositions[index]}" y="${height - 14}" text-anchor="middle" font-size="14" font-weight="600">${year.year}</text>
   `).join("");
+  const trajectories = selected.map((item) =>
+    data.years.map((year, index) => [xPositions[index], y(item.rates[year.year])])
+  );
   const lines = selected.map((item, index) => {
     const color = colorFor(item);
     const marker = item.styleIndex < colors.length ? "circle" : "rect";
     const values = data.years.map((year) => item.rates[year.year]);
-    const points = values.map((value, yearIndex) => [xPositions[yearIndex], y(value)]);
-    return `<g class="trend-series" id="trend-line-${index}">
+    const points = trajectories[index];
+    return `<g class="trend-series" id="trend-line-${index}" role="button" tabindex="0" aria-label="${escapeHtml(item.label)}" aria-pressed="false">
       <polyline points="${points.slice(0, -1).map((point) => point.join(",")).join(" ")}" fill="none" stroke="${color}" stroke-width="3" stroke-linecap="round" />
       <polyline points="${points.slice(-2).map((point) => point.join(",")).join(" ")}" fill="none" stroke="${color}" stroke-width="3" stroke-dasharray="5 5" />
       ${points.map(([x, y], yearIndex) => {
@@ -244,18 +255,59 @@ function renderGlobalTrends(data) {
     </g>`;
   }).join("");
   document.querySelector("#trend-chart").innerHTML = `
-    <svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="Theme trajectories from ICLR 2024 through ICLR 2027. Exact values follow in the table.">
+    <svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="group" aria-label="Theme trajectories from ICLR 2024 through ICLR 2027. Exact values follow in the table.">
       <text x="${margin.left}" y="17" font-size="14">Keyword hits per 100 papers</text>
       ${grid}${yearLabels}${lines}
     </svg>`;
+  const chart = document.querySelector("#trend-chart svg");
+  const series = [...chart.querySelectorAll(".trend-series")];
+  const selection = document.querySelector("#trend-selection");
+  const selectionPrompt = selection.textContent;
+  let activeIndex = -1;
+  function selectTrajectory(index) {
+    activeIndex = index === activeIndex ? -1 : index;
+    chart.classList.toggle("has-selection", activeIndex !== -1);
+    series.forEach((line, lineIndex) => line.setAttribute("aria-pressed", String(lineIndex === activeIndex)));
+    selection.textContent = activeIndex === -1 ? selectionPrompt : selected[activeIndex].label;
+  }
+  chart.addEventListener("click", (event) => {
+    if (event.detail === 0) {
+      selectTrajectory(series.indexOf(event.target.closest(".trend-series")));
+      return;
+    }
+    const transform = chart.getScreenCTM();
+    const point = new DOMPoint(event.clientX, event.clientY).matrixTransform(transform.inverse());
+    let bestDistance = (14 / transform.a) ** 2;
+    let nearestIndex = -1;
+    trajectories.forEach((points, index) => {
+      if (series[index].getAttribute("aria-hidden") === "true") return;
+      for (let segment = 1; segment < points.length; segment += 1) {
+        const distance = segmentDistanceSquared(point, points[segment - 1], points[segment]);
+        if (distance < bestDistance) {
+          bestDistance = distance;
+          nearestIndex = index;
+        }
+      }
+    });
+    selectTrajectory(nearestIndex);
+  });
+  document.querySelector(".trend-panel").addEventListener("keydown", (event) => {
+    if (event.key === "Escape") selectTrajectory(-1);
+    if (event.key !== "Enter" && event.key !== " ") return;
+    const index = series.indexOf(event.target);
+    if (index === -1) return;
+    event.preventDefault();
+    selectTrajectory(index);
+  });
   document.querySelector("#trend-legend").innerHTML = selected.map((item, index) => `
     <button class="legend-item" type="button" aria-pressed="true" aria-controls="trend-line-${index}"><span class="legend-key" style="color:${colorFor(item)}" aria-hidden="true">${item.styleIndex < colors.length ? "●" : "■"}</span>${escapeHtml(item.label)}</button>
   `).join("");
-  document.querySelectorAll("#trend-legend button").forEach((button) => {
+  document.querySelectorAll("#trend-legend button").forEach((button, index) => {
     button.addEventListener("click", () => {
       const visible = button.getAttribute("aria-pressed") !== "true";
       button.setAttribute("aria-pressed", String(visible));
-      document.getElementById(button.getAttribute("aria-controls")).setAttribute("aria-hidden", String(!visible));
+      series[index].setAttribute("aria-hidden", String(!visible));
+      if (!visible && index === activeIndex) selectTrajectory(-1);
     });
   });
 

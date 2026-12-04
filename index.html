@@ -6,7 +6,7 @@
   <meta name="description" content="A reproducible analysis of ICLR 2024–2026 accepted papers and the ICLR 2027 public submission record, using versioned OpenReview-derived datasets.">
   <title>ICLR Research Trends</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/styles.css?v=20261205-report">
+  <link rel="stylesheet" href="assets/styles.css?v=20261205-trend-selection">
 </head>
 <body>
   <header class="site-header">
@@ -189,8 +189,9 @@
           <div><span class="eyebrow">TRAJECTORIES</span><h2>Largest 2024–2026 changes</h2></div>
           <span id="trend-caveat" class="caveat"></span>
         </div>
+        <p id="trend-selection" class="trend-selection" role="status">Select a line or point to identify its theme.</p>
         <div id="trend-chart" class="trend-chart"></div>
-        <p class="chart-note">The dashed segment links the 2027 public record to 2026. Select a theme in the legend to show or hide its line.</p>
+        <p class="chart-note">The dashed segment links the 2027 public record to 2026. Use the legend to show or hide themes. Select the highlighted line again or press Esc to clear it.</p>
         <div id="trend-legend" class="trend-legend" role="group" aria-label="Theme visibility"></div>
       </article>
       <div class="two-column mover-columns">
@@ -225,6 +226,6 @@
     <p>Built from public OpenReview records. ICLR 2027 records are provided by <a href="https://huggingface.co/datasets/nielsr/iclr-2027-reviews">nielsr/iclr-2027-reviews</a> under CC BY 4.0.</p>
     <p><a href="https://github.com/ZTCY/iclr-research-trends">Source code and data</a></p>
   </footer>
-  <script src="assets/app.js?v=20261205-chart-spacing"></script>
+  <script src="assets/app.js?v=20261205-trend-selection"></script>
 </body>
 </html>
