@@ -30,7 +30,7 @@ function metric(label, value) {
 }
 
 function showView(name) {
-  const allowed = new Set(["2026", "2027", "history"]);
+  const allowed = new Set(["2025", "2026", "2027", "history"]);
   const view = allowed.has(name) ? name : "2027";
   document.querySelectorAll("[data-view-panel]").forEach((panel) => {
     panel.hidden = panel.dataset.viewPanel !== view;
@@ -103,6 +103,43 @@ function render2026(year) {
     </tbody>`;
 }
 
+function render2025(year) {
+  document.querySelector("#phase-2025").innerHTML = `
+    <span class="phase-label">FIXED BASELINE</span>
+    <strong>3,703 accepted papers</strong>
+    <p>213 Oral, 380 Spotlight, and 3,110 Poster presentations.</p>`;
+  document.querySelector("#metrics-2025").innerHTML = [
+    metric("Accepted papers", numberFormat.format(year.paperCount)),
+    metric("Primary areas", year.areas.length),
+    metric("Themes tracked", year.groups.length),
+    metric("Presentation types", year.status.length),
+  ].join("");
+
+  document.querySelector("#chart-2025-hero").src = year.charts.hero;
+  document.querySelector("#chart-2025-groups").src = year.charts.groups;
+  document.querySelector("#chart-2025-enrichment").src = year.charts.enrichment;
+  document.querySelector("#groups-2025").innerHTML = `
+    <thead><tr><th>Theme</th><th class="number">Keyword hits</th></tr></thead>
+    <tbody>${year.groups.slice(0, 16).map((row) => `
+      <tr><td>${escapeHtml(row.label)}</td><td class="number">${numberFormat.format(row.hits)}</td></tr>`).join("")}
+    </tbody>`;
+  document.querySelector("#enrichment-2025").innerHTML = `
+    <thead><tr><th>Keyword</th><th class="number">Total</th><th class="number">Enrichment</th></tr></thead>
+    <tbody>${year.enrichment.slice(0, 15).map((row) => `
+      <tr><td>${escapeHtml(row.label)}</td><td class="number">${numberFormat.format(row.total)}</td><td class="number">${row.enrichment.toFixed(2)}×</td></tr>`).join("")}
+    </tbody>`;
+  document.querySelector("#comparison-2025").innerHTML = `
+    <thead><tr><th>Theme</th><th class="number">2025 / 100</th><th class="number">2026 / 100</th><th class="number">Δ</th></tr></thead>
+    <tbody>${year.comparison.map((row) => `
+      <tr>
+        <td>${escapeHtml(row.label)}</td>
+        <td class="number">${pctFormat.format(row.currentRate)}</td>
+        <td class="number">${pctFormat.format(row.baselineRate)}</td>
+        <td class="number ${row.delta >= 0 ? "delta-positive" : "delta-negative"}">${row.delta >= 0 ? "+" : ""}${pctFormat.format(row.delta)}</td>
+      </tr>`).join("")}
+    </tbody>`;
+}
+
 function renderHistory(history) {
   const list = document.querySelector("#history-list");
   list.innerHTML = [...history].reverse().map((entry) => `
@@ -129,6 +166,7 @@ fetch("site/data/report.json")
   .then((report) => {
     render2027(report.years["2027"]);
     render2026(report.years["2026"]);
+    render2025(report.years["2025"]);
     renderHistory(report.history);
   })
   .catch((error) => {

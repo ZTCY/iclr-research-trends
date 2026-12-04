@@ -69,6 +69,13 @@ def load_history(year_2027: dict) -> list[dict]:
 def main() -> None:
     SITE_DATA_DIR.mkdir(parents=True, exist_ok=True)
 
+    groups_2025 = read_json(DATA_DIR / "iclr2025_trend_groups.json")
+    keywords_2025 = read_csv(DATA_DIR / "iclr2025_keywords.csv")
+    areas_2025 = read_csv(DATA_DIR / "iclr2025_areas.csv")
+    enrichment_2025 = read_csv(DATA_DIR / "iclr2025_oral_enrichment.csv")
+    comparison_2025 = read_csv(DATA_DIR / "iclr2025_vs_iclr2026_groups.csv")
+    meta_2025 = read_json(DATA_DIR / "iclr2025_metadata.json")
+
     groups_2026 = read_json(DATA_DIR / "iclr2026_trend_groups.json")
     keywords_2026 = read_csv(DATA_DIR / "iclr2026_keywords.csv")
     areas_2026 = read_csv(DATA_DIR / "iclr2026_areas.csv")
@@ -85,6 +92,66 @@ def main() -> None:
         "subtitle": "Reproducible submission and topic analysis across ICLR editions.",
         "sourceRepository": "https://github.com/ZTCY/iclr-research-trends",
         "years": {
+            "2025": {
+                "year": 2025,
+                "label": "ICLR 2025",
+                "phase": "accepted_papers",
+                "population": "accepted papers",
+                "paperCount": groups_2025["total_papers"],
+                "publicRecords": groups_2025["total_papers"],
+                "sourceRevision": meta_2025["source_revision"],
+                "sourceDate": meta_2025["source_last_modified_hkt"],
+                "sourceUrl": meta_2025["source_url"],
+                "description": (
+                    "Fixed historical baseline of accepted papers with "
+                    "author-supplied keywords, OpenReview primary areas, and "
+                    "presentation types."
+                ),
+                "status": [
+                    {"label": label, "count": count}
+                    for label, count in meta_2025["presentation_counts"].items()
+                ],
+                "areas": [
+                    {
+                        "label": row["area"],
+                        "count": int(row["count"]),
+                        "pct": float(row["pct_of_papers"]),
+                    }
+                    for row in areas_2025
+                ],
+                "keywords": [
+                    {
+                        "label": row["keyword"],
+                        "count": int(row["count"]),
+                        "pct": float(row["pct_of_papers"]),
+                    }
+                    for row in keywords_2025
+                ],
+                "groups": groups_as_rows(groups_2025),
+                "enrichment": [
+                    {
+                        "label": row["keyword"],
+                        "enrichment": float(row["enrichment"]),
+                        "total": int(row["total"]),
+                    }
+                    for row in enrichment_2025[:25]
+                ],
+                "comparison": [
+                    {
+                        "label": row["group"],
+                        "currentRate": float(row["iclr2025_hits_per_100_papers"]),
+                        "baselineRate": float(row["iclr2026_hits_per_100_papers"]),
+                        "delta": float(row["delta_per_100_papers"]),
+                    }
+                    for row in comparison_2025
+                ],
+                "charts": {
+                    "hero": "charts/iclr2025_area_distribution.png",
+                    "groups": "charts/iclr2025_trend_groups.png",
+                    "enrichment": "charts/iclr2025_oral_enrichment.png",
+                    "presentation": "charts/iclr2025_presentation_mix.png",
+                },
+            },
             "2026": {
                 "year": 2026,
                 "label": "ICLR 2026",

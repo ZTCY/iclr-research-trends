@@ -20,6 +20,7 @@
     <nav class="edition-tabs" aria-label="ICLR editions">
       <button class="tab" data-view="2027" type="button">2027 <span class="live-dot"></span></button>
       <button class="tab" data-view="2026" type="button">2026</button>
+      <button class="tab" data-view="2025" type="button">2025</button>
       <button class="tab" data-view="history" type="button">History</button>
     </nav>
   </header>
@@ -92,6 +93,42 @@
         <figure class="chart-card"><img id="chart-2026-groups" alt="ICLR 2026 thematic groups"></figure>
         <figure class="chart-card"><img id="chart-2026-enrichment" alt="ICLR 2026 oral enrichment"></figure>
       </div>
+    </section>
+
+    <section id="view-2025" class="view" data-view-panel="2025" hidden>
+      <div class="eyebrow">ACCEPTED PAPER ANALYSIS</div>
+      <div class="hero-grid">
+        <div>
+          <h1>ICLR 2025, the earlier comparison point.</h1>
+          <p class="lede">3,703 accepted papers split across Oral, Spotlight, and Poster presentations, with author keywords and OpenReview primary areas.</p>
+        </div>
+        <aside class="phase-card baseline" id="phase-2025"></aside>
+      </div>
+      <div class="metric-grid" id="metrics-2025"></div>
+      <figure class="chart-card chart-wide">
+        <img id="chart-2025-hero" alt="ICLR 2025 area distribution">
+      </figure>
+      <div class="two-column">
+        <article class="table-card">
+          <h3>Research trend groups</h3>
+          <div class="table-scroll"><table id="groups-2025"></table></div>
+        </article>
+        <article class="table-card">
+          <h3>Most oral-enriched keywords</h3>
+          <div class="table-scroll"><table id="enrichment-2025"></table></div>
+        </article>
+      </div>
+      <div class="two-column chart-pair">
+        <figure class="chart-card"><img id="chart-2025-groups" alt="ICLR 2025 thematic groups"></figure>
+        <figure class="chart-card"><img id="chart-2025-enrichment" alt="ICLR 2025 oral enrichment"></figure>
+      </div>
+      <article class="table-card comparison">
+        <div class="section-heading compact">
+          <div><span class="eyebrow">YEAR-OVER-YEAR</span><h2>2025 accepted papers vs. 2026 accepted papers</h2></div>
+          <span class="caveat">Keyword hits per 100 accepted papers.</span>
+        </div>
+        <div class="table-scroll"><table id="comparison-2025"></table></div>
+      </article>
     </section>
 
     <section id="view-history" class="view" data-view-panel="history" hidden>

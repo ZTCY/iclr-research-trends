@@ -1,0 +1,15 @@
+{
+  "conference": "ICLR 2025",
+  "source_dataset": "ai-conferences/ICLR2025",
+  "source_url": "https://huggingface.co/datasets/ai-conferences/ICLR2025",
+  "openreview_url": "https://openreview.net/group?id=ICLR.cc/2025/Conference",
+  "source_revision": "0562291ff7f9fb1a7b845a7b3960177355f41a58",
+  "source_last_modified": "2026-07-08T08:54:42.000Z",
+  "source_last_modified_hkt": "2026-07-08 16:54 HKT",
+  "paper_count": 3703,
+  "presentation_counts": {
+    "Poster": 3110,
+    "Oral": 213,
+    "Spotlight": 380
+  }
+}

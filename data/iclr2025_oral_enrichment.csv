@@ -1,0 +1,101 @@
+keyword,total,oral,other,oral_rate,other_rate,enrichment
+generative modeling,15,4,11,0.018779,0.003152,5.96
+bayesian optimization,10,2,8,0.00939,0.002292,4.1
+language models,67,13,54,0.061033,0.015473,3.94
+hallucinations,11,2,9,0.00939,0.002579,3.64
+protein design,11,2,9,0.00939,0.002579,3.64
+text-to-image generation,11,2,9,0.00939,0.002579,3.64
+graph neural network,17,3,14,0.014085,0.004011,3.51
+feature learning,18,3,15,0.014085,0.004298,3.28
+speculative decoding,12,2,10,0.00939,0.002865,3.28
+3d reconstruction,12,2,10,0.00939,0.002865,3.28
+planning,26,4,22,0.018779,0.006304,2.98
+variational inference,20,3,17,0.014085,0.004871,2.89
+generalization,34,5,29,0.023474,0.008309,2.82
+clustering,14,2,12,0.00939,0.003438,2.73
+interpretability,79,11,68,0.051643,0.019484,2.65
+synthetic data,22,3,19,0.014085,0.005444,2.59
+neuroscience,15,2,13,0.00939,0.003725,2.52
+mechanistic interpretability,31,4,27,0.018779,0.007736,2.43
+flow matching,32,4,28,0.018779,0.008023,2.34
+code generation,16,2,14,0.00939,0.004011,2.34
+attention,16,2,14,0.00939,0.004011,2.34
+benchmarking,16,2,14,0.00939,0.004011,2.34
+clip,17,2,15,0.00939,0.004298,2.18
+vision-language models,26,3,23,0.014085,0.00659,2.14
+diffusion,36,4,32,0.018779,0.009169,2.05
+multimodal large language models,18,2,16,0.00939,0.004585,2.05
+mixture of experts,19,2,17,0.00939,0.004871,1.93
+privacy,19,2,17,0.00939,0.004871,1.93
+scaling laws,19,2,17,0.00939,0.004871,1.93
+inverse problems,19,2,17,0.00939,0.004871,1.93
+reasoning,48,5,43,0.023474,0.012321,1.91
+large language model,145,15,130,0.070423,0.037249,1.89
+graph neural networks,70,7,63,0.032864,0.018052,1.82
+multi-agent reinforcement learning,20,2,18,0.00939,0.005158,1.82
+language modeling,10,1,9,0.004695,0.002579,1.82
+fmri,10,1,9,0.004695,0.002579,1.82
+personalization,10,1,9,0.004695,0.002579,1.82
+vision language models,10,1,9,0.004695,0.002579,1.82
+expressivity,10,1,9,0.004695,0.002579,1.82
+mixture-of-experts,10,1,9,0.004695,0.002579,1.82
+reinforcement learning theory,10,1,9,0.004695,0.002579,1.82
+image editing,10,1,9,0.004695,0.002579,1.82
+reinforcement learning,158,15,143,0.070423,0.040974,1.72
+dataset,21,2,19,0.00939,0.005444,1.72
+ai safety,22,2,20,0.00939,0.005731,1.64
+imitation learning,22,2,20,0.00939,0.005731,1.64
+machine unlearning,22,2,20,0.00939,0.005731,1.64
+identifiability,11,1,10,0.004695,0.002865,1.64
+agents,11,1,10,0.004695,0.002865,1.64
+convex optimization,11,1,10,0.004695,0.002865,1.64
+theory,11,1,10,0.004695,0.002865,1.64
+retrieval,11,1,10,0.004695,0.002865,1.64
+domain adaptation,11,1,10,0.004695,0.002865,1.64
+mamba,11,1,10,0.004695,0.002865,1.64
+graph learning,11,1,10,0.004695,0.002865,1.64
+safety,23,2,21,0.00939,0.006017,1.56
+llm,104,9,95,0.042254,0.027221,1.55
+evaluation,47,4,43,0.018779,0.012321,1.52
+representation learning,72,6,66,0.028169,0.018911,1.49
+alignment,60,5,55,0.023474,0.015759,1.49
+deep learning theory,12,1,11,0.004695,0.003152,1.49
+autonomous driving,12,1,11,0.004695,0.003152,1.49
+diffusion models,136,11,125,0.051643,0.035817,1.44
+compression,13,1,12,0.004695,0.003438,1.37
+causal discovery,13,1,12,0.004695,0.003438,1.37
+optimization,42,3,39,0.014085,0.011175,1.26
+optimal transport,28,2,26,0.00939,0.00745,1.26
+test-time adaptation,14,1,13,0.004695,0.003725,1.26
+explainability,14,1,13,0.004695,0.003725,1.26
+model-based reinforcement learning,14,1,13,0.004695,0.003725,1.26
+transformer,58,4,54,0.018779,0.015473,1.21
+deep learning,60,4,56,0.018779,0.016046,1.17
+data selection,15,1,14,0.004695,0.004011,1.17
+lora,15,1,14,0.004695,0.004011,1.17
+model compression,15,1,14,0.004695,0.004011,1.17
+learning theory,15,1,14,0.004695,0.004011,1.17
+federated learning,31,2,29,0.00939,0.008309,1.13
+adversarial robustness,31,2,29,0.00939,0.008309,1.13
+long context,16,1,15,0.004695,0.004298,1.09
+sparsity,16,1,15,0.004695,0.004298,1.09
+benchmark,82,5,77,0.023474,0.022063,1.06
+diffusion model,84,5,79,0.023474,0.022636,1.04
+3d gaussian splatting,18,1,17,0.004695,0.004871,0.96
+generative model,37,2,35,0.00939,0.010029,0.94
+natural language processing,19,1,18,0.004695,0.005158,0.91
+unsupervised learning,19,1,18,0.004695,0.005158,0.91
+memorization,19,1,18,0.004695,0.005158,0.91
+pre-training,19,1,18,0.004695,0.005158,0.91
+online learning,19,1,18,0.004695,0.005158,0.91
+time series,20,1,19,0.004695,0.005444,0.86
+video generation,20,1,19,0.004695,0.005444,0.86
+large language models,266,13,253,0.061033,0.072493,0.84
+quantization,21,1,20,0.004695,0.005731,0.82
+equivariance,21,1,20,0.004695,0.005731,0.82
+gaussian splatting,21,1,20,0.004695,0.005731,0.82
+fine-tuning,22,1,21,0.004695,0.006017,0.78
+machine learning,24,1,23,0.004695,0.00659,0.71
+uncertainty quantification,24,1,23,0.004695,0.00659,0.71
+image generation,24,1,23,0.004695,0.00659,0.71
+knowledge distillation,24,1,23,0.004695,0.00659,0.71

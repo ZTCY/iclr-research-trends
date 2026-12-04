@@ -59,6 +59,7 @@ a { color: var(--teal); }
 
 .edition-tabs {
   display: flex;
+  flex-wrap: wrap;
   gap: 4px;
   padding: 4px;
   background: rgba(255, 253, 247, .72);
@@ -205,8 +206,8 @@ footer p { margin: 0; }
 
 @media (max-width: 500px) {
   .metric-grid { grid-template-columns: 1fr; }
-  .edition-tabs { width: 100%; justify-content: space-between; }
-  .tab { flex: 1; padding-inline: 10px; }
+  .edition-tabs { width: 100%; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .tab { padding-inline: 6px; }
   .table-card { padding: 17px; }
   .history-summary { grid-template-columns: 1fr; }
 }
