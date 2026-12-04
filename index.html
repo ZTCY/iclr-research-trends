@@ -132,9 +132,40 @@
     </section>
 
     <section id="view-history" class="view" data-view-panel="history" hidden>
-      <div class="eyebrow">SNAPSHOT ARCHIVE</div>
-      <h1>A record of how the 2027 picture changes.</h1>
-      <p class="lede">Each data revision adds one immutable observation to the public dashboard.</p>
+      <div class="eyebrow">GLOBAL TIME SERIES</div>
+      <h1>How ICLR research themes move over time.</h1>
+      <p class="lede">A normalized view of thematic keyword emphasis across ICLR 2025, 2026, and the current 2027 public record.</p>
+      <div class="metric-grid" id="trend-years"></div>
+      <article class="chart-card trend-panel">
+        <div class="section-heading compact">
+          <div><span class="eyebrow">TRAJECTORIES</span><h2>Fastest-moving themes</h2></div>
+          <span id="trend-caveat" class="caveat"></span>
+        </div>
+        <div id="trend-chart" class="trend-chart" aria-label="Cross-year theme trajectories"></div>
+        <div id="trend-legend" class="trend-legend"></div>
+      </article>
+      <div class="two-column mover-columns">
+        <article class="table-card">
+          <h3>Rising themes</h3>
+          <p class="table-note">Change in keyword hits per 100 papers, 2025 → 2027.</p>
+          <div id="trend-risers" class="mover-list"></div>
+        </article>
+        <article class="table-card">
+          <h3>Cooling themes</h3>
+          <p class="table-note">Relative decline over the same comparable denominator.</p>
+          <div id="trend-fallers" class="mover-list"></div>
+        </article>
+      </div>
+      <article class="table-card comparison">
+        <div class="section-heading compact">
+          <div><span class="eyebrow">FULL PICTURE</span><h2>All themes across three editions</h2></div>
+          <span class="caveat">Keyword hits per 100 papers.</span>
+        </div>
+        <div class="table-scroll"><table id="global-trend-table"></table></div>
+      </article>
+      <div class="section-heading">
+        <div><span class="eyebrow">2027 DATA LOG</span><h2>Snapshot revisions</h2></div>
+      </div>
       <div id="history-list" class="history-list"></div>
     </section>
   </main>

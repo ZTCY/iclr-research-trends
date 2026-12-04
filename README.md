@@ -89,6 +89,11 @@ dataset. The repository commits only derived aggregates and charts. The
 dashboard also includes a 2025-vs-2026 thematic comparison normalized per 100
 accepted papers.
 
+The **History** tab is the global time-series view: it compares normalized
+theme intensity across 2025, 2026, and 2027, highlights the biggest risers and
+cooling themes, and retains the 2027 source-revision log below the cross-year
+analysis.
+
 ### ICLR 2026 accepted papers
 
 <p align="center">

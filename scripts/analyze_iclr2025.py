@@ -225,15 +225,8 @@ def main() -> None:
                 ]
             )
             comparison_rows = []
-            for _, group in sorted_groups:
-                old_group = next(
-                    (
-                        value
-                        for value in baseline_groups.values()
-                        if value.get("label") == group["label"]
-                    ),
-                    None,
-                )
+            for group_id, group in sorted_groups:
+                old_group = baseline_groups.get(group_id)
                 current_rate = 100 * group["total_keyword_hits"] / max(total, 1)
                 baseline_rate = (
                     100 * old_group["total_keyword_hits"] / max(baseline_total, 1)

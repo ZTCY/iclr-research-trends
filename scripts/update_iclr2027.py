@@ -378,16 +378,9 @@ def main() -> None:
                 ]
             )
             rows = []
-            for _, group in sorted_groups:
+            for group_id, group in sorted_groups:
                 label = group["label"]
-                old_group = next(
-                    (
-                        value
-                        for value in previous_groups.values()
-                        if value.get("label") == label
-                    ),
-                    None,
-                )
+                old_group = previous_groups.get(group_id)
                 new_rate = 100 * group["total_keyword_hits"] / max(len(population), 1)
                 old_rate = (
                     100 * old_group["total_keyword_hits"] / max(previous_total, 1)

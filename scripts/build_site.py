@@ -24,9 +24,10 @@ def read_json(path: Path) -> dict:
 
 def groups_as_rows(payload: dict) -> list[dict]:
     rows = []
-    for group in payload["groups"].values():
+    for group_id, group in payload["groups"].items():
         rows.append(
             {
+                "id": group_id,
                 "label": group["label"],
                 "hits": group["total_keyword_hits"],
                 "keywords": [
@@ -64,6 +65,70 @@ def load_history(year_2027: dict) -> list[dict]:
         }
     )
     return sorted(history, key=lambda item: item["sourceDate"])
+
+
+def build_global_trends(years: dict) -> dict:
+    year_order = ["2025", "2026", "2027"]
+    indexes: dict[str, dict] = {}
+    for year in year_order:
+        indexes[year] = {
+            group["id"]: group for group in years[year]["groups"]
+        }
+
+    all_group_ids = sorted(
+        {
+            group_id
+            for year in year_order
+            for group_id in indexes[year]
+        }
+    )
+    series = []
+    for group_id in all_group_ids:
+        label = next(
+            (
+                indexes[year][group_id]["label"]
+                for year in reversed(year_order)
+                if group_id in indexes[year]
+            ),
+            group_id,
+        )
+        rates = {}
+        for year in year_order:
+            group = indexes[year].get(group_id)
+            rates[year] = (
+                round(100 * group["hits"] / max(years[year]["paperCount"], 1), 2)
+                if group
+                else 0.0
+            )
+        series.append(
+            {
+                "id": group_id,
+                "label": label,
+                "rates": rates,
+                "delta": round(rates["2027"] - rates["2025"], 2),
+            }
+        )
+
+    movers = sorted(series, key=lambda item: item["delta"], reverse=True)
+    return {
+        "years": [
+            {
+                "year": year,
+                "label": years[year]["label"],
+                "phase": years[year]["phase"],
+                "population": years[year]["population"],
+                "paperCount": years[year]["paperCount"],
+            }
+            for year in year_order
+        ],
+        "series": sorted(series, key=lambda item: item["rates"]["2027"], reverse=True),
+        "risers": movers[:5],
+        "fallers": list(reversed(movers[-5:])),
+        "caveat": (
+            "2025 and 2026 use accepted papers; 2027 currently uses active "
+            "submissions before the 2026-12-16 decision release."
+        ),
+    }
 
 
 def main() -> None:
@@ -251,6 +316,7 @@ def main() -> None:
             },
         },
     }
+    report["globalTrends"] = build_global_trends(report["years"])
     report["history"] = load_history(report["years"]["2027"])
 
     REPORT_PATH.write_text(

@@ -140,6 +140,73 @@ function render2025(year) {
     </tbody>`;
 }
 
+function renderGlobalTrends(data) {
+  document.querySelector("#trend-years").innerHTML = data.years
+    .map((year) => metric(
+      `${year.label} · ${year.population}`,
+      numberFormat.format(year.paperCount),
+    ))
+    .join("");
+  document.querySelector("#trend-caveat").textContent = data.caveat;
+
+  const selected = [...data.risers.slice(0, 4), ...data.fallers.slice(0, 4)]
+    .filter((item, index, items) => items.findIndex((candidate) => candidate.id === item.id) === index);
+  const colors = ["#1f6868", "#456f9b", "#c96d45", "#7a8f4b", "#8b6c9c", "#b08a35", "#5d7c89", "#a64d5c"];
+  const width = 1100;
+  const height = 430;
+  const margin = { top: 20, right: 30, bottom: 52, left: 64 };
+  const plotWidth = width - margin.left - margin.right;
+  const plotHeight = height - margin.top - margin.bottom;
+  const xPositions = [margin.left, margin.left + plotWidth / 2, margin.left + plotWidth];
+  const maxRate = Math.max(2, ...selected.flatMap((item) => Object.values(item.rates)));
+  const yMax = Math.ceil(maxRate / 2) * 2;
+  const y = (value) => margin.top + plotHeight - (value / yMax) * plotHeight;
+  const tickValues = [0, yMax / 4, yMax / 2, (3 * yMax) / 4, yMax];
+
+  const grid = tickValues.map((tick) => `
+    <line x1="${margin.left}" y1="${y(tick)}" x2="${width - margin.right}" y2="${y(tick)}" stroke="#d9d8cf" stroke-width="1" />
+    <text x="${margin.left - 12}" y="${y(tick) + 4}" text-anchor="end" fill="#67737a" font-size="11">${pctFormat.format(tick)}</text>
+  `).join("");
+  const yearLabels = data.years.map((year, index) => `
+    <text x="${xPositions[index]}" y="${height - 20}" text-anchor="middle" fill="#667085" font-size="12" font-weight="600">${year.year}</text>
+  `).join("");
+  const lines = selected.map((item, index) => {
+    const color = colors[index % colors.length];
+    const values = data.years.map((year) => item.rates[year.year]);
+    const points = values.map((value, yearIndex) => [xPositions[yearIndex], y(value)]);
+    return `
+      <polyline points="${points.map((point) => point.join(",")).join(" ")}" fill="none" stroke="${color}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      ${points.map((point) => `<circle cx="${point[0]}" cy="${point[1]}" r="5" fill="${color}" stroke="#fffdf7" stroke-width="2" />`).join("")}
+    `;
+  }).join("");
+  document.querySelector("#trend-chart").innerHTML = `
+    <svg viewBox="0 0 ${width} ${height}" role="img" aria-label="Theme trajectories from ICLR 2025 through ICLR 2027">
+      ${grid}${yearLabels}${lines}
+    </svg>`;
+  document.querySelector("#trend-legend").innerHTML = selected.map((item, index) => `
+    <span class="legend-item"><span class="legend-swatch" style="background:${colors[index % colors.length]}"></span>${escapeHtml(item.label)}</span>
+  `).join("");
+
+  const renderMovers = (items, rising) => items.map((item) => `
+    <div class="mover">
+      <div><strong>${escapeHtml(item.label)}</strong><br><span>2025 ${pctFormat.format(item.rates["2025"])} → 2027 ${pctFormat.format(item.rates["2027"])} per 100</span></div>
+      <strong class="${rising ? "delta-positive" : "delta-negative"}">${item.delta >= 0 ? "+" : ""}${pctFormat.format(item.delta)}</strong>
+    </div>`).join("");
+  document.querySelector("#trend-risers").innerHTML = renderMovers(data.risers, true);
+  document.querySelector("#trend-fallers").innerHTML = renderMovers(data.fallers, false);
+  document.querySelector("#global-trend-table").innerHTML = `
+    <thead><tr><th>Theme</th><th class="number">2025</th><th class="number">2026</th><th class="number">2027</th><th class="number">Δ 25→27</th></tr></thead>
+    <tbody>${data.series.map((item) => `
+      <tr>
+        <td>${escapeHtml(item.label)}</td>
+        <td class="number">${pctFormat.format(item.rates["2025"])}</td>
+        <td class="number">${pctFormat.format(item.rates["2026"])}</td>
+        <td class="number">${pctFormat.format(item.rates["2027"])}</td>
+        <td class="number ${item.delta >= 0 ? "delta-positive" : "delta-negative"}">${item.delta >= 0 ? "+" : ""}${pctFormat.format(item.delta)}</td>
+      </tr>`).join("")}
+    </tbody>`;
+}
+
 function renderHistory(history) {
   const list = document.querySelector("#history-list");
   list.innerHTML = [...history].reverse().map((entry) => `
@@ -167,6 +234,7 @@ fetch("site/data/report.json")
     render2027(report.years["2027"]);
     render2026(report.years["2026"]);
     render2025(report.years["2025"]);
+    renderGlobalTrends(report.globalTrends);
     renderHistory(report.history);
   })
   .catch((error) => {
