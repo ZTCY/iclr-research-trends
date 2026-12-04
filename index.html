@@ -6,7 +6,7 @@
   <meta name="description" content="Live, reproducible topic trends for ICLR 2026 and 2027.">
   <title>ICLR Research Trends</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="assets/styles.css?v=20261205-2">
 </head>
 <body>
   <header class="site-header">
@@ -21,6 +21,7 @@
       <button class="tab" data-view="2027" type="button">2027 <span class="live-dot"></span></button>
       <button class="tab" data-view="2026" type="button">2026</button>
       <button class="tab" data-view="2025" type="button">2025</button>
+      <button class="tab" data-view="2024" type="button">2024</button>
       <button class="tab" data-view="history" type="button">History</button>
     </nav>
   </header>
@@ -95,6 +96,42 @@
       </div>
     </section>
 
+    <section id="view-2024" class="view" data-view-panel="2024" hidden>
+      <div class="eyebrow">ACCEPTED PAPER ANALYSIS</div>
+      <div class="hero-grid">
+        <div>
+          <h1>ICLR 2024, the earliest comparison point.</h1>
+          <p class="lede">2,260 accepted papers split across Oral, Spotlight, and Poster presentations, with author keywords and OpenReview primary areas.</p>
+        </div>
+        <aside class="phase-card baseline" id="phase-2024"></aside>
+      </div>
+      <div class="metric-grid" id="metrics-2024"></div>
+      <figure class="chart-card chart-wide">
+        <img id="chart-2024-hero" alt="ICLR 2024 area distribution">
+      </figure>
+      <div class="two-column">
+        <article class="table-card">
+          <h3>Research trend groups</h3>
+          <div class="table-scroll"><table id="groups-2024"></table></div>
+        </article>
+        <article class="table-card">
+          <h3>Most oral-enriched keywords</h3>
+          <div class="table-scroll"><table id="enrichment-2024"></table></div>
+        </article>
+      </div>
+      <div class="two-column chart-pair">
+        <figure class="chart-card"><img id="chart-2024-groups" alt="ICLR 2024 thematic groups"></figure>
+        <figure class="chart-card"><img id="chart-2024-enrichment" alt="ICLR 2024 oral enrichment"></figure>
+      </div>
+      <article class="table-card comparison">
+        <div class="section-heading compact">
+          <div><span class="eyebrow">YEAR-OVER-YEAR</span><h2>2024 accepted papers vs. 2025 accepted papers</h2></div>
+          <span class="caveat">Keyword hits per 100 accepted papers.</span>
+        </div>
+        <div class="table-scroll"><table id="comparison-2024"></table></div>
+      </article>
+    </section>
+
     <section id="view-2025" class="view" data-view-panel="2025" hidden>
       <div class="eyebrow">ACCEPTED PAPER ANALYSIS</div>
       <div class="hero-grid">
@@ -134,7 +171,7 @@
     <section id="view-history" class="view" data-view-panel="history" hidden>
       <div class="eyebrow">GLOBAL TIME SERIES</div>
       <h1>How ICLR research themes move over time.</h1>
-      <p class="lede">A normalized view of thematic keyword emphasis across ICLR 2025, 2026, and the current 2027 public record.</p>
+      <p class="lede">A normalized view of thematic keyword emphasis across ICLR 2024–2026 and the current 2027 public record.</p>
       <div class="metric-grid" id="trend-years"></div>
       <article class="chart-card trend-panel">
         <div class="section-heading compact">
@@ -158,15 +195,11 @@
       </div>
       <article class="table-card comparison">
         <div class="section-heading compact">
-          <div><span class="eyebrow">FULL PICTURE</span><h2>All themes across three editions</h2></div>
+          <div><span class="eyebrow">FULL PICTURE</span><h2>All themes across four editions</h2></div>
           <span class="caveat">Keyword hits per 100 papers.</span>
         </div>
         <div class="table-scroll"><table id="global-trend-table"></table></div>
       </article>
-      <div class="section-heading">
-        <div><span class="eyebrow">2027 DATA LOG</span><h2>Snapshot revisions</h2></div>
-      </div>
-      <div id="history-list" class="history-list"></div>
     </section>
   </main>
 
@@ -174,6 +207,6 @@
     <p>Built from public OpenReview records. ICLR 2027 source data is mirrored by <a href="https://huggingface.co/datasets/nielsr/iclr-2027-reviews">nielsr/iclr-2027-reviews</a> under CC BY 4.0.</p>
     <p><a href="https://github.com/ZTCY/iclr-research-trends">Source code and data</a></p>
   </footer>
-  <script src="assets/app.js"></script>
+  <script src="assets/app.js?v=20261205-2"></script>
 </body>
 </html>

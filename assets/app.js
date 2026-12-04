@@ -30,7 +30,7 @@ function metric(label, value) {
 }
 
 function showView(name) {
-  const allowed = new Set(["2025", "2026", "2027", "history"]);
+  const allowed = new Set(["2024", "2025", "2026", "2027", "history"]);
   const view = allowed.has(name) ? name : "2027";
   document.querySelectorAll("[data-view-panel]").forEach((panel) => {
     panel.hidden = panel.dataset.viewPanel !== view;
@@ -103,6 +103,43 @@ function render2026(year) {
     </tbody>`;
 }
 
+function render2024(year) {
+  document.querySelector("#phase-2024").innerHTML = `
+    <span class="phase-label">FIXED BASELINE</span>
+    <strong>2,260 accepted papers</strong>
+    <p>${year.status.map((item) => `${numberFormat.format(item.count)} ${escapeHtml(item.label)}`).join(", ")}.</p>`;
+  document.querySelector("#metrics-2024").innerHTML = [
+    metric("Accepted papers", numberFormat.format(year.paperCount)),
+    metric("Primary areas", year.areas.length),
+    metric("Themes tracked", year.groups.length),
+    metric("Presentation types", year.status.length),
+  ].join("");
+
+  document.querySelector("#chart-2024-hero").src = year.charts.hero;
+  document.querySelector("#chart-2024-groups").src = year.charts.groups;
+  document.querySelector("#chart-2024-enrichment").src = year.charts.enrichment;
+  document.querySelector("#groups-2024").innerHTML = `
+    <thead><tr><th>Theme</th><th class="number">Keyword hits</th></tr></thead>
+    <tbody>${year.groups.slice(0, 16).map((row) => `
+      <tr><td>${escapeHtml(row.label)}</td><td class="number">${numberFormat.format(row.hits)}</td></tr>`).join("")}
+    </tbody>`;
+  document.querySelector("#enrichment-2024").innerHTML = `
+    <thead><tr><th>Keyword</th><th class="number">Total</th><th class="number">Enrichment</th></tr></thead>
+    <tbody>${year.enrichment.slice(0, 15).map((row) => `
+      <tr><td>${escapeHtml(row.label)}</td><td class="number">${numberFormat.format(row.total)}</td><td class="number">${row.enrichment.toFixed(2)}×</td></tr>`).join("")}
+    </tbody>`;
+  document.querySelector("#comparison-2024").innerHTML = `
+    <thead><tr><th>Theme</th><th class="number">2024 / 100</th><th class="number">2025 / 100</th><th class="number">Δ</th></tr></thead>
+    <tbody>${year.comparison.map((row) => `
+      <tr>
+        <td>${escapeHtml(row.label)}</td>
+        <td class="number">${pctFormat.format(row.currentRate)}</td>
+        <td class="number">${pctFormat.format(row.baselineRate)}</td>
+        <td class="number ${row.delta >= 0 ? "delta-positive" : "delta-negative"}">${row.delta >= 0 ? "+" : ""}${pctFormat.format(row.delta)}</td>
+      </tr>`).join("")}
+    </tbody>`;
+}
+
 function render2025(year) {
   document.querySelector("#phase-2025").innerHTML = `
     <span class="phase-label">FIXED BASELINE</span>
@@ -157,7 +194,9 @@ function renderGlobalTrends(data) {
   const margin = { top: 20, right: 30, bottom: 52, left: 64 };
   const plotWidth = width - margin.left - margin.right;
   const plotHeight = height - margin.top - margin.bottom;
-  const xPositions = [margin.left, margin.left + plotWidth / 2, margin.left + plotWidth];
+  const xPositions = data.years.map((_, index) => (
+    margin.left + (plotWidth * index) / Math.max(data.years.length - 1, 1)
+  ));
   const maxRate = Math.max(2, ...selected.flatMap((item) => Object.values(item.rates)));
   const yMax = Math.ceil(maxRate / 2) * 2;
   const y = (value) => margin.top + plotHeight - (value / yMax) * plotHeight;
@@ -180,52 +219,34 @@ function renderGlobalTrends(data) {
     `;
   }).join("");
   document.querySelector("#trend-chart").innerHTML = `
-    <svg viewBox="0 0 ${width} ${height}" role="img" aria-label="Theme trajectories from ICLR 2025 through ICLR 2027">
+    <svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="Theme trajectories from ICLR 2024 through ICLR 2027">
       ${grid}${yearLabels}${lines}
     </svg>`;
   document.querySelector("#trend-legend").innerHTML = selected.map((item, index) => `
     <span class="legend-item"><span class="legend-swatch" style="background:${colors[index % colors.length]}"></span>${escapeHtml(item.label)}</span>
   `).join("");
 
+  const firstYear = data.years[0].year;
+  const lastYear = data.years[data.years.length - 1].year;
   const renderMovers = (items, rising) => items.map((item) => `
     <div class="mover">
-      <div><strong>${escapeHtml(item.label)}</strong><br><span>2025 ${pctFormat.format(item.rates["2025"])} → 2027 ${pctFormat.format(item.rates["2027"])} per 100</span></div>
+      <div><strong>${escapeHtml(item.label)}</strong><br><span>${firstYear} ${pctFormat.format(item.rates[firstYear])} → ${lastYear} ${pctFormat.format(item.rates[lastYear])} per 100</span></div>
       <strong class="${rising ? "delta-positive" : "delta-negative"}">${item.delta >= 0 ? "+" : ""}${pctFormat.format(item.delta)}</strong>
     </div>`).join("");
   document.querySelector("#trend-risers").innerHTML = renderMovers(data.risers, true);
   document.querySelector("#trend-fallers").innerHTML = renderMovers(data.fallers, false);
   document.querySelector("#global-trend-table").innerHTML = `
-    <thead><tr><th>Theme</th><th class="number">2025</th><th class="number">2026</th><th class="number">2027</th><th class="number">Δ 25→27</th></tr></thead>
+    <thead><tr><th>Theme</th>${data.years.map((year) => `<th class="number">${year.year}</th>`).join("")}<th class="number">Δ ${String(firstYear).slice(-2)}→${String(lastYear).slice(-2)}</th></tr></thead>
     <tbody>${data.series.map((item) => `
       <tr>
         <td>${escapeHtml(item.label)}</td>
-        <td class="number">${pctFormat.format(item.rates["2025"])}</td>
-        <td class="number">${pctFormat.format(item.rates["2026"])}</td>
-        <td class="number">${pctFormat.format(item.rates["2027"])}</td>
+        ${data.years.map((year) => `<td class="number">${pctFormat.format(item.rates[year.year])}</td>`).join("")}
         <td class="number ${item.delta >= 0 ? "delta-positive" : "delta-negative"}">${item.delta >= 0 ? "+" : ""}${pctFormat.format(item.delta)}</td>
       </tr>`).join("")}
     </tbody>`;
 }
 
-function renderHistory(history) {
-  const list = document.querySelector("#history-list");
-  list.innerHTML = [...history].reverse().map((entry) => `
-    <article class="history-card">
-      <div>
-        <div class="history-date">${escapeHtml(entry.sourceDate)}</div>
-        <div class="history-meta">${escapeHtml(entry.phase)} · ${escapeHtml(entry.population)}</div>
-      </div>
-      <div>
-        <div class="history-summary">
-          <div><span>Public records</span><strong>${numberFormat.format(entry.publicRecords)}</strong></div>
-          <div><span>Analysis population</span><strong>${numberFormat.format(entry.analysisCount)}</strong></div>
-          <div><span>Leading theme</span><strong>${escapeHtml(entry.topGroups[0]?.label || "—")}</strong></div>
-        </div>
-      </div>
-    </article>`).join("");
-}
-
-fetch("site/data/report.json")
+fetch(`site/data/report.json?v=${Date.now()}`)
   .then((response) => {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     return response.json();
@@ -234,8 +255,8 @@ fetch("site/data/report.json")
     render2027(report.years["2027"]);
     render2026(report.years["2026"]);
     render2025(report.years["2025"]);
+    render2024(report.years["2024"]);
     renderGlobalTrends(report.globalTrends);
-    renderHistory(report.history);
   })
   .catch((error) => {
     document.querySelector("main").innerHTML = `

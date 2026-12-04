@@ -11,7 +11,7 @@
   <img src="https://github.com/ZTCY/iclr-research-trends/actions/workflows/update-iclr2027.yml/badge.svg" alt="ICLR 2027 updater">
 </p>
 
-Accepted-paper analysis for **ICLR 2025–2026**, plus a continuously refreshed view
+Accepted-paper analysis for **ICLR 2024–2026**, plus a continuously refreshed view
 of the public **ICLR 2027** submission record from OpenReview.
 
 📊 **[Open the interactive dashboard](https://ztcy.github.io/iclr-research-trends/)** | 📋 **[Data](data/)** | 🧾 **[Latest ICLR 2027 snapshot](data/iclr2027_snapshot.md)** | 🔗 **[GitHub](https://github.com/ZTCY/iclr-research-trends)**
@@ -90,9 +90,17 @@ dashboard also includes a 2025-vs-2026 thematic comparison normalized per 100
 accepted papers.
 
 The **History** tab is the global time-series view: it compares normalized
-theme intensity across 2025, 2026, and 2027, highlights the biggest risers and
-cooling themes, and retains the 2027 source-revision log below the cross-year
-analysis.
+theme intensity across 2024, 2025, 2026, and 2027 and highlights the biggest
+risers and cooling themes.
+
+### ICLR 2024 accepted-paper baseline
+
+<p align="center">
+  <img src="charts/iclr2024_top25_keywords.png" width="92%" alt="ICLR 2024 top author keywords" />
+</p>
+
+The 2024 baseline contains 2,260 accepted papers with the same normalized
+analysis used across the other years.
 
 ### ICLR 2026 accepted papers
 
@@ -176,6 +184,11 @@ iclr-research-trends/
 │   ├── iclr2025_oral_enrichment.csv    ← ICLR 2025 Oral vs non-Oral keywords
 │   ├── iclr2025_metadata.json          ← ICLR 2025 source revision
 │   ├── iclr2025_snapshot.md            ← ICLR 2025 accepted-paper snapshot
+│   ├── iclr2024_keywords.csv           ← ICLR 2024 author keywords
+│   ├── iclr2024_areas.csv              ← ICLR 2024 primary areas
+│   ├── iclr2024_oral_enrichment.csv    ← ICLR 2024 Oral vs non-Oral keywords
+│   ├── iclr2024_metadata.json          ← ICLR 2024 source revision
+│   ├── iclr2024_snapshot.md            ← ICLR 2024 accepted-paper snapshot
 │   ├── iclr2026_keywords.csv           ← Keyword frequency table (top 200)
 │   ├── iclr2026_areas.csv              ← Primary area distribution
 │   ├── iclr2026_oral_enrichment.csv    ← Oral vs Poster keyword enrichment
@@ -187,7 +200,7 @@ iclr-research-trends/
 │   └── iclr2026_trend_groups.json      ← Thematic group definitions + counts
 ├── scripts/
 │   ├── analyze.py             ← Main analysis script (keyword extraction + grouping)
-│   ├── analyze_iclr2025.py    ← Build the fixed ICLR 2025 baseline
+│   ├── analyze_iclr_archive.py ← Build fixed ICLR 2024/2025 baselines
 │   ├── update_iclr2027.py     ← Download and analyze the latest public pack
 │   ├── trend_taxonomy.py      ← Shared keyword-to-theme mapping
 │   └── visualize.py           ← Generate charts (matplotlib + AntV)
@@ -205,6 +218,7 @@ iclr-research-trends/
 - **Conference**: ICLR 2026, 5,356 accepted papers out of ~15,700 submissions (34.1% acceptance rate).
 - **ICLR 2027 live pack**: [nielsr/iclr-2027-reviews](https://huggingface.co/datasets/nielsr/iclr-2027-reviews) — public submissions, reviews, and replies mirrored from OpenReview under CC BY 4.0 and refreshed every six hours.
 - **ICLR 2025 accepted papers**: [ai-conferences/ICLR2025](https://huggingface.co/datasets/ai-conferences/ICLR2025) — 3,703 accepted papers with author keywords, primary areas, and presentation types derived from OpenReview.
+- **ICLR 2024 accepted papers**: [ai-conferences/ICLR2024](https://huggingface.co/datasets/ai-conferences/ICLR2024) — 2,260 accepted papers with author keywords, primary areas, and presentation types derived from OpenReview.
 
 ## Reproduce
 
@@ -219,7 +233,8 @@ pip install pandas matplotlib seaborn squarify adjustText wordcloud
 
 # 3. Run analysis
 python scripts/analyze.py
-python scripts/analyze_iclr2025.py
+python scripts/analyze_iclr_archive.py --year 2024
+python scripts/analyze_iclr_archive.py --year 2025
 
 # 4. Generate charts
 python scripts/visualize.py

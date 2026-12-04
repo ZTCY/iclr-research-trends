@@ -39,36 +39,8 @@ def groups_as_rows(payload: dict) -> list[dict]:
     return sorted(rows, key=lambda row: row["hits"], reverse=True)
 
 
-def load_history(year_2027: dict) -> list[dict]:
-    report_path = REPORT_PATH
-    history: list[dict] = []
-    if report_path.exists():
-        try:
-            history = read_json(report_path).get("history", [])
-        except (json.JSONDecodeError, OSError):
-            history = []
-
-    key = year_2027["sourceRevision"] or year_2027["sourceDate"]
-    history = [item for item in history if item.get("sourceRevision") != key]
-    history.append(
-        {
-            "sourceRevision": key,
-            "sourceDate": year_2027["sourceDate"],
-            "phase": year_2027["phase"],
-            "population": year_2027["population"],
-            "analysisCount": year_2027["paperCount"],
-            "publicRecords": year_2027["publicRecords"],
-            "status": year_2027["status"],
-            "topGroups": year_2027["groups"][:5],
-            "topAreas": year_2027["areas"][:5],
-            "topKeywords": year_2027["keywords"][:5],
-        }
-    )
-    return sorted(history, key=lambda item: item["sourceDate"])
-
-
 def build_global_trends(years: dict) -> dict:
-    year_order = ["2025", "2026", "2027"]
+    year_order = ["2024", "2025", "2026", "2027"]
     indexes: dict[str, dict] = {}
     for year in year_order:
         indexes[year] = {
@@ -105,7 +77,7 @@ def build_global_trends(years: dict) -> dict:
                 "id": group_id,
                 "label": label,
                 "rates": rates,
-                "delta": round(rates["2027"] - rates["2025"], 2),
+                "delta": round(rates["2027"] - rates["2024"], 2),
             }
         )
 
@@ -125,7 +97,7 @@ def build_global_trends(years: dict) -> dict:
         "risers": movers[:5],
         "fallers": list(reversed(movers[-5:])),
         "caveat": (
-            "2025 and 2026 use accepted papers; 2027 currently uses active "
+            "2024–2026 use accepted papers; 2027 currently uses active "
             "submissions before the 2026-12-16 decision release."
         ),
     }
@@ -133,6 +105,13 @@ def build_global_trends(years: dict) -> dict:
 
 def main() -> None:
     SITE_DATA_DIR.mkdir(parents=True, exist_ok=True)
+
+    groups_2024 = read_json(DATA_DIR / "iclr2024_trend_groups.json")
+    keywords_2024 = read_csv(DATA_DIR / "iclr2024_keywords.csv")
+    areas_2024 = read_csv(DATA_DIR / "iclr2024_areas.csv")
+    enrichment_2024 = read_csv(DATA_DIR / "iclr2024_oral_enrichment.csv")
+    comparison_2024 = read_csv(DATA_DIR / "iclr2024_vs_iclr2025_groups.csv")
+    meta_2024 = read_json(DATA_DIR / "iclr2024_metadata.json")
 
     groups_2025 = read_json(DATA_DIR / "iclr2025_trend_groups.json")
     keywords_2025 = read_csv(DATA_DIR / "iclr2025_keywords.csv")
@@ -157,6 +136,66 @@ def main() -> None:
         "subtitle": "Reproducible submission and topic analysis across ICLR editions.",
         "sourceRepository": "https://github.com/ZTCY/iclr-research-trends",
         "years": {
+            "2024": {
+                "year": 2024,
+                "label": "ICLR 2024",
+                "phase": "accepted_papers",
+                "population": "accepted papers",
+                "paperCount": groups_2024["total_papers"],
+                "publicRecords": groups_2024["total_papers"],
+                "sourceRevision": meta_2024["source_revision"],
+                "sourceDate": meta_2024["source_last_modified_hkt"],
+                "sourceUrl": meta_2024["source_url"],
+                "description": (
+                    "Fixed historical baseline of accepted papers with "
+                    "author-supplied keywords, OpenReview primary areas, and "
+                    "presentation types."
+                ),
+                "status": [
+                    {"label": label, "count": count}
+                    for label, count in meta_2024["presentation_counts"].items()
+                ],
+                "areas": [
+                    {
+                        "label": row["area"],
+                        "count": int(row["count"]),
+                        "pct": float(row["pct_of_papers"]),
+                    }
+                    for row in areas_2024
+                ],
+                "keywords": [
+                    {
+                        "label": row["keyword"],
+                        "count": int(row["count"]),
+                        "pct": float(row["pct_of_papers"]),
+                    }
+                    for row in keywords_2024
+                ],
+                "groups": groups_as_rows(groups_2024),
+                "enrichment": [
+                    {
+                        "label": row["keyword"],
+                        "enrichment": float(row["enrichment"]),
+                        "total": int(row["total"]),
+                    }
+                    for row in enrichment_2024[:25]
+                ],
+                "comparison": [
+                    {
+                        "label": row["group"],
+                        "currentRate": float(row["iclr2024_hits_per_100_papers"]),
+                        "baselineRate": float(row["iclr2025_hits_per_100_papers"]),
+                        "delta": float(row["delta_per_100_papers"]),
+                    }
+                    for row in comparison_2024
+                ],
+                "charts": {
+                    "hero": "charts/iclr2024_area_distribution.png",
+                    "groups": "charts/iclr2024_trend_groups.png",
+                    "enrichment": "charts/iclr2024_oral_enrichment.png",
+                    "presentation": "charts/iclr2024_presentation_mix.png",
+                },
+            },
             "2025": {
                 "year": 2025,
                 "label": "ICLR 2025",
@@ -317,8 +356,6 @@ def main() -> None:
         },
     }
     report["globalTrends"] = build_global_trends(report["years"])
-    report["history"] = load_history(report["years"]["2027"])
-
     REPORT_PATH.write_text(
         json.dumps(report, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",

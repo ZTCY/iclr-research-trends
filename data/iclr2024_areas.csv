@@ -1,0 +1,21 @@
+area,count,pct_of_papers
+"representation learning for computer vision, audio, language, and other modalities",307,13.58
+generative models,300,13.27
+"unsupervised, self-supervised, semi-supervised, and supervised representation learning",218,9.65
+"general machine learning (i.e., none of the above)",214,9.47
+reinforcement learning,206,9.12
+"societal considerations including fairness, safety, privacy",159,7.04
+learning theory,102,4.51
+"applications to physical sciences (physics, chemistry, biology, etc.)",96,4.25
+optimization,95,4.2
+datasets and benchmarks,89,3.94
+"transfer learning, meta learning, and lifelong learning",86,3.81
+learning on graphs and other geometries & topologies,69,3.05
+"probabilistic methods (Bayesian methods, variational inference, sampling, UQ, etc.)",68,3.01
+visualization or interpretation of learned representations,62,2.74
+"applications to robotics, autonomy, planning",57,2.52
+applications to neuroscience & cognitive science,49,2.17
+"neurosymbolic & hybrid AI systems (physics-informed, logic & formal reasoning, etc.)",31,1.37
+causal reasoning,31,1.37
+"infrastructure, software libraries, hardware, etc.",13,0.58
+"metric learning, kernel learning, and sparse coding",8,0.35
