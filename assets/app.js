@@ -1,4 +1,5 @@
 const numberFormat = new Intl.NumberFormat("en-US");
+const chartVersion = new URL(document.currentScript.src).searchParams.get("v");
 const pctFormat = new Intl.NumberFormat("en-US", {
   minimumFractionDigits: 2,
   maximumFractionDigits: 2,
@@ -27,6 +28,12 @@ function tableRows(rows, valueKey, label, percentKey) {
 
 function metric(label, value) {
   return `<div class="metric"><span>${escapeHtml(label)}</span><strong>${value}</strong></div>`;
+}
+
+function setChart(selector, path) {
+  const url = new URL(path, document.baseURI);
+  if (chartVersion) url.searchParams.set("v", chartVersion);
+  document.querySelector(selector).src = url.href;
 }
 
 function sourceDetails(year) {
@@ -66,10 +73,10 @@ function render2027(year) {
     metric("Themes tracked", year.groups.length),
   ].join("");
 
-  document.querySelector("#chart-2027-keywords").src = year.charts.keywords;
-  document.querySelector("#chart-2027-areas").src = year.charts.areas;
-  document.querySelector("#chart-2027-groups").src = year.charts.groups;
-  document.querySelector("#chart-2027-status").src = year.charts.status;
+  setChart("#chart-2027-keywords", year.charts.keywords);
+  setChart("#chart-2027-areas", year.charts.areas);
+  setChart("#chart-2027-groups", year.charts.groups);
+  setChart("#chart-2027-status", year.charts.status);
   document.querySelector("#areas-2027").innerHTML = tableRows(year.areas.slice(0, 12), "count", "Area", "pct");
   document.querySelector("#keywords-2027").innerHTML = tableRows(year.keywords.slice(0, 25), "count", "Keyword", "pct");
   document.querySelector("#comparison-title-2027").textContent = `2027 ${year.population} vs. 2026 accepted papers`;
@@ -100,9 +107,9 @@ function render2026(year) {
     metric("Presentation types", year.status.length),
   ].join("");
 
-  document.querySelector("#chart-2026-hero").src = year.charts.hero;
-  document.querySelector("#chart-2026-groups").src = year.charts.groups;
-  document.querySelector("#chart-2026-enrichment").src = year.charts.enrichment;
+  setChart("#chart-2026-hero", year.charts.hero);
+  setChart("#chart-2026-groups", year.charts.groups);
+  setChart("#chart-2026-enrichment", year.charts.enrichment);
   document.querySelector("#groups-2026").innerHTML = `
     <thead><tr><th>Theme</th><th class="number">Keyword hits</th></tr></thead>
     <tbody>${year.groups.slice(0, 16).map((row) => `
@@ -127,9 +134,9 @@ function render2024(year) {
     metric("Presentation types", year.status.length),
   ].join("");
 
-  document.querySelector("#chart-2024-hero").src = year.charts.hero;
-  document.querySelector("#chart-2024-groups").src = year.charts.groups;
-  document.querySelector("#chart-2024-enrichment").src = year.charts.enrichment;
+  setChart("#chart-2024-hero", year.charts.hero);
+  setChart("#chart-2024-groups", year.charts.groups);
+  setChart("#chart-2024-enrichment", year.charts.enrichment);
   document.querySelector("#groups-2024").innerHTML = `
     <thead><tr><th>Theme</th><th class="number">Keyword hits</th></tr></thead>
     <tbody>${year.groups.slice(0, 16).map((row) => `
@@ -164,9 +171,9 @@ function render2025(year) {
     metric("Presentation types", year.status.length),
   ].join("");
 
-  document.querySelector("#chart-2025-hero").src = year.charts.hero;
-  document.querySelector("#chart-2025-groups").src = year.charts.groups;
-  document.querySelector("#chart-2025-enrichment").src = year.charts.enrichment;
+  setChart("#chart-2025-hero", year.charts.hero);
+  setChart("#chart-2025-groups", year.charts.groups);
+  setChart("#chart-2025-enrichment", year.charts.enrichment);
   document.querySelector("#groups-2025").innerHTML = `
     <thead><tr><th>Theme</th><th class="number">Keyword hits</th></tr></thead>
     <tbody>${year.groups.slice(0, 16).map((row) => `
