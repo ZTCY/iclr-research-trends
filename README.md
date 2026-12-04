@@ -8,13 +8,13 @@
   <img src="https://img.shields.io/badge/Stars-1-black?logo=github&logoColor=white" alt="Stars">
   <img src="https://img.shields.io/badge/Python-3.11%2B-blue" alt="Python">
   <img src="https://img.shields.io/badge/License-MIT-orange" alt="License">
-  <img src="https://github.com/ZTCY/iclr2026-research-trends/actions/workflows/update-iclr2027.yml/badge.svg" alt="ICLR 2027 updater">
+  <img src="https://github.com/ZTCY/iclr-research-trends/actions/workflows/update-iclr2027.yml/badge.svg" alt="ICLR 2027 updater">
 </p>
 
 Accepted-paper analysis for **ICLR 2026**, plus a continuously refreshed view
 of the public **ICLR 2027** submission record from OpenReview.
 
-📊 **[View charts](#charts)** | 📋 **[Data](data/)** | 🧾 **[Latest ICLR 2027 snapshot](data/iclr2027_snapshot.md)** | 🔗 **[GitHub](https://github.com/ZTCY/iclr2026-research-trends)**
+📊 **[Open the interactive dashboard](https://ztcy.github.io/iclr-research-trends/)** | 📋 **[Data](data/)** | 🧾 **[Latest ICLR 2027 snapshot](data/iclr2027_snapshot.md)** | 🔗 **[GitHub](https://github.com/ZTCY/iclr-research-trends)**
 
 ---
 
@@ -144,7 +144,7 @@ The most frequent keywords across all 5,356 papers. LLM-related terms dominate, 
 ## Repository Structure
 
 ```
-iclr2026-research-trends/
+iclr-research-trends/
 ├── README.md                  ← You are here
 ├── LICENSE                    ← MIT
 ├── .github/workflows/
@@ -182,8 +182,8 @@ iclr2026-research-trends/
 
 ```bash
 # 1. Clone this repo + the data source
-git clone https://github.com/ZTCY/iclr2026-research-trends.git
-cd iclr2026-research-trends
+git clone https://github.com/ZTCY/iclr-research-trends.git
+cd iclr-research-trends
 git clone --depth 1 https://github.com/DmytroLopushanskyy/iclr2026-affiliations.git _source
 
 # 2. Install dependencies
@@ -218,11 +218,11 @@ The ICLR 2027 updater downloads the source parquet into the git-ignored
 If you use this analysis, please cite both this repository and the original data source:
 
 ```bibtex
-@misc{iclr2026-research-trends,
+@misc{iclr-research-trends,
   title={ICLR 2026 Research Trends: Keyword Frequency and Topic Analysis},
   author={ZTCY},
   year={2026},
-  url={https://github.com/ZTCY/iclr2026-research-trends}
+  url={https://github.com/ZTCY/iclr-research-trends}
 }
 
 @misc{iclr2026-affiliations,

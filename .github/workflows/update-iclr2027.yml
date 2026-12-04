@@ -29,14 +29,17 @@ jobs:
       - name: Refresh public OpenReview snapshot
         run: python scripts/update_iclr2027.py
 
+      - name: Build dashboard data
+        run: python scripts/build_site.py
+
       - name: Commit changed aggregates
         run: |
-          if git diff --quiet -- data charts README.md; then
+          if git diff --quiet -- data charts site/data README.md; then
             echo "No source changes detected."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data charts README.md
+          git add data charts site/data README.md
           git commit -m "data: refresh ICLR 2027 trends"
           git push
