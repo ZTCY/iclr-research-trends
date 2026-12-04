@@ -49,10 +49,15 @@ jobs:
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
+      - name: Stage dashboard files
+        run: |
+          mkdir "$RUNNER_TEMP/iclr-pages"
+          cp -R index.html favicon.svg assets charts data site "$RUNNER_TEMP/iclr-pages/"
+
       - name: Upload dashboard
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: ${{ runner.temp }}/iclr-pages
 
       - name: Deploy dashboard
         uses: actions/deploy-pages@v4

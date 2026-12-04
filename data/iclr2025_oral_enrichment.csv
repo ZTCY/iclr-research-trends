@@ -25,10 +25,10 @@ clip,17,2,15,0.00939,0.004298,2.18
 vision-language models,26,3,23,0.014085,0.00659,2.14
 diffusion,36,4,32,0.018779,0.009169,2.05
 multimodal large language models,18,2,16,0.00939,0.004585,2.05
+inverse problems,18,2,16,0.00939,0.004585,2.05
 mixture of experts,19,2,17,0.00939,0.004871,1.93
 privacy,19,2,17,0.00939,0.004871,1.93
 scaling laws,19,2,17,0.00939,0.004871,1.93
-inverse problems,19,2,17,0.00939,0.004871,1.93
 reasoning,48,5,43,0.023474,0.012321,1.91
 large language model,145,15,130,0.070423,0.037249,1.89
 graph neural networks,70,7,63,0.032864,0.018052,1.82

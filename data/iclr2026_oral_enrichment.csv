@@ -1,7 +1,6 @@
 keyword,total,oral,poster,oral_rate,poster_rate,enrichment
 mamba,13,3,10,0.013333,0.001949,6.84
 pre-training,15,3,12,0.013333,0.002339,5.7
-optimal control,10,2,8,0.008889,0.001559,5.7
 expressivity,10,2,8,0.008889,0.001559,5.7
 finetuning,11,2,9,0.008889,0.001754,5.07
 information retrieval,11,2,9,0.008889,0.001754,5.07
@@ -20,7 +19,6 @@ speculative decoding,22,3,19,0.013333,0.003703,3.6
 attention,22,3,19,0.013333,0.003703,3.6
 causal discovery,15,2,13,0.008889,0.002534,3.51
 hallucination,15,2,13,0.008889,0.002534,3.51
-optimization,40,5,35,0.022222,0.006821,3.26
 sampling,16,2,14,0.008889,0.002729,3.26
 inference-time scaling,16,2,14,0.008889,0.002729,3.26
 differential privacy,25,3,22,0.013333,0.004288,3.11
@@ -33,6 +31,7 @@ preference optimization,18,2,16,0.008889,0.003118,2.85
 diffusion language models,18,2,16,0.008889,0.003118,2.85
 memorization,19,2,17,0.008889,0.003313,2.68
 model merging,19,2,17,0.008889,0.003313,2.68
+optimization,39,4,35,0.017778,0.006821,2.61
 benchmarks,10,1,9,0.004444,0.001754,2.53
 security,10,1,9,0.004444,0.001754,2.53
 learning dynamics,10,1,9,0.004444,0.001754,2.53
@@ -99,3 +98,4 @@ exploration,20,1,19,0.004444,0.003703,1.2
 graph neural network,20,1,19,0.004444,0.003703,1.2
 neuroscience,20,1,19,0.004444,0.003703,1.2
 retrieval-augmented generation,20,1,19,0.004444,0.003703,1.2
+novel view synthesis,20,1,19,0.004444,0.003703,1.2

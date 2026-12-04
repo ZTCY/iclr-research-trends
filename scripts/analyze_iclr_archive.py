@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build fixed ICLR 2024/2025 accepted-paper analyses from public HF mirrors."""
+"""Analyze the accepted-paper datasets for ICLR 2024 and 2025."""
 
 from __future__ import annotations
 
@@ -7,30 +7,20 @@ import csv
 import argparse
 import json
 import shutil
-import textwrap
 import urllib.request
 from collections import Counter
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from typing import Iterable
 
-import matplotlib
 import pandas as pd
 
-matplotlib.use("Agg")
-import matplotlib.pyplot as plt  # noqa: E402
+from chart_style import save_horizontal_bar
 
-from trend_taxonomy import TREND_GROUPS  # noqa: E402
+from trend_taxonomy import TREND_GROUPS, normalize_keywords
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 CHART_DIR = ROOT / "charts"
-BG = "#F7F5EF"
-INK = "#17202A"
-MUTED = "#667085"
-ACCENT = "#456F9B"
-ACCENT_2 = "#B87B45"
-GRID = "#D7D9D2"
 
 
 def request_json(url: str) -> dict:
@@ -41,9 +31,11 @@ def request_json(url: str) -> dict:
         return json.load(response)
 
 
-def download_source(dataset_id: str, source_file: Path) -> dict:
+def download_source(dataset_id: str, source_file: Path, revision: str | None) -> dict:
     source_file.parent.mkdir(parents=True, exist_ok=True)
     dataset_api = f"https://huggingface.co/api/datasets/{dataset_id}"
+    if revision:
+        dataset_api += f"/revision/{revision}"
     dataset_parquet = (
         f"https://huggingface.co/datasets/{dataset_id}"
         "/resolve/main/data/train-00000-of-00001.parquet?download=true"
@@ -51,7 +43,7 @@ def download_source(dataset_id: str, source_file: Path) -> dict:
     metadata = request_json(dataset_api)
     temporary = source_file.with_suffix(".parquet.tmp")
     request = urllib.request.Request(
-        dataset_parquet,
+        dataset_parquet.replace("/resolve/main/", f"/resolve/{metadata['sha']}/"),
         headers={"User-Agent": "ZTCY/iclr-research-trends"},
     )
     with urllib.request.urlopen(request, timeout=120) as response:
@@ -59,20 +51,6 @@ def download_source(dataset_id: str, source_file: Path) -> dict:
             shutil.copyfileobj(response, output)
     temporary.replace(source_file)
     return metadata
-
-
-def normalize_keywords(value: object) -> list[str]:
-    if value is None:
-        return []
-    if isinstance(value, str):
-        return [item.strip().lower() for item in value.split(";") if item.strip()]
-    if isinstance(value, Iterable):
-        return [
-            str(item).strip().lower()
-            for item in value
-            if str(item).strip()
-        ]
-    return []
 
 
 def write_counter_csv(
@@ -89,48 +67,7 @@ def write_counter_csv(
             writer.writerow([key, count, round(100 * count / max(total, 1), 2)])
 
 
-def common_style() -> None:
-    plt.rcParams.update(
-        {
-            "font.family": "DejaVu Sans",
-            "axes.edgecolor": GRID,
-            "axes.labelcolor": MUTED,
-            "axes.titlecolor": INK,
-            "xtick.color": MUTED,
-            "ytick.color": MUTED,
-            "text.color": INK,
-        }
-    )
-
-
-def save_horizontal_bar(
-    labels: list[str],
-    values: list[int],
-    title: str,
-    subtitle: str,
-    output: Path,
-    color: str = ACCENT,
-    figsize: tuple[float, float] = (12, 8),
-) -> None:
-    fig, ax = plt.subplots(figsize=figsize, facecolor=BG)
-    ax.set_facecolor(BG)
-    positions = range(len(labels))
-    ax.barh(positions, values, color=color, alpha=0.9)
-    ax.set_yticks(list(positions), labels)
-    ax.invert_yaxis()
-    ax.set_xlabel("Papers")
-    ax.grid(axis="x", color=GRID, linewidth=0.8, alpha=0.8)
-    ax.set_axisbelow(True)
-    for spine in ("top", "right", "left"):
-        ax.spines[spine].set_visible(False)
-    ax.set_title(title, loc="left", fontsize=17, fontweight="bold", pad=22)
-    ax.text(0, 1.01, subtitle, transform=ax.transAxes, fontsize=9.5, color=MUTED)
-    fig.tight_layout()
-    fig.savefig(output, dpi=180, bbox_inches="tight", facecolor=BG)
-    plt.close(fig)
-
-
-def main(year: int) -> None:
+def main(year: int, revision: str | None = None) -> None:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     CHART_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -140,10 +77,10 @@ def main(year: int) -> None:
     baseline_year = year + 1
     baseline_prefix = f"iclr{baseline_year}"
 
-    metadata = download_source(dataset_id, source_file)
+    metadata = download_source(dataset_id, source_file, revision)
     frame = pd.read_parquet(source_file)
     frame["keywords_list"] = frame["keywords"].map(normalize_keywords)
-    frame["primary_area"] = frame["primary_area"].fillna("Unknown").astype(str).str.strip()
+    frame["primary_area"] = frame["primary_area"].fillna("").str.strip().replace("", "Unknown")
     frame["type"] = frame["type"].fillna("Unknown").astype(str).str.strip()
 
     total = len(frame)
@@ -261,12 +198,12 @@ def main(year: int) -> None:
         other_counts.update(keywords)
     enrichment_rows = []
     for keyword, count in keyword_counts.most_common(500):
-        if count < 10:
-            continue
         oral = oral_counts.get(keyword, 0)
         other = other_counts.get(keyword, 0)
-        oral_rate = oral / max(len(oral_rows), 1)
-        other_rate = other / max(len(other_rows), 1)
+        if count < 10 or not other or oral_rows.empty:
+            continue
+        oral_rate = oral / len(oral_rows)
+        other_rate = other / len(other_rows)
         enrichment_rows.append(
             {
                 "keyword": keyword,
@@ -275,7 +212,7 @@ def main(year: int) -> None:
                 "other": other,
                 "oral_rate": round(oral_rate, 6),
                 "other_rate": round(other_rate, 6),
-                "enrichment": round(oral_rate / max(other_rate, 0.0001), 2),
+                "enrichment": round(oral_rate / other_rate, 2),
             }
         )
     enrichment_rows.sort(key=lambda row: row["enrichment"], reverse=True)
@@ -324,48 +261,45 @@ def main(year: int) -> None:
         json.dump(snapshot, handle, ensure_ascii=False, indent=2)
         handle.write("\n")
 
-    common_style()
-    area_items = area_counts.most_common()
+    chart_source = f"{dataset_id} · revision {metadata['sha'][:8]} · {total:,} accepted papers"
+    area_items = area_counts.most_common(12)
     save_horizontal_bar(
-        [textwrap.shorten(key, width=64, placeholder="...") for key, _ in area_items],
+        [key for key, _ in area_items],
         [value for _, value in area_items],
-        f"ICLR {year} primary areas",
-        f"accepted papers; OpenReview snapshot: {source_display}",
+        f"ICLR {year} · Top 12 primary areas",
+        chart_source,
         CHART_DIR / f"{prefix}_area_distribution.png",
     )
     save_horizontal_bar(
         [key for key, _ in keyword_counts.most_common(25)],
         [value for _, value in keyword_counts.most_common(25)],
         f"ICLR {year} top author keywords",
-        f"accepted papers; OpenReview snapshot: {source_display}",
+        chart_source,
         CHART_DIR / f"{prefix}_top25_keywords.png",
-        figsize=(12, 7.5),
     )
     save_horizontal_bar(
         [group["label"] for _, group in sorted_groups],
         [group["total_keyword_hits"] for _, group in sorted_groups],
         f"ICLR {year} thematic keyword groups",
-        f"Keyword hits; accepted papers; OpenReview snapshot: {source_display}",
+        chart_source,
         CHART_DIR / f"{prefix}_trend_groups.png",
-        figsize=(12, 7),
+        xlabel="Keyword hits",
     )
     save_horizontal_bar(
         [row["keyword"] for row in enrichment_rows[:20]],
-        [row["total"] for row in enrichment_rows[:20]],
+        [row["enrichment"] for row in enrichment_rows[:20]],
         f"ICLR {year} oral-enriched keywords",
-        f"Bubble count is total appearances; oral/non-oral ratio in CSV",
+        chart_source,
         CHART_DIR / f"{prefix}_oral_enrichment.png",
-        color=ACCENT_2,
-        figsize=(12, 7.5),
+        xlabel="Oral / non-Oral keyword prevalence (×)",
+        ratio=True,
     )
     save_horizontal_bar(
         [key for key, _ in type_counts.most_common()],
         [value for _, value in type_counts.most_common()],
         f"ICLR {year} presentation mix",
-        "Accepted papers grouped by presentation type",
+        chart_source,
         CHART_DIR / f"{prefix}_presentation_mix.png",
-        color=ACCENT_2,
-        figsize=(9, 4.8),
     )
 
     top_areas = area_counts.most_common(5)
@@ -375,7 +309,7 @@ def main(year: int) -> None:
         for _, group in sorted_groups[:10]
     ]
     lines = [
-        f"# ICLR {year} accepted-paper snapshot",
+        f"# ICLR {year} accepted-paper analysis",
         "",
         f"- **Source:** [{dataset_id}]({snapshot['source_url']})",
         f"- **OpenReview venue:** {snapshot['openreview_url']}",
@@ -407,5 +341,6 @@ def main(year: int) -> None:
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--year", type=int, choices=[2024, 2025], default=2025)
+    parser.add_argument("--revision", help="Source mirror commit SHA")
     arguments = parser.parse_args()
-    main(arguments.year)
+    main(arguments.year, arguments.revision)

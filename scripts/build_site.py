@@ -24,7 +24,11 @@ def read_json(path: Path) -> dict:
 
 def groups_as_rows(payload: dict) -> list[dict]:
     rows = []
+    if payload["total_papers"] <= 0:
+        raise ValueError("Theme counts require a nonempty analysis population")
     for group_id, group in payload["groups"].items():
+        if group["total_keyword_hits"] != sum(group["keywords"].values()):
+            raise ValueError(f"Inconsistent keyword hits for {group_id}")
         rows.append(
             {
                 "id": group_id,
@@ -55,7 +59,7 @@ def build_global_trends(years: dict) -> dict:
         }
     )
     series = []
-    for group_id in all_group_ids:
+    for style_index, group_id in enumerate(all_group_ids):
         label = next(
             (
                 indexes[year][group_id]["label"]
@@ -68,7 +72,7 @@ def build_global_trends(years: dict) -> dict:
         for year in year_order:
             group = indexes[year].get(group_id)
             rates[year] = (
-                round(100 * group["hits"] / max(years[year]["paperCount"], 1), 2)
+                round(100 * group["hits"] / years[year]["paperCount"], 2)
                 if group
                 else 0.0
             )
@@ -76,8 +80,9 @@ def build_global_trends(years: dict) -> dict:
             {
                 "id": group_id,
                 "label": label,
+                "styleIndex": style_index,
                 "rates": rates,
-                "delta": round(rates["2027"] - rates["2024"], 2),
+                "delta": round(rates["2026"] - rates["2024"], 2),
             }
         )
 
@@ -93,13 +98,14 @@ def build_global_trends(years: dict) -> dict:
             }
             for year in year_order
         ],
-        "series": sorted(series, key=lambda item: item["rates"]["2027"], reverse=True),
-        "risers": movers[:5],
-        "fallers": list(reversed(movers[-5:])),
+        "series": sorted(series, key=lambda item: item["rates"]["2026"], reverse=True),
+        "risers": [item for item in movers if item["delta"] > 0][:5],
+        "fallers": [item for item in reversed(movers) if item["delta"] < 0][:5],
         "caveat": (
-            "2024–2026 use accepted papers; 2027 currently uses active "
-            "submissions before the 2026-12-16 decision release."
+            "Rankings use the 2024–2026 accepted-paper datasets. ICLR 2027 "
+            f"shows {years['2027']['population']} separately."
         ),
+        "changeYears": [2024, 2026],
     }
 
 
@@ -130,10 +136,15 @@ def main() -> None:
     keywords_2027 = read_csv(DATA_DIR / "iclr2027_keywords.csv")
     areas_2027 = read_csv(DATA_DIR / "iclr2027_areas.csv")
     comparison_2027 = read_csv(DATA_DIR / "iclr2027_vs_iclr2026_groups.csv")
+    if (
+        groups_2027["total_papers"] != meta_2027["analysis_rows"]
+        or sum(meta_2027["status_counts"].values()) != meta_2027["snapshot_rows"]
+    ):
+        raise ValueError("ICLR 2027 aggregates and snapshot metadata disagree")
 
     report = {
         "title": "ICLR Research Trends",
-        "subtitle": "Reproducible submission and topic analysis across ICLR editions.",
+        "subtitle": "Accepted-paper and public submission topic analysis across ICLR 2024–2027.",
         "sourceRepository": "https://github.com/ZTCY/iclr-research-trends",
         "years": {
             "2024": {
@@ -147,7 +158,7 @@ def main() -> None:
                 "sourceDate": meta_2024["source_last_modified_hkt"],
                 "sourceUrl": meta_2024["source_url"],
                 "description": (
-                    "Fixed historical baseline of accepted papers with "
+                    "Accepted-paper dataset with "
                     "author-supplied keywords, OpenReview primary areas, and "
                     "presentation types."
                 ),
@@ -207,7 +218,7 @@ def main() -> None:
                 "sourceDate": meta_2025["source_last_modified_hkt"],
                 "sourceUrl": meta_2025["source_url"],
                 "description": (
-                    "Fixed historical baseline of accepted papers with "
+                    "Accepted-paper dataset with "
                     "author-supplied keywords, OpenReview primary areas, and "
                     "presentation types."
                 ),
@@ -263,10 +274,15 @@ def main() -> None:
                 "population": "accepted papers",
                 "paperCount": groups_2026["total_papers"],
                 "publicRecords": groups_2026["total_papers"],
+                "sourceUrl": "https://github.com/DmytroLopushanskyy/iclr2026-affiliations/tree/aaba2cfca6c66daf19003d9bfaace30ba61fe126",
+                "sourceRevision": "aaba2cfca6c66daf19003d9bfaace30ba61fe126",
+                "sourceDate": "2026-05-09",
+                "status": [
+                    {"label": label, "count": count}
+                    for label, count in groups_2026["presentation_counts"].items()
+                ],
                 "description": (
-                    "Keyword frequency and topic analysis of 5,356 accepted "
-                    "papers, based on author-supplied keywords and OpenReview "
-                    "primary areas."
+                    "Accepted-paper dataset with author keywords and OpenReview primary areas."
                 ),
                 "areas": [
                     {
@@ -311,11 +327,7 @@ def main() -> None:
                 "sourceDate": meta_2027["source_last_modified_hkt"],
                 "sourceUrl": meta_2027["source_url"],
                 "sourceLicense": meta_2027["source_license"],
-                "description": (
-                    "Live public submission snapshot from OpenReview. Before the "
-                    "decision release, the analysis uses active submissions rather "
-                    "than accepted papers."
-                ),
+                "description": meta_2027["note"],
                 "status": [
                     {"label": label.replace("_", " "), "count": count}
                     for label, count in meta_2027["status_counts"].items()

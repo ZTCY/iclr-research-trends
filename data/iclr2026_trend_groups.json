@@ -1,9 +1,12 @@
 {
   "total_papers": 5356,
+  "presentation_counts": {
+    "Oral": 225,
+    "Poster": 5131
+  },
   "groups": {
     "LLM_General": {
       "label": "LLM (General)",
-      "icon": "🔥",
       "total_keyword_hits": 998,
       "keywords": {
         "large language model": 204,
@@ -17,7 +20,6 @@
     },
     "Reinforcement_Learning": {
       "label": "Reinforcement Learning & RLHF",
-      "icon": "🚀",
       "total_keyword_hits": 552,
       "keywords": {
         "reinforcement learning": 408,
@@ -33,7 +35,6 @@
     },
     "Diffusion_Flow": {
       "label": "Diffusion & Flow Models",
-      "icon": "🔥",
       "total_keyword_hits": 409,
       "keywords": {
         "diffusion": 51,
@@ -46,30 +47,9 @@
         "discrete diffusion": 21
       }
     },
-    "Multimodal_VLM": {
-      "label": "Multimodal / Vision-Language",
-      "icon": "📈",
-      "total_keyword_hits": 331,
-      "keywords": {
-        "multimodal": 25,
-        "vision-language": 3,
-        "vlm": 19,
-        "visual question answering": 9,
-        "cross-modal": 1,
-        "multimodal learning": 42,
-        "multimodal large language model": 33,
-        "multimodal large language models": 53,
-        "vision language model": 21,
-        "vision language models": 28,
-        "vision-language model": 20,
-        "vision-language models": 52,
-        "multimodal reasoning": 25
-      }
-    },
     "Alignment_Safety": {
       "label": "Alignment / Safety",
-      "icon": "📈",
-      "total_keyword_hits": 243,
+      "total_keyword_hits": 245,
       "keywords": {
         "alignment": 47,
         "safety": 48,
@@ -80,33 +60,22 @@
         "fairness": 19,
         "bias": 8,
         "guardrail": 1,
-        "machine unlearning": 25
-      }
-    },
-    "Reasoning_CoT": {
-      "label": "Reasoning / CoT / Test-Time Scaling",
-      "icon": "🔥",
-      "total_keyword_hits": 218,
-      "keywords": {
-        "reasoning": 153,
-        "chain-of-thought": 24,
-        "cot": 2,
-        "test-time compute": 6,
-        "test-time scaling": 31,
-        "self-reflection": 2
+        "machine unlearning": 25,
+        "privacy auditing": 2
       }
     },
     "Efficient_Inference": {
       "label": "Efficient Training & Inference",
-      "icon": "⚡",
-      "total_keyword_hits": 195,
+      "total_keyword_hits": 243,
       "keywords": {
         "efficient": 2,
+        "efficiency": 37,
         "compression": 16,
         "pruning": 12,
         "quantization": 41,
         "distillation": 10,
         "knowledge distillation": 36,
+        "sparsity": 11,
         "moe": 9,
         "mixture-of-experts": 19,
         "low-rank": 3,
@@ -117,9 +86,36 @@
         "training efficiency": 3
       }
     },
+    "Reasoning_CoT": {
+      "label": "Reasoning / CoT / Test-Time Scaling",
+      "total_keyword_hits": 218,
+      "keywords": {
+        "reasoning": 153,
+        "chain-of-thought": 24,
+        "cot": 2,
+        "test-time compute": 6,
+        "test-time scaling": 31,
+        "self-reflection": 2
+      }
+    },
+    "Multimodal_VLM": {
+      "label": "Multimodal / Vision-Language",
+      "total_keyword_hits": 203,
+      "keywords": {
+        "multimodal": 25,
+        "vision-language": 3,
+        "vlm": 19,
+        "vision-language model": 20,
+        "vision-language models": 52,
+        "vision language model": 21,
+        "vision language models": 28,
+        "visual question answering": 9,
+        "cross-modal": 1,
+        "multimodal reasoning": 25
+      }
+    },
     "Interpretability": {
       "label": "Interpretability",
-      "icon": "🧠",
       "total_keyword_hits": 169,
       "keywords": {
         "interpretability": 99,
@@ -130,7 +126,6 @@
     },
     "Agents_ToolUse": {
       "label": "Agents / Tool Use",
-      "icon": "🚀",
       "total_keyword_hits": 152,
       "keywords": {
         "agent": 50,
@@ -144,19 +139,21 @@
         "llm agents": 24
       }
     },
-    "Privacy_Federated": {
-      "label": "Privacy / Federated",
-      "icon": "🔒",
-      "total_keyword_hits": 142,
+    "Robotics_Embodied": {
+      "label": "Robotics / Embodied AI",
+      "total_keyword_hits": 120,
       "keywords": {
-        "privacy": 26,
-        "differential privacy": 25,
-        "federated learning": 41
+        "robotics": 36,
+        "robot learning": 17,
+        "embodied ai": 21,
+        "manipulation": 7,
+        "vision-language-action": 2,
+        "vla": 7,
+        "autonomous driving": 30
       }
     },
     "WorldModels_Video": {
       "label": "World Models / Video Generation",
-      "icon": "🌍",
       "total_keyword_hits": 104,
       "keywords": {
         "world model": 19,
@@ -168,20 +165,17 @@
         "latent dynamics": 2
       }
     },
-    "Robotics_Embodied": {
-      "label": "Robotics / Embodied AI",
-      "icon": "🤖",
-      "total_keyword_hits": 94,
+    "Privacy_Federated": {
+      "label": "Privacy / Federated Learning",
+      "total_keyword_hits": 92,
       "keywords": {
-        "robotics": 36,
-        "embodied ai": 21,
-        "manipulation": 7,
-        "autonomous driving": 30
+        "privacy": 26,
+        "differential privacy": 25,
+        "federated learning": 41
       }
     },
     "3D_Spatial": {
-      "label": "3D / Spatial / Neural Rendering",
-      "icon": "🎨",
+      "label": "3D / Spatial / Rendering",
       "total_keyword_hits": 80,
       "keywords": {
         "3d": 4,
@@ -195,7 +189,6 @@
     },
     "Graph_Learning": {
       "label": "Graph Learning",
-      "icon": "🔗",
       "total_keyword_hits": 71,
       "keywords": {
         "graph neural network": 20,
@@ -205,18 +198,17 @@
       }
     },
     "TimeSeries_Forecasting": {
-      "label": "Time Series / Forecasting",
-      "icon": "📊",
-      "total_keyword_hits": 56,
+      "label": "Time Series / Dynamical Systems",
+      "total_keyword_hits": 68,
       "keywords": {
         "time series": 25,
         "time series forecasting": 25,
-        "forecasting": 6
+        "forecasting": 6,
+        "dynamical systems": 12
       }
     },
     "Scientific_ML": {
       "label": "Scientific ML / AI4Science",
-      "icon": "🔬",
       "total_keyword_hits": 37,
       "keywords": {
         "protein": 6,

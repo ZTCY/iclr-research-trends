@@ -1,5 +1,18 @@
 """Shared keyword-to-theme taxonomy for ICLR trend reports."""
 
+from collections.abc import Iterable
+
+
+def normalize_keywords(value: object) -> list[str]:
+    items = value.split(";") if isinstance(value, str) else value
+    if not isinstance(items, Iterable):
+        return []
+    normalized = (
+        item.strip().lower() for item in items if isinstance(item, str)
+    )
+    return list(dict.fromkeys(keyword for keyword in normalized if len(keyword) > 1))
+
+
 TREND_GROUPS = {
     "LLM_General": {
         "label": "LLM (General)",

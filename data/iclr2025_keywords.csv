@@ -75,10 +75,10 @@ memorization,19,0.51
 robotics,19,0.51
 pre-training,19,0.51
 scaling laws,19,0.51
-inverse problems,19,0.51
 online learning,19,0.51
 multimodal large language models,18,0.49
 feature learning,18,0.49
+inverse problems,18,0.49
 foundation model,18,0.49
 retrieval-augmented generation,18,0.49
 3d gaussian splatting,18,0.49
@@ -177,7 +177,6 @@ video understanding,9,0.24
 bilevel optimization,9,0.24
 forecasting,9,0.24
 dynamical systems,9,0.24
-vision transformer,9,0.24
 lifelong learning,9,0.24
 scaling,9,0.24
 computational neuroscience,9,0.24
@@ -203,6 +202,7 @@ calibration,8,0.22
 datasets,8,0.22
 sparse autoencoders,8,0.22
 llm agents,8,0.22
+vision transformer,8,0.22
 combinatorial optimization,8,0.22
 partial differential equations,8,0.22
 multilingual,8,0.22

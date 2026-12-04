@@ -4,7 +4,7 @@ reinforcement learning,408,7.62
 large language model,204,3.81
 llm,201,3.75
 diffusion models,163,3.04
-benchmark,160,2.99
+benchmark,159,2.97
 reasoning,153,2.86
 representation learning,105,1.96
 interpretability,99,1.85
@@ -35,7 +35,7 @@ quantization,41,0.77
 federated learning,41,0.77
 robustness,41,0.77
 uncertainty quantification,41,0.77
-optimization,40,0.75
+optimization,39,0.73
 llm reasoning,39,0.73
 ai safety,39,0.73
 computer vision,37,0.69
@@ -97,11 +97,11 @@ post-training,21,0.39
 rlhf,21,0.39
 embodied ai,21,0.39
 discrete diffusion,21,0.39
-novel view synthesis,21,0.39
 exploration,20,0.37
 graph neural network,20,0.37
 neuroscience,20,0.37
 retrieval-augmented generation,20,0.37
+novel view synthesis,20,0.37
 test-time adaptation,20,0.37
 adversarial robustness,20,0.37
 multi-agent system,20,0.37
@@ -228,7 +228,6 @@ linear attention,11,0.21
 classifier-free guidance,11,0.21
 3d vision,11,0.21
 benchmarks,10,0.19
-optimal control,10,0.19
 security,10,0.19
 learning dynamics,10,0.19
 causality,10,0.19
@@ -251,6 +250,7 @@ distillation,10,0.19
 sim-to-real,10,0.19
 dpo,9,0.17
 eeg,9,0.17
+optimal control,9,0.17
 video editing,9,0.17
 scaling,9,0.17
 partial differential equations,9,0.17

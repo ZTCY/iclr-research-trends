@@ -1,7 +1,7 @@
 const numberFormat = new Intl.NumberFormat("en-US");
 const pctFormat = new Intl.NumberFormat("en-US", {
-  minimumFractionDigits: 1,
-  maximumFractionDigits: 1,
+  minimumFractionDigits: 2,
+  maximumFractionDigits: 2,
 });
 
 function escapeHtml(value) {
@@ -14,7 +14,7 @@ function escapeHtml(value) {
 
 function tableRows(rows, valueKey, label, percentKey) {
   return `
-    <thead><tr><th>${escapeHtml(label)}</th><th class="number">Count</th>${percentKey ? '<th class="number">Share</th>' : ""}</tr></thead>
+    <thead><tr><th>${escapeHtml(label)}</th><th class="number">Papers</th>${percentKey ? '<th class="number">Sample share</th>' : ""}</tr></thead>
     <tbody>
       ${rows.map((row) => `
         <tr>
@@ -29,6 +29,12 @@ function metric(label, value) {
   return `<div class="metric"><span>${escapeHtml(label)}</span><strong>${value}</strong></div>`;
 }
 
+function sourceDetails(year) {
+  const isMirror = year.year !== 2026;
+  const url = isMirror ? `${year.sourceUrl}/tree/${year.sourceRevision}` : year.sourceUrl;
+  return `<a href="${escapeHtml(url)}">Source revision ${escapeHtml(year.sourceRevision.slice(0, 8))}</a> · ${isMirror ? "Mirror revision date" : "Commit date"} ${escapeHtml(year.sourceDate)}`;
+}
+
 function showView(name) {
   const allowed = new Set(["2024", "2025", "2026", "2027", "history"]);
   const view = allowed.has(name) ? name : "2027";
@@ -38,7 +44,8 @@ function showView(name) {
   document.querySelectorAll(".tab").forEach((tab) => {
     const active = tab.dataset.view === view;
     tab.classList.toggle("active", active);
-    tab.setAttribute("aria-selected", String(active));
+    if (active) tab.setAttribute("aria-current", "page");
+    else tab.removeAttribute("aria-current");
   });
   document.title = view === "history"
     ? "History · ICLR Research Trends"
@@ -48,9 +55,9 @@ function showView(name) {
 function render2027(year) {
   const phase = document.querySelector("#phase-2027");
   phase.innerHTML = `
-    <span class="phase-label">${year.phase === "pre_decision" ? "PRE-DECISION" : "DECISION-AWARE"}</span>
+    <span class="phase-label">ANALYSIS POPULATION</span>
     <strong>${escapeHtml(year.population)}</strong>
-    <p>Source ${escapeHtml(year.sourceDate)}. ${escapeHtml(year.description)}</p>`;
+    <p>${sourceDetails(year)}. ${escapeHtml(year.description)}</p>`;
 
   document.querySelector("#metrics-2027").innerHTML = [
     metric("Public records", numberFormat.format(year.publicRecords)),
@@ -62,10 +69,15 @@ function render2027(year) {
   document.querySelector("#chart-2027-keywords").src = year.charts.keywords;
   document.querySelector("#chart-2027-areas").src = year.charts.areas;
   document.querySelector("#chart-2027-groups").src = year.charts.groups;
+  document.querySelector("#chart-2027-status").src = year.charts.status;
   document.querySelector("#areas-2027").innerHTML = tableRows(year.areas.slice(0, 12), "count", "Area", "pct");
-  document.querySelector("#keywords-2027").innerHTML = tableRows(year.keywords.slice(0, 20), "count", "Keyword", "pct");
+  document.querySelector("#keywords-2027").innerHTML = tableRows(year.keywords.slice(0, 25), "count", "Keyword", "pct");
+  document.querySelector("#comparison-title-2027").textContent = `2027 ${year.population} vs. 2026 accepted papers`;
+  document.querySelector("#comparison-note-2027").textContent = year.phase === "pre_decision"
+    ? "Different populations. Keyword hits per 100 papers in each population."
+    : "Keyword hits per 100 accepted papers in each source.";
   document.querySelector("#comparison-2027").innerHTML = `
-    <thead><tr><th>Theme</th><th class="number">2027 / 100</th><th class="number">2026 / 100</th><th class="number">Δ</th></tr></thead>
+    <thead><tr><th>Theme</th><th class="number">2027</th><th class="number">2026</th><th class="number">2027 − 2026</th></tr></thead>
     <tbody>${year.comparison.map((row) => `
       <tr>
         <td>${escapeHtml(row.label)}</td>
@@ -78,14 +90,14 @@ function render2027(year) {
 
 function render2026(year) {
   document.querySelector("#phase-2026").innerHTML = `
-    <span class="phase-label">FROZEN BASELINE</span>
-    <strong>5,356 accepted papers</strong>
-    <p>Author keywords, primary areas, and oral-presentation enrichment.</p>`;
+    <span class="phase-label">ANALYSIS POPULATION</span>
+    <strong>${numberFormat.format(year.paperCount)} accepted papers in source</strong>
+    <p>${sourceDetails(year)}.</p>`;
   document.querySelector("#metrics-2026").innerHTML = [
-    metric("Accepted papers", numberFormat.format(year.paperCount)),
+    metric("Papers in dataset", numberFormat.format(year.paperCount)),
     metric("Primary areas", year.areas.length),
     metric("Themes tracked", year.groups.length),
-    metric("Oral-enriched keywords", numberFormat.format(year.enrichment.length)),
+    metric("Presentation types", year.status.length),
   ].join("");
 
   document.querySelector("#chart-2026-hero").src = year.charts.hero;
@@ -105,9 +117,9 @@ function render2026(year) {
 
 function render2024(year) {
   document.querySelector("#phase-2024").innerHTML = `
-    <span class="phase-label">FIXED BASELINE</span>
-    <strong>2,260 accepted papers</strong>
-    <p>${year.status.map((item) => `${numberFormat.format(item.count)} ${escapeHtml(item.label)}`).join(", ")}.</p>`;
+    <span class="phase-label">ANALYSIS POPULATION</span>
+    <strong>${numberFormat.format(year.paperCount)} accepted papers in source</strong>
+    <p>${year.status.map((item) => `${numberFormat.format(item.count)} ${escapeHtml(item.label)}`).join(", ")}. ${sourceDetails(year)}.</p>`;
   document.querySelector("#metrics-2024").innerHTML = [
     metric("Accepted papers", numberFormat.format(year.paperCount)),
     metric("Primary areas", year.areas.length),
@@ -129,22 +141,22 @@ function render2024(year) {
       <tr><td>${escapeHtml(row.label)}</td><td class="number">${numberFormat.format(row.total)}</td><td class="number">${row.enrichment.toFixed(2)}×</td></tr>`).join("")}
     </tbody>`;
   document.querySelector("#comparison-2024").innerHTML = `
-    <thead><tr><th>Theme</th><th class="number">2024 / 100</th><th class="number">2025 / 100</th><th class="number">Δ</th></tr></thead>
+    <thead><tr><th>Theme</th><th class="number">2024</th><th class="number">2025</th><th class="number">2025 − 2024</th></tr></thead>
     <tbody>${year.comparison.map((row) => `
       <tr>
         <td>${escapeHtml(row.label)}</td>
         <td class="number">${pctFormat.format(row.currentRate)}</td>
         <td class="number">${pctFormat.format(row.baselineRate)}</td>
-        <td class="number ${row.delta >= 0 ? "delta-positive" : "delta-negative"}">${row.delta >= 0 ? "+" : ""}${pctFormat.format(row.delta)}</td>
+        <td class="number ${row.delta <= 0 ? "delta-positive" : "delta-negative"}">${row.delta <= 0 ? "+" : ""}${pctFormat.format(-row.delta || 0)}</td>
       </tr>`).join("")}
     </tbody>`;
 }
 
 function render2025(year) {
   document.querySelector("#phase-2025").innerHTML = `
-    <span class="phase-label">FIXED BASELINE</span>
-    <strong>3,703 accepted papers</strong>
-    <p>213 Oral, 380 Spotlight, and 3,110 Poster presentations.</p>`;
+    <span class="phase-label">ANALYSIS POPULATION</span>
+    <strong>${numberFormat.format(year.paperCount)} accepted papers in source</strong>
+    <p>${year.status.map((item) => `${numberFormat.format(item.count)} ${escapeHtml(item.label)}`).join(", ")}. ${sourceDetails(year)}.</p>`;
   document.querySelector("#metrics-2025").innerHTML = [
     metric("Accepted papers", numberFormat.format(year.paperCount)),
     metric("Primary areas", year.areas.length),
@@ -166,13 +178,13 @@ function render2025(year) {
       <tr><td>${escapeHtml(row.label)}</td><td class="number">${numberFormat.format(row.total)}</td><td class="number">${row.enrichment.toFixed(2)}×</td></tr>`).join("")}
     </tbody>`;
   document.querySelector("#comparison-2025").innerHTML = `
-    <thead><tr><th>Theme</th><th class="number">2025 / 100</th><th class="number">2026 / 100</th><th class="number">Δ</th></tr></thead>
+    <thead><tr><th>Theme</th><th class="number">2025</th><th class="number">2026</th><th class="number">2026 − 2025</th></tr></thead>
     <tbody>${year.comparison.map((row) => `
       <tr>
         <td>${escapeHtml(row.label)}</td>
         <td class="number">${pctFormat.format(row.currentRate)}</td>
         <td class="number">${pctFormat.format(row.baselineRate)}</td>
-        <td class="number ${row.delta >= 0 ? "delta-positive" : "delta-negative"}">${row.delta >= 0 ? "+" : ""}${pctFormat.format(row.delta)}</td>
+        <td class="number ${row.delta <= 0 ? "delta-positive" : "delta-negative"}">${row.delta <= 0 ? "+" : ""}${pctFormat.format(-row.delta || 0)}</td>
       </tr>`).join("")}
     </tbody>`;
 }
@@ -188,10 +200,11 @@ function renderGlobalTrends(data) {
 
   const selected = [...data.risers.slice(0, 4), ...data.fallers.slice(0, 4)]
     .filter((item, index, items) => items.findIndex((candidate) => candidate.id === item.id) === index);
-  const colors = ["#1f6868", "#456f9b", "#c96d45", "#7a8f4b", "#8b6c9c", "#b08a35", "#5d7c89", "#a64d5c"];
-  const width = 1100;
-  const height = 430;
-  const margin = { top: 20, right: 30, bottom: 52, left: 64 };
+  const colors = ["#0072b2", "#b04400", "#007b5b", "#984678", "#63441d", "#386678", "#6a4a8a", "#334155"];
+  const colorFor = (item) => colors[item.styleIndex % colors.length];
+  const width = 760;
+  const height = 380;
+  const margin = { top: 36, right: 32, bottom: 42, left: 44 };
   const plotWidth = width - margin.left - margin.right;
   const plotHeight = height - margin.top - margin.bottom;
   const xPositions = data.years.map((_, index) => (
@@ -203,31 +216,43 @@ function renderGlobalTrends(data) {
   const tickValues = [0, yMax / 4, yMax / 2, (3 * yMax) / 4, yMax];
 
   const grid = tickValues.map((tick) => `
-    <line x1="${margin.left}" y1="${y(tick)}" x2="${width - margin.right}" y2="${y(tick)}" stroke="#d9d8cf" stroke-width="1" />
-    <text x="${margin.left - 12}" y="${y(tick) + 4}" text-anchor="end" fill="#67737a" font-size="11">${pctFormat.format(tick)}</text>
+    <line class="trend-grid" x1="${margin.left}" y1="${y(tick)}" x2="${width - margin.right}" y2="${y(tick)}" stroke-width="1" />
+    <text x="${margin.left - 8}" y="${y(tick) + 4}" text-anchor="end" font-size="13">${numberFormat.format(tick)}</text>
   `).join("");
   const yearLabels = data.years.map((year, index) => `
-    <text x="${xPositions[index]}" y="${height - 20}" text-anchor="middle" fill="#667085" font-size="12" font-weight="600">${year.year}</text>
+    <text x="${xPositions[index]}" y="${height - 14}" text-anchor="middle" font-size="14" font-weight="600">${year.year}</text>
   `).join("");
   const lines = selected.map((item, index) => {
-    const color = colors[index % colors.length];
+    const color = colorFor(item);
+    const marker = item.styleIndex < colors.length ? "circle" : "rect";
     const values = data.years.map((year) => item.rates[year.year]);
     const points = values.map((value, yearIndex) => [xPositions[yearIndex], y(value)]);
-    return `
-      <polyline points="${points.map((point) => point.join(",")).join(" ")}" fill="none" stroke="${color}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-      ${points.map((point) => `<circle cx="${point[0]}" cy="${point[1]}" r="5" fill="${color}" stroke="#fffdf7" stroke-width="2" />`).join("")}
-    `;
+    return `<g class="trend-series" id="trend-line-${index}">
+      <polyline points="${points.slice(0, -1).map((point) => point.join(",")).join(" ")}" fill="none" stroke="${color}" stroke-width="3" stroke-linecap="round" />
+      <polyline points="${points.slice(-2).map((point) => point.join(",")).join(" ")}" fill="none" stroke="${color}" stroke-width="3" stroke-dasharray="5 5" />
+      ${points.map(([x, y], yearIndex) => {
+        const position = marker === "circle" ? `cx="${x}" cy="${y}" r="5"` : `x="${x - 4}" y="${y - 4}" width="8" height="8"`;
+        return `<${marker} data-point ${position} fill="${color}" stroke="var(--surface)" stroke-width="1.5"><title>${escapeHtml(item.label)} · ${data.years[yearIndex].year} · ${pctFormat.format(values[yearIndex])} hits per 100 papers</title></${marker}>`;
+      }).join("")}
+    </g>`;
   }).join("");
   document.querySelector("#trend-chart").innerHTML = `
-    <svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="Theme trajectories from ICLR 2024 through ICLR 2027">
+    <svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="Theme trajectories from ICLR 2024 through ICLR 2027. Exact values follow in the table.">
+      <text x="${margin.left}" y="17" font-size="14">Keyword hits per 100 papers</text>
       ${grid}${yearLabels}${lines}
     </svg>`;
   document.querySelector("#trend-legend").innerHTML = selected.map((item, index) => `
-    <span class="legend-item"><span class="legend-swatch" style="background:${colors[index % colors.length]}"></span>${escapeHtml(item.label)}</span>
+    <button class="legend-item" type="button" aria-pressed="true" aria-controls="trend-line-${index}"><span class="legend-key" style="color:${colorFor(item)}" aria-hidden="true">${item.styleIndex < colors.length ? "●" : "■"}</span>${escapeHtml(item.label)}</button>
   `).join("");
+  document.querySelectorAll("#trend-legend button").forEach((button) => {
+    button.addEventListener("click", () => {
+      const visible = button.getAttribute("aria-pressed") !== "true";
+      button.setAttribute("aria-pressed", String(visible));
+      document.getElementById(button.getAttribute("aria-controls")).setAttribute("aria-hidden", String(!visible));
+    });
+  });
 
-  const firstYear = data.years[0].year;
-  const lastYear = data.years[data.years.length - 1].year;
+  const [firstYear, lastYear] = data.changeYears;
   const renderMovers = (items, rising) => items.map((item) => `
     <div class="mover">
       <div><strong>${escapeHtml(item.label)}</strong><br><span>${firstYear} ${pctFormat.format(item.rates[firstYear])} → ${lastYear} ${pctFormat.format(item.rates[lastYear])} per 100</span></div>
@@ -246,7 +271,8 @@ function renderGlobalTrends(data) {
     </tbody>`;
 }
 
-fetch(`site/data/report.json?v=${Date.now()}`)
+const loadStatus = document.querySelector("#load-status");
+fetch("site/data/report.json", { cache: "no-cache" })
   .then((response) => {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     return response.json();
@@ -257,16 +283,31 @@ fetch(`site/data/report.json?v=${Date.now()}`)
     render2025(report.years["2025"]);
     render2024(report.years["2024"]);
     renderGlobalTrends(report.globalTrends);
+    document.querySelectorAll(".chart-card img").forEach((chart) => {
+      const link = document.createElement("a");
+      const viewport = document.createElement("div");
+      link.href = chart.src;
+      link.setAttribute("aria-label", `Open full-size chart: ${chart.alt}`);
+      viewport.className = "chart-image";
+      viewport.tabIndex = 0;
+      viewport.setAttribute("role", "region");
+      viewport.setAttribute("aria-label", `Scrollable image: ${chart.alt}`);
+      chart.before(viewport);
+      viewport.append(link);
+      link.append(chart);
+    });
+    document.querySelectorAll(".table-scroll").forEach((region) => {
+      region.tabIndex = 0;
+      region.setAttribute("role", "region");
+      region.setAttribute("aria-label", region.parentElement.querySelector("h2, h3").textContent);
+    });
+    loadStatus.hidden = true;
   })
   .catch((error) => {
-    document.querySelector("main").innerHTML = `
-      <div class="table-card"><h2>Could not load trend data</h2><p>${escapeHtml(error.message)}</p></div>`;
+    loadStatus.textContent = `Could not load trend data (${error.message}). Reload the page to retry.`;
   });
 
-document.querySelectorAll(".tab").forEach((tab) => {
-  tab.addEventListener("click", () => {
-    location.hash = tab.dataset.view;
-  });
+window.addEventListener("hashchange", () => {
+  if (location.hash !== "#methodology") showView(location.hash.slice(1));
 });
-window.addEventListener("hashchange", () => showView(location.hash.slice(1)));
 showView(location.hash.slice(1));

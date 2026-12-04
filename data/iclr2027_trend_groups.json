@@ -1,16 +1,16 @@
 {
   "conference": "ICLR 2027",
   "population": "active submissions",
-  "total_papers": 33272,
+  "total_papers": 33268,
   "groups": {
     "LLM_General": {
       "label": "LLM (General)",
-      "total_keyword_hits": 4135,
+      "total_keyword_hits": 4134,
       "keywords": {
         "large language model": 435,
         "large language models": 2536,
         "llm": 594,
-        "llms": 233,
+        "llms": 232,
         "language model": 49,
         "language models": 224,
         "language modeling": 64
@@ -49,21 +49,21 @@
     },
     "Diffusion_Flow": {
       "label": "Diffusion & Flow Models",
-      "total_keyword_hits": 1582,
+      "total_keyword_hits": 1580,
       "keywords": {
         "diffusion": 132,
         "diffusion model": 150,
-        "diffusion models": 648,
+        "diffusion models": 647,
         "flow matching": 560,
         "rectified flow": 21,
         "consistency model": 1,
         "denoising": 7,
-        "discrete diffusion": 63
+        "discrete diffusion": 62
       }
     },
     "Efficient_Inference": {
       "label": "Efficient Training & Inference",
-      "total_keyword_hits": 1380,
+      "total_keyword_hits": 1379,
       "keywords": {
         "efficient": 9,
         "efficiency": 75,
@@ -74,7 +74,7 @@
         "knowledge distillation": 346,
         "sparsity": 30,
         "moe": 34,
-        "mixture-of-experts": 175,
+        "mixture-of-experts": 174,
         "low-rank": 13,
         "lora": 124,
         "parameter-efficient": 2,
@@ -85,9 +85,9 @@
     },
     "Interpretability": {
       "label": "Interpretability",
-      "total_keyword_hits": 1167,
+      "total_keyword_hits": 1166,
       "keywords": {
-        "interpretability": 461,
+        "interpretability": 460,
         "mechanistic interpretability": 629,
         "explainability": 53,
         "attribution": 24

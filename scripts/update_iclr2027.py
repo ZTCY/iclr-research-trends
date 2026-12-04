@@ -10,24 +10,22 @@ identified from the venue/status fields.
 
 from __future__ import annotations
 
+import argparse
 import csv
 import json
 import re
 import shutil
-import textwrap
 import urllib.request
 from collections import Counter
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Iterable
 
-import matplotlib
 import pandas as pd
 
-matplotlib.use("Agg")
-import matplotlib.pyplot as plt  # noqa: E402
+from chart_style import save_horizontal_bar
 
-from trend_taxonomy import TREND_GROUPS  # noqa: E402
+from trend_taxonomy import TREND_GROUPS, normalize_keywords
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
@@ -42,12 +40,6 @@ DATASET_PARQUET = (
     "/resolve/main/data/submissions.parquet?download=true"
 )
 
-BG = "#F7F5EF"
-INK = "#17202A"
-MUTED = "#667085"
-ACCENT = "#26666B"
-ACCENT_2 = "#D47A53"
-GRID = "#D7D9D2"
 
 
 def request_json(url: str) -> dict:
@@ -59,12 +51,12 @@ def request_json(url: str) -> dict:
         return json.load(response)
 
 
-def download_parquet() -> dict:
+def download_parquet(revision: str | None) -> dict:
     SOURCE_DIR.mkdir(parents=True, exist_ok=True)
-    metadata = request_json(DATASET_API)
+    metadata = request_json(f"{DATASET_API}/revision/{revision}" if revision else DATASET_API)
     temporary = SOURCE_FILE.with_suffix(".parquet.tmp")
     request = urllib.request.Request(
-        DATASET_PARQUET,
+        DATASET_PARQUET.replace("/resolve/main/", f"/resolve/{metadata['sha']}/"),
         headers={"User-Agent": "ZTCY/iclr-research-trends"},
     )
     with urllib.request.urlopen(request, timeout=120) as response:
@@ -74,18 +66,20 @@ def download_parquet() -> dict:
     return metadata
 
 
-def normalize_keywords(value: object) -> list[str]:
-    if value is None:
-        return []
-    if isinstance(value, str):
-        return [item.strip().lower() for item in value.split(";") if item.strip()]
-    if isinstance(value, Iterable):
-        return [
-            str(item).strip().lower()
-            for item in value
-            if str(item).strip()
-        ]
-    return []
+def select_population(frame: pd.DataFrame) -> tuple[pd.DataFrame, bool]:
+    status = frame["status"].fillna("").str.strip().str.lower().str.replace("_", " ")
+    venue = frame["venue"].fillna("").str.strip().str.lower()
+    accepted_labels = r"(?:accept(?:ed)?(?: \((?:oral|poster|spotlight)\))?|oral|poster|spotlight)"
+    excluded = r"withdrawn|rejected"
+    accepted = (
+        status.str.fullmatch(accepted_labels)
+        | venue.str.fullmatch(rf"iclr 2027(?: conference)? {accepted_labels}")
+    ) & ~status.str.contains(excluded) & ~venue.str.contains(excluded)
+    decisions_available = bool(accepted.any())
+    population = frame[accepted] if decisions_available else frame[status.eq("submission")]
+    if population.empty:
+        raise ValueError("No supported ICLR 2027 submission or acceptance labels in the source")
+    return population, decisions_available
 
 
 def write_counter_csv(
@@ -104,86 +98,35 @@ def write_counter_csv(
             writer.writerow([key, count, round(100 * count / max(total, 1), 2)])
 
 
-def common_style() -> None:
-    plt.rcParams.update(
-        {
-            "font.family": "DejaVu Sans",
-            "axes.edgecolor": GRID,
-            "axes.labelcolor": MUTED,
-            "axes.titlecolor": INK,
-            "xtick.color": MUTED,
-            "ytick.color": MUTED,
-            "text.color": INK,
-        }
-    )
-
-
-def save_horizontal_bar(
-    labels: list[str],
-    values: list[int],
-    title: str,
-    subtitle: str,
-    output: Path,
-    color: str = ACCENT,
-    figsize: tuple[float, float] = (12, 8),
-) -> None:
-    fig, ax = plt.subplots(figsize=figsize, facecolor=BG)
-    ax.set_facecolor(BG)
-    y_positions = range(len(labels))
-    ax.barh(y_positions, values, color=color, alpha=0.9)
-    ax.set_yticks(list(y_positions), labels)
-    ax.invert_yaxis()
-    ax.set_xlabel("Papers")
-    ax.grid(axis="x", color=GRID, linewidth=0.8, alpha=0.8)
-    ax.set_axisbelow(True)
-    for spine in ("top", "right", "left"):
-        ax.spines[spine].set_visible(False)
-    ax.set_title(title, loc="left", fontsize=17, fontweight="bold", pad=22)
-    ax.text(
-        0,
-        1.01,
-        subtitle,
-        transform=ax.transAxes,
-        fontsize=9.5,
-        color=MUTED,
-    )
-    fig.tight_layout()
-    fig.savefig(output, dpi=180, bbox_inches="tight", facecolor=BG)
-    plt.close(fig)
-
-
 def build_charts(
     status_counts: Counter,
     area_counts: Counter,
     keyword_counts: Counter,
     group_results: dict,
     population_label: str,
-    source_date: str,
+    source_revision: str,
+    population_count: int,
 ) -> None:
-    common_style()
     CHART_DIR.mkdir(parents=True, exist_ok=True)
 
-    status_labels = [key.replace("_", " ") for key in status_counts]
+    status_source = f"{DATASET_ID} · revision {source_revision[:8]} · {sum(status_counts.values()):,} public records"
+    analysis_source = f"{DATASET_ID} · revision {source_revision[:8]} · {population_count:,} {population_label}"
+    status_items = status_counts.most_common()
     save_horizontal_bar(
-        status_labels,
-        list(status_counts.values()),
+        [key.replace("_", " ") for key, _ in status_items],
+        [count for _, count in status_items],
         "ICLR 2027 public submission status",
-        f"OpenReview snapshot: {source_date}",
+        status_source,
         CHART_DIR / "iclr2027_status_breakdown.png",
-        color=ACCENT_2,
-        figsize=(10, 4.8),
+        xlabel="Public records",
     )
 
-    area_items = area_counts.most_common()
-    area_labels = [
-        textwrap.shorten(label, width=64, placeholder="...")
-        for label, _ in area_items
-    ]
+    area_items = area_counts.most_common(12)
     save_horizontal_bar(
-        area_labels,
+        [label for label, _ in area_items],
         [count for _, count in area_items],
-        "ICLR 2027 primary areas",
-        f"{population_label}; OpenReview snapshot: {source_date}",
+        "ICLR 2027 · Top 12 primary areas",
+        analysis_source,
         CHART_DIR / "iclr2027_area_distribution.png",
     )
 
@@ -192,9 +135,8 @@ def build_charts(
         [label for label, _ in keyword_items],
         [count for _, count in keyword_items],
         "ICLR 2027 top author keywords",
-        f"{population_label}; OpenReview snapshot: {source_date}",
+        analysis_source,
         CHART_DIR / "iclr2027_top25_keywords.png",
-        figsize=(12, 7.5),
     )
 
     group_items = sorted(
@@ -206,9 +148,9 @@ def build_charts(
         [item[1]["label"] for item in group_items],
         [item[1]["total_keyword_hits"] for item in group_items],
         "ICLR 2027 thematic keyword groups",
-        f"Keyword hits; {population_label}; OpenReview snapshot: {source_date}",
+        analysis_source,
         CHART_DIR / "iclr2027_trend_groups.png",
-        figsize=(12, 7),
+        xlabel="Keyword hits",
     )
 
 
@@ -224,19 +166,18 @@ def update_readme_snapshot(readme_path: Path, snapshot: dict) -> None:
         [
             "<!-- ICLR2027:START -->",
             (
-                f"_Last refreshed from the public OpenReview pack: "
+                f"_OpenReview mirror revision date: "
                 f"**{snapshot['source_last_modified_hkt']}**._"
             ),
             "",
-            "| Snapshot status | Count |",
+            "| Public record status | Records |",
             "| --- | ---: |",
             status_rows,
             "",
             (
                 f"**Analysis population:** {snapshot['analysis_population']} "
                 f"({snapshot['analysis_rows']:,} papers). "
-                f"**Public records:** {snapshot['snapshot_rows']:,}. "
-                f"**Phase:** `{snapshot['analysis_phase']}`."
+                f"**Public records:** {snapshot['snapshot_rows']:,}."
             ),
             "",
             snapshot["note"],
@@ -254,29 +195,19 @@ def update_readme_snapshot(readme_path: Path, snapshot: dict) -> None:
         readme_path.write_text(updated, encoding="utf-8")
 
 
-def main() -> None:
+def main(revision: str | None = None) -> None:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     CHART_DIR.mkdir(parents=True, exist_ok=True)
 
-    metadata = download_parquet()
+    metadata = download_parquet(revision)
     frame = pd.read_parquet(SOURCE_FILE)
     frame["keywords_list"] = frame["keywords"].map(normalize_keywords)
-    frame["venue_text"] = frame["venue"].fillna("").astype(str).str.lower()
-    frame["status_text"] = frame["status"].fillna("").astype(str).str.lower()
-
-    accepted_mask = frame["venue_text"].str.contains(
-        r"\b(?:accepted|oral|poster|spotlight)\b", regex=True
-    ) | frame["status_text"].str.contains(
-        r"\b(?:accepted|oral|poster)\b", regex=True
-    )
-    active_mask = frame["status_text"].eq("submission")
-    decisions_available = bool(accepted_mask.any())
-    population = frame[accepted_mask] if decisions_available else frame[active_mask]
+    population, decisions_available = select_population(frame)
     population_label = "accepted papers" if decisions_available else "active submissions"
 
     status_counts = Counter(frame["status"].fillna("Unknown").astype(str))
     area_counts = Counter(
-        population["primary_area"].fillna("Unknown").astype(str).str.strip()
+        population["primary_area"].fillna("").str.strip().replace("", "Unknown")
     )
     keyword_counts: Counter = Counter()
     for keywords in population["keywords_list"]:
@@ -411,10 +342,17 @@ def main() -> None:
         keyword_counts,
         group_results,
         population_label,
-        source_date,
+        metadata["sha"],
+        len(population),
     )
 
     source_license = "CC BY 4.0"
+    decision_note = (
+        "This snapshot analyzes records with a published acceptance label."
+        if decisions_available
+        else "Final decisions are scheduled for 2026-12-16 (AOE). "
+        "This snapshot analyzes active submissions until acceptance labels appear."
+    )
     snapshot = {
         "conference": "ICLR 2027",
         "source_dataset": DATASET_ID,
@@ -430,11 +368,7 @@ def main() -> None:
         "analysis_population": population_label,
         "analysis_rows": len(population),
         "status_counts": dict(status_counts),
-        "note": (
-            "ICLR 2027 final decisions are scheduled for 2026-12-16. "
-            "Until decision venue labels appear, this report analyzes active "
-            "submissions rather than accepted papers."
-        ),
+        "note": decision_note,
     }
     with (DATA_DIR / "iclr2027_metadata.json").open("w", encoding="utf-8") as handle:
         json.dump(snapshot, handle, ensure_ascii=False, indent=2)
@@ -448,14 +382,14 @@ def main() -> None:
         for _, group in sorted_groups[:10]
     ]
     snapshot_md = [
-        "# ICLR 2027 live snapshot",
+        "# ICLR 2027 public submission record",
         "",
         f"- **Source:** [{DATASET_ID}]({snapshot['source_url']})",
         f"- **Source revision:** `{snapshot['source_revision']}`",
         f"- **Source last modified:** `{source_date_display}`",
         f"- **Public records:** {len(frame):,}",
         f"- **Analysis population:** {population_label} ({len(population):,})",
-        "- **Decision status:** not released; final decisions are scheduled for 2026-12-16",
+        f"- **Decision status:** {decision_note}",
         "",
         "## Status",
         "",
@@ -496,4 +430,6 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--revision", help="Source mirror commit SHA")
+    main(parser.parse_args().revision)

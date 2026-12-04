@@ -1,4 +1,4 @@
-# ICLR 2025 accepted-paper snapshot
+# ICLR 2025 accepted-paper analysis
 
 - **Source:** [ai-conferences/ICLR2025](https://huggingface.co/datasets/ai-conferences/ICLR2025)
 - **OpenReview venue:** https://openreview.net/group?id=ICLR.cc/2025/Conference

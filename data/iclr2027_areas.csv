@@ -3,16 +3,16 @@ area,count,pct_of_papers
 "applications to computer vision, audio, language, and other modalities",3724,11.19
 "alignment, fairness, safety, privacy, and societal considerations",2602,7.82
 datasets and benchmarks,2460,7.39
-generative models,2174,6.53
-reinforcement learning,1942,5.84
+generative models,2173,6.53
+reinforcement learning,1941,5.83
 "unsupervised, self-supervised, semi-supervised, and supervised representation learning",1638,4.92
-"applications to physical sciences (physics, chemistry, biology, etc.)",1601,4.81
+"applications to physical sciences (physics, chemistry, biology, etc.)",1600,4.81
 "applications to robotics, autonomy, planning",1596,4.8
 interpretability and explainable AI,1418,4.26
 optimization,1348,4.05
 learning theory,1170,3.52
 learning on time series and dynamical systems,939,2.82
-"other topics in machine learning (i.e., none of the above)",901,2.71
+"other topics in machine learning (i.e., none of the above)",900,2.71
 "transfer learning, meta learning, and lifelong learning",873,2.62
 learning on graphs and other geometries & topologies,777,2.34
 "probabilistic methods (Bayesian methods, variational inference, sampling, UQ, etc.)",742,2.23

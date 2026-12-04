@@ -1,4 +1,4 @@
-# ICLR 2024 accepted-paper snapshot
+# ICLR 2024 accepted-paper analysis
 
 - **Source:** [ai-conferences/ICLR2024](https://huggingface.co/datasets/ai-conferences/ICLR2024)
 - **OpenReview venue:** https://openreview.net/group?id=ICLR.cc/2024/Conference
