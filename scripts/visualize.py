@@ -6,8 +6,9 @@ import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 from adjustText import adjust_text
 
-DATA_DIR = r"D:\Desktop\iclr2026-research-trends\data"
-CHART_DIR = r"D:\Desktop\iclr2026-research-trends\charts"
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA_DIR = os.path.join(BASE_DIR, "data")
+CHART_DIR = os.path.join(BASE_DIR, "charts")
 
 def chart_bubble():
     df = pd.read_csv(os.path.join(DATA_DIR, "iclr2026_oral_enrichment.csv"))

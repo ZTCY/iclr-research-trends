@@ -1,22 +1,79 @@
-# ICLR 2026 Research Trends
+# ICLR Research Trends
 
 <p align="center">
-  <img src="charts/area_distribution.png" width="60%" />
+  <img src="charts/iclr2027_area_distribution.png" width="92%" alt="ICLR 2027 primary areas" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Stars-1-black?logo=github&logoColor=white" alt="Stars">
   <img src="https://img.shields.io/badge/Python-3.11%2B-blue" alt="Python">
   <img src="https://img.shields.io/badge/License-MIT-orange" alt="License">
+  <img src="https://github.com/ZTCY/iclr2026-research-trends/actions/workflows/update-iclr2027.yml/badge.svg" alt="ICLR 2027 updater">
 </p>
 
-Keyword frequency and topic trend analysis of **5,356 accepted papers** at ICLR 2026, based on author-supplied keywords and OpenReview primary areas.
+Accepted-paper analysis for **ICLR 2026**, plus a continuously refreshed view
+of the public **ICLR 2027** submission record from OpenReview.
 
-📊 **[View Charts](#charts)** | 📋 **[Data](data/)** | 🔗 **[GitHub](https://github.com/ZTCY/iclr2026-research-trends)**
+📊 **[View charts](#charts)** | 📋 **[Data](data/)** | 🧾 **[Latest ICLR 2027 snapshot](data/iclr2027_snapshot.md)** | 🔗 **[GitHub](https://github.com/ZTCY/iclr2026-research-trends)**
+
+---
+
+## ICLR 2027 live tracker
+
+The 2027 report is generated from the public
+[`nielsr/iclr-2027-reviews`](https://huggingface.co/datasets/nielsr/iclr-2027-reviews)
+data pack, which mirrors public OpenReview submissions, reviews, and replies
+under CC BY 4.0. Counts and source revisions are generated automatically below.
+
+<!-- ICLR2027:START -->
+_Last refreshed from the public OpenReview pack: **2026-12-04 20:23 HKT**._
+
+| Snapshot status | Count |
+| --- | ---: |
+| Withdrawn Submission | 7,286 |
+| Submission | 33,272 |
+| Desk Rejected Submission | 2,204 |
+
+**Analysis population:** active submissions (33,272 papers). **Public records:** 42,762. **Phase:** `pre_decision`.
+
+ICLR 2027 final decisions are scheduled for 2026-12-16. Until decision venue labels appear, this report analyzes active submissions rather than accepted papers.
+<!-- ICLR2027:END -->
+
+> [!IMPORTANT]
+> ICLR 2027 final decisions are scheduled for **2026-12-16**. Until accepted
+> decision labels appear in OpenReview, the ICLR 2027 charts describe **active
+> submissions**, not accepted papers. The updater checks each refresh and
+> switches its analysis population automatically when decisions become public.
+
+<p align="center">
+  <img src="charts/iclr2027_top25_keywords.png" width="92%" alt="ICLR 2027 top author keywords" />
+</p>
+
+The GitHub Actions workflow refreshes the derived data and charts every six
+hours. Exact counts, source revision, licensing, and the current decision phase
+are recorded in [`data/iclr2027_metadata.json`](data/iclr2027_metadata.json).
+
+### ICLR 2027 charts
+
+| Primary areas | Thematic groups |
+|---|---|
+| <img src="charts/iclr2027_area_distribution.png" alt="ICLR 2027 primary areas" /> | <img src="charts/iclr2027_trend_groups.png" alt="ICLR 2027 thematic groups" /> |
+
+The current snapshot shows the largest thematic clusters as LLMs, reinforcement
+learning, agents/tool use, diffusion/flow models, efficient inference, and
+interpretability. These are keyword-hit counts and may overlap across papers.
+
+The comparison file
+[`data/iclr2027_vs_iclr2026_groups.csv`](data/iclr2027_vs_iclr2026_groups.csv)
+compares 2027 active submissions with 2026 accepted papers on a
+keyword-hits-per-100-papers basis. It is useful for directional exploration,
+not a like-for-like acceptance analysis.
 
 ---
 
 ## Charts Overview
+
+The sections below preserve the original ICLR 2026 accepted-paper analysis.
 
 <p align="center">
   <img src="charts/keyword_wordcloud.png" width="60%" />
@@ -90,13 +147,22 @@ The most frequent keywords across all 5,356 papers. LLM-related terms dominate, 
 iclr2026-research-trends/
 ├── README.md                  ← You are here
 ├── LICENSE                    ← MIT
+├── .github/workflows/
+│   └── update-iclr2027.yml    ← Six-hour scheduled refresh
 ├── data/
 │   ├── iclr2026_keywords.csv           ← Keyword frequency table (top 200)
 │   ├── iclr2026_areas.csv              ← Primary area distribution
 │   ├── iclr2026_oral_enrichment.csv    ← Oral vs Poster keyword enrichment
+│   ├── iclr2027_keywords.csv           ← Live public-record keyword counts
+│   ├── iclr2027_areas.csv              ← Live primary-area distribution
+│   ├── iclr2027_trend_groups.csv       ← Live thematic grouping
+│   ├── iclr2027_metadata.json          ← Source revision and phase
+│   ├── iclr2027_snapshot.md            ← Human-readable current snapshot
 │   └── iclr2026_trend_groups.json      ← Thematic group definitions + counts
 ├── scripts/
 │   ├── analyze.py             ← Main analysis script (keyword extraction + grouping)
+│   ├── update_iclr2027.py     ← Download and analyze the latest public pack
+│   ├── trend_taxonomy.py      ← Shared keyword-to-theme mapping
 │   └── visualize.py           ← Generate charts (matplotlib + AntV)
 └── charts/
     ├── top25_keywords.png     ← Top 25 keyword bar chart
@@ -110,6 +176,7 @@ iclr2026-research-trends/
 
 - **Raw dataset**: [DmytroLopushanskyy/iclr2026-affiliations](https://github.com/DmytroLopushanskyy/iclr2026-affiliations) — 5,356 ICLR 2026 accepted papers with PDF-derived affiliations, author-supplied keywords, and OpenReview primary areas.
 - **Conference**: ICLR 2026, 5,356 accepted papers out of ~15,700 submissions (34.1% acceptance rate).
+- **ICLR 2027 live pack**: [nielsr/iclr-2027-reviews](https://huggingface.co/datasets/nielsr/iclr-2027-reviews) — public submissions, reviews, and replies mirrored from OpenReview under CC BY 4.0 and refreshed every six hours.
 
 ## Reproduce
 
@@ -127,7 +194,13 @@ python scripts/analyze.py
 
 # 4. Generate charts
 python scripts/visualize.py
+
+# 5. Refresh the ICLR 2027 public-record snapshot
+python scripts/update_iclr2027.py
 ```
+
+The ICLR 2027 updater downloads the source parquet into the git-ignored
+`_source/` directory. Only derived CSV/JSON/Markdown and charts are committed.
 
 ## Methodology
 
@@ -135,6 +208,10 @@ python scripts/visualize.py
 2. **Thematic grouping**: Related keywords manually grouped into 16 thematic clusters (e.g., "LLM" merges "large language models", "llm", "llms", etc.).
 3. **Oral enrichment**: For each keyword, computed the ratio of its appearance rate in Oral papers vs. Poster papers. Higher enrichment → reviewers value this direction more.
 4. **Visualization**: Charts generated using matplotlib (bubble chart) and AntV API (treemap, donut, bar chart, word cloud) for publication-quality output.
+5. **ICLR 2027 status handling**: Before decisions, 2027 statistics use records
+   whose status is `Submission`, excluding withdrawals and desk rejections.
+   Once OpenReview exposes accepted decision venues, the updater switches to
+   the accepted population automatically.
 
 ## Citation
 
@@ -153,6 +230,13 @@ If you use this analysis, please cite both this repository and the original data
   author={Lopushanskyy, Dmytro},
   year={2026},
   url={https://github.com/DmytroLopushanskyy/iclr2026-affiliations}
+}
+
+@misc{iclr2027-reviews,
+  title={ICLR 2027 OpenReview Reviews},
+  author={Niels Rogge and contributors},
+  year={2026},
+  url={https://huggingface.co/datasets/nielsr/iclr-2027-reviews}
 }
 ```
 
