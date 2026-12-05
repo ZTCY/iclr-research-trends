@@ -1,21 +1,21 @@
 keyword,count,pct_of_papers
-large language models,2536,7.63
+large language models,2535,7.63
 reinforcement learning,1718,5.17
-llm agents,1120,3.37
-representation learning,753,2.26
-benchmark,687,2.07
+llm agents,1119,3.37
+representation learning,753,2.27
+benchmark,686,2.06
 vision-language models,685,2.06
-diffusion models,647,1.95
+diffusion models,646,1.94
 mechanistic interpretability,629,1.89
 llm,594,1.79
-flow matching,560,1.68
+flow matching,559,1.68
 interpretability,460,1.38
 world models,437,1.31
 large language model,435,1.31
-continual learning,361,1.09
+continual learning,359,1.08
 knowledge distillation,346,1.04
-multimodal large language models,336,1.01
-uncertainty quantification,334,1.0
+multimodal large language models,335,1.01
+uncertainty quantification,333,1.0
 multi-agent systems,330,0.99
 efficient inference,319,0.96
 on-policy distillation,318,0.96
@@ -24,17 +24,17 @@ reasoning,304,0.91
 graph neural networks,303,0.91
 generative models,287,0.86
 self-supervised learning,284,0.85
-vision-language-action models,273,0.82
+vision-language-action models,270,0.81
 post-training,265,0.8
 retrieval-augmented generation,264,0.79
 in-context learning,248,0.75
 agent memory,244,0.73
 evaluation,244,0.73
 video generation,238,0.72
-robot learning,237,0.71
+robot learning,232,0.7
 llms,232,0.7
 federated learning,225,0.68
-agent,225,0.68
+agent,224,0.67
 language models,224,0.67
 optimization,213,0.64
 parameter-efficient fine-tuning,208,0.63
@@ -43,20 +43,20 @@ activation steering,207,0.62
 transformers,200,0.6
 scientific machine learning,200,0.6
 multimodal learning,193,0.58
-credit assignment,191,0.57
+credit assignment,190,0.57
 llm-as-a-judge,189,0.57
 benchmarking,186,0.56
 time series forecasting,183,0.55
 distribution shift,180,0.54
-diffusion language models,179,0.54
+diffusion language models,177,0.53
 deep learning,176,0.53
 tool use,174,0.52
 mixture-of-experts,174,0.52
 autonomous driving,173,0.52
 machine unlearning,172,0.52
-embodied ai,168,0.51
+embodied ai,167,0.5
 speculative decoding,166,0.5
-model compression,166,0.5
+model compression,165,0.5
 quantization,164,0.49
 llm evaluation,159,0.48
 optimal transport,158,0.48
@@ -73,14 +73,14 @@ transfer learning,146,0.44
 agents,142,0.43
 generalization,141,0.42
 alignment,140,0.42
-calibration,138,0.41
-sparse autoencoders,138,0.41
+calibration,138,0.42
+sparse autoencoders,138,0.42
 world model,137,0.41
 ai for science,135,0.41
 low-rank adaptation,135,0.41
-robot manipulation,134,0.4
 diffusion,132,0.4
-post-training quantization,132,0.4
+robot manipulation,132,0.4
+post-training quantization,131,0.39
 reinforcement learning with verifiable rewards,130,0.39
 mixture of experts,130,0.39
 grpo,129,0.39
@@ -90,10 +90,10 @@ sparse attention,126,0.38
 3d gaussian splatting,126,0.38
 selective prediction,123,0.37
 image generation,123,0.37
-imitation learning,123,0.37
 causal inference,123,0.37
 lora,123,0.37
 computer vision,122,0.37
+imitation learning,121,0.36
 supervised fine-tuning,121,0.36
 large language model agents,120,0.36
 catastrophic forgetting,120,0.36
@@ -101,9 +101,9 @@ kv cache,119,0.36
 robotic manipulation,119,0.36
 llm agent,119,0.36
 mathematical reasoning,119,0.36
-robotics,118,0.35
-learning theory,118,0.35
-multi-agent reinforcement learning,118,0.35
+learning theory,118,0.36
+multi-agent reinforcement learning,118,0.36
+robotics,115,0.35
 generative modeling,115,0.35
 memory,115,0.35
 adversarial robustness,115,0.35
@@ -139,18 +139,18 @@ distillation,95,0.29
 visual grounding,94,0.28
 chain-of-thought,94,0.28
 rlvr,94,0.28
-agentic ai,94,0.28
 preference optimization,94,0.28
 rl,93,0.28
 scaling laws,93,0.28
+agentic ai,93,0.28
 out-of-distribution generalization,93,0.28
 on-policy self-distillation,91,0.27
 activation patching,91,0.27
 latent reasoning,90,0.27
 attention,90,0.27
 vlm,88,0.26
-active learning,88,0.26
 self-evolving agents,88,0.26
+active learning,87,0.26
 linear attention,87,0.26
 reward hacking,87,0.26
 policy optimization,87,0.26
@@ -238,10 +238,10 @@ memorization,60,0.18
 multimodal,59,0.18
 information retrieval,59,0.18
 looped transformers,59,0.18
-multi-agent,59,0.18
 stochastic optimization,59,0.18
 remote sensing,59,0.18
 fairness,58,0.17
+multi-agent,58,0.17
 direct preference optimization,58,0.17
 representation engineering,58,0.17
 domain generalization,58,0.17
@@ -262,9 +262,9 @@ recurrent neural networks,56,0.17
 game theory,56,0.17
 visual reasoning,55,0.17
 multimodal representation learning,55,0.17
-coding agent,55,0.17
 gui agents,55,0.17
 synthetic data generation,54,0.16
+coding agent,54,0.16
 verification,53,0.16
 language agents,53,0.16
 reward modeling,53,0.16
