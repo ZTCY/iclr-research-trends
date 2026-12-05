@@ -1,7 +1,7 @@
 {
   "conference": "ICLR 2027",
   "population": "active submissions",
-  "total_papers": 33268,
+  "total_papers": 33257,
   "groups": {
     "LLM_General": {
       "label": "LLM (General)",
@@ -18,9 +18,9 @@
     },
     "Reinforcement_Learning": {
       "label": "Reinforcement Learning & RLHF",
-      "total_keyword_hits": 2192,
+      "total_keyword_hits": 2190,
       "keywords": {
-        "reinforcement learning": 1719,
+        "reinforcement learning": 1718,
         "rl": 93,
         "rlhf": 37,
         "ppo": 16,
@@ -29,7 +29,7 @@
         "preference alignment": 19,
         "offline reinforcement learning": 98,
         "offline rl": 15,
-        "imitation learning": 124
+        "imitation learning": 123
       }
     },
     "Agents_ToolUse": {
@@ -63,7 +63,7 @@
     },
     "Efficient_Inference": {
       "label": "Efficient Training & Inference",
-      "total_keyword_hits": 1379,
+      "total_keyword_hits": 1378,
       "keywords": {
         "efficient": 9,
         "efficiency": 75,
@@ -76,7 +76,7 @@
         "moe": 34,
         "mixture-of-experts": 174,
         "low-rank": 13,
-        "lora": 124,
+        "lora": 123,
         "parameter-efficient": 2,
         "speculative decoding": 166,
         "inference efficiency": 46,
@@ -129,9 +129,9 @@
     },
     "WorldModels_Video": {
       "label": "World Models / Video Generation",
-      "total_keyword_hits": 870,
+      "total_keyword_hits": 868,
       "keywords": {
-        "world model": 139,
+        "world model": 137,
         "world models": 437,
         "video generation": 238,
         "video prediction": 9,

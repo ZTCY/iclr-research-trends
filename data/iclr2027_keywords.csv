@@ -1,11 +1,11 @@
 keyword,count,pct_of_papers
-large language models,2536,7.62
-reinforcement learning,1719,5.17
+large language models,2536,7.63
+reinforcement learning,1718,5.17
 llm agents,1120,3.37
-representation learning,754,2.27
+representation learning,753,2.26
 benchmark,687,2.07
 vision-language models,685,2.06
-diffusion models,647,1.94
+diffusion models,647,1.95
 mechanistic interpretability,629,1.89
 llm,594,1.79
 flow matching,560,1.68
@@ -24,7 +24,7 @@ reasoning,304,0.91
 graph neural networks,303,0.91
 generative models,287,0.86
 self-supervised learning,284,0.85
-vision-language-action models,274,0.82
+vision-language-action models,273,0.82
 post-training,265,0.8
 retrieval-augmented generation,264,0.79
 in-context learning,248,0.75
@@ -54,13 +54,13 @@ tool use,174,0.52
 mixture-of-experts,174,0.52
 autonomous driving,173,0.52
 machine unlearning,172,0.52
-embodied ai,168,0.5
+embodied ai,168,0.51
 speculative decoding,166,0.5
 model compression,166,0.5
 quantization,164,0.49
 llm evaluation,159,0.48
-optimal transport,158,0.47
-foundation models,158,0.47
+optimal transport,158,0.48
+foundation models,158,0.48
 test-time adaptation,157,0.47
 contrastive learning,155,0.47
 coding agents,151,0.45
@@ -73,12 +73,12 @@ transfer learning,146,0.44
 agents,142,0.43
 generalization,141,0.42
 alignment,140,0.42
-world model,139,0.42
 calibration,138,0.41
 sparse autoencoders,138,0.41
-robot manipulation,136,0.41
+world model,137,0.41
 ai for science,135,0.41
 low-rank adaptation,135,0.41
+robot manipulation,134,0.4
 diffusion,132,0.4
 post-training quantization,132,0.4
 reinforcement learning with verifiable rewards,130,0.39
@@ -88,11 +88,11 @@ conformal prediction,129,0.39
 neural operators,126,0.38
 sparse attention,126,0.38
 3d gaussian splatting,126,0.38
-imitation learning,124,0.37
-lora,124,0.37
 selective prediction,123,0.37
 image generation,123,0.37
+imitation learning,123,0.37
 causal inference,123,0.37
+lora,123,0.37
 computer vision,122,0.37
 supervised fine-tuning,121,0.36
 large language model agents,120,0.36
@@ -144,8 +144,8 @@ preference optimization,94,0.28
 rl,93,0.28
 scaling laws,93,0.28
 out-of-distribution generalization,93,0.28
-activation patching,92,0.28
 on-policy self-distillation,91,0.27
+activation patching,91,0.27
 latent reasoning,90,0.27
 attention,90,0.27
 vlm,88,0.26
@@ -166,12 +166,12 @@ ai agents,83,0.25
 pretraining,83,0.25
 muon,82,0.25
 dynamical systems,82,0.25
-explainable ai,82,0.25
 domain adaptation,81,0.24
-generative model,81,0.24
 planning,81,0.24
+explainable ai,81,0.24
 tabular foundation models,80,0.24
 llm post-training,80,0.24
+generative model,80,0.24
 agentic reinforcement learning,78,0.23
 vision transformers,77,0.23
 bayesian optimization,77,0.23
@@ -195,10 +195,10 @@ safety alignment,71,0.21
 eeg,71,0.21
 long-context inference,71,0.21
 preference learning,70,0.21
-shortcut learning,70,0.21
 sample complexity,70,0.21
 inference acceleration,69,0.21
 long-horizon agents,69,0.21
+shortcut learning,69,0.21
 retrieval,69,0.21
 3d reconstruction,68,0.2
 time-series forecasting,68,0.2
@@ -275,11 +275,11 @@ clip,53,0.16
 hallucination detection,53,0.16
 context compression,53,0.16
 context management,52,0.16
-instruction following,52,0.16
 unsupervised learning,52,0.16
 linear probing,52,0.16
 protein language models,52,0.16
 parameter-efficient adaptation,51,0.15
+instruction following,51,0.15
 large vision-language models,51,0.15
 bayesian inference,51,0.15
 gaussian splatting,50,0.15
