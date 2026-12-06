@@ -1,5 +1,5 @@
 keyword,count,pct_of_papers
-large language models,2535,7.63
+large language models,2534,7.63
 reinforcement learning,1718,5.17
 llm agents,1119,3.37
 representation learning,753,2.27
@@ -10,7 +10,7 @@ mechanistic interpretability,629,1.89
 llm,594,1.79
 flow matching,559,1.68
 interpretability,460,1.38
-world models,437,1.31
+world models,437,1.32
 large language model,435,1.31
 continual learning,359,1.08
 knowledge distillation,346,1.04
@@ -47,7 +47,7 @@ credit assignment,190,0.57
 llm-as-a-judge,189,0.57
 benchmarking,186,0.56
 time series forecasting,183,0.55
-distribution shift,180,0.54
+distribution shift,179,0.54
 diffusion language models,177,0.53
 deep learning,176,0.53
 tool use,174,0.52
@@ -68,7 +68,7 @@ robustness,151,0.45
 online learning,151,0.45
 evaluation methodology,151,0.45
 diffusion model,150,0.45
-test-time scaling,147,0.44
+test-time scaling,146,0.44
 transfer learning,146,0.44
 agents,142,0.43
 generalization,141,0.42
@@ -76,8 +76,8 @@ alignment,140,0.42
 calibration,138,0.42
 sparse autoencoders,138,0.42
 world model,137,0.41
-ai for science,135,0.41
 low-rank adaptation,135,0.41
+ai for science,134,0.4
 diffusion,132,0.4
 robot manipulation,132,0.4
 post-training quantization,131,0.39
@@ -132,7 +132,7 @@ self-distillation,98,0.29
 llm reasoning,98,0.29
 offline reinforcement learning,98,0.29
 anomaly detection,97,0.29
-geometric deep learning,97,0.29
+geometric deep learning,96,0.29
 model merging,96,0.29
 reproducibility,96,0.29
 distillation,95,0.29
@@ -140,10 +140,10 @@ visual grounding,94,0.28
 chain-of-thought,94,0.28
 rlvr,94,0.28
 preference optimization,94,0.28
-rl,93,0.28
 scaling laws,93,0.28
 agentic ai,93,0.28
 out-of-distribution generalization,93,0.28
+rl,92,0.28
 on-policy self-distillation,91,0.27
 activation patching,91,0.27
 latent reasoning,90,0.27
@@ -183,32 +183,32 @@ recursive self-improvement,74,0.22
 multi-objective optimization,74,0.22
 novel view synthesis,74,0.22
 multimodal agents,73,0.22
-model evaluation,73,0.22
 model-based reinforcement learning,73,0.22
 uncertainty estimation,72,0.22
 adaptive computation,72,0.22
 curriculum learning,72,0.22
-vla,72,0.22
+model evaluation,72,0.22
 efficient llm inference,71,0.21
 prompt injection,71,0.21
 safety alignment,71,0.21
 eeg,71,0.21
+vla,71,0.21
 long-context inference,71,0.21
 preference learning,70,0.21
 sample complexity,70,0.21
 inference acceleration,69,0.21
 long-horizon agents,69,0.21
-shortcut learning,69,0.21
 retrieval,69,0.21
-3d reconstruction,68,0.2
 time-series forecasting,68,0.2
-causal discovery,67,0.2
+shortcut learning,68,0.2
+3d reconstruction,67,0.2
 datasets and benchmarks,67,0.2
 scientific discovery,67,0.2
 test-time training,66,0.2
 dataset,66,0.2
 agent skills,66,0.2
 tool-using agents,66,0.2
+causal discovery,66,0.2
 information theory,66,0.2
 causal intervention,65,0.2
 language modeling,64,0.19

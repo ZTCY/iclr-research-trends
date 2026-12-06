@@ -6737,21 +6737,21 @@
       "label": "ICLR 2027",
       "phase": "pre_decision",
       "population": "active submissions",
-      "paperCount": 33234,
+      "paperCount": 33227,
       "publicRecords": 42762,
-      "sourceRevision": "eac12e93e2338d918ec3c171f097d1d5d38ae936",
-      "sourceDate": "2026-12-05 20:23 HKT",
+      "sourceRevision": "126c970edbad6d03101ceb77acd2dd82b6b4ffd8",
+      "sourceDate": "2026-12-06 02:23 HKT",
       "sourceUrl": "https://huggingface.co/datasets/nielsr/iclr-2027-reviews",
       "sourceLicense": "CC BY 4.0",
       "description": "Final decisions are scheduled for 2026-12-16 (AOE). This snapshot analyzes active submissions until acceptance labels appear.",
       "status": [
         {
           "label": "Withdrawn Submission",
-          "count": 7324
+          "count": 7331
         },
         {
           "label": "Submission",
-          "count": 33234
+          "count": 33227
         },
         {
           "label": "Desk Rejected Submission",
@@ -6762,7 +6762,7 @@
         {
           "label": "foundation or frontier models, including LLMs",
           "count": 5478,
-          "pct": 16.48
+          "pct": 16.49
         },
         {
           "label": "applications to computer vision, audio, language, and other modalities",
@@ -6781,7 +6781,7 @@
         },
         {
           "label": "generative models",
-          "count": 2171,
+          "count": 2170,
           "pct": 6.53
         },
         {
@@ -6797,12 +6797,12 @@
         {
           "label": "applications to physical sciences (physics, chemistry, biology, etc.)",
           "count": 1600,
-          "pct": 4.81
+          "pct": 4.82
         },
         {
           "label": "applications to robotics, autonomy, planning",
-          "count": 1575,
-          "pct": 4.74
+          "count": 1573,
+          "pct": 4.73
         },
         {
           "label": "interpretability and explainable AI",
@@ -6826,8 +6826,8 @@
         },
         {
           "label": "other topics in machine learning (i.e., none of the above)",
-          "count": 899,
-          "pct": 2.71
+          "count": 898,
+          "pct": 2.7
         },
         {
           "label": "transfer learning, meta learning, and lifelong learning",
@@ -6836,7 +6836,7 @@
         },
         {
           "label": "learning on graphs and other geometries & topologies",
-          "count": 777,
+          "count": 776,
           "pct": 2.34
         },
         {
@@ -6851,7 +6851,7 @@
         },
         {
           "label": "infrastructure, software libraries, hardware, systems, etc.",
-          "count": 576,
+          "count": 575,
           "pct": 1.73
         },
         {
@@ -6861,14 +6861,14 @@
         },
         {
           "label": "causal reasoning",
-          "count": 274,
+          "count": 273,
           "pct": 0.82
         }
       ],
       "keywords": [
         {
           "label": "large language models",
-          "count": 2535,
+          "count": 2534,
           "pct": 7.63
         },
         {
@@ -6924,7 +6924,7 @@
         {
           "label": "world models",
           "count": 437,
-          "pct": 1.31
+          "pct": 1.32
         },
         {
           "label": "large language model",
@@ -7108,7 +7108,7 @@
         },
         {
           "label": "distribution shift",
-          "count": 180,
+          "count": 179,
           "pct": 0.54
         },
         {
@@ -7213,7 +7213,7 @@
         },
         {
           "label": "test-time scaling",
-          "count": 147,
+          "count": 146,
           "pct": 0.44
         },
         {
@@ -7252,14 +7252,14 @@
           "pct": 0.41
         },
         {
-          "label": "ai for science",
+          "label": "low-rank adaptation",
           "count": 135,
           "pct": 0.41
         },
         {
-          "label": "low-rank adaptation",
-          "count": 135,
-          "pct": 0.41
+          "label": "ai for science",
+          "count": 134,
+          "pct": 0.4
         },
         {
           "label": "diffusion",
@@ -7533,7 +7533,7 @@
         },
         {
           "label": "geometric deep learning",
-          "count": 97,
+          "count": 96,
           "pct": 0.29
         },
         {
@@ -7572,11 +7572,6 @@
           "pct": 0.28
         },
         {
-          "label": "rl",
-          "count": 93,
-          "pct": 0.28
-        },
-        {
           "label": "scaling laws",
           "count": 93,
           "pct": 0.28
@@ -7589,6 +7584,11 @@
         {
           "label": "out-of-distribution generalization",
           "count": 93,
+          "pct": 0.28
+        },
+        {
+          "label": "rl",
+          "count": 92,
           "pct": 0.28
         },
         {
@@ -7787,11 +7787,6 @@
           "pct": 0.22
         },
         {
-          "label": "model evaluation",
-          "count": 73,
-          "pct": 0.22
-        },
-        {
           "label": "model-based reinforcement learning",
           "count": 73,
           "pct": 0.22
@@ -7812,7 +7807,7 @@
           "pct": 0.22
         },
         {
-          "label": "vla",
+          "label": "model evaluation",
           "count": 72,
           "pct": 0.22
         },
@@ -7833,6 +7828,11 @@
         },
         {
           "label": "eeg",
+          "count": 71,
+          "pct": 0.21
+        },
+        {
+          "label": "vla",
           "count": 71,
           "pct": 0.21
         },
@@ -7862,19 +7862,9 @@
           "pct": 0.21
         },
         {
-          "label": "shortcut learning",
-          "count": 69,
-          "pct": 0.21
-        },
-        {
           "label": "retrieval",
           "count": 69,
           "pct": 0.21
-        },
-        {
-          "label": "3d reconstruction",
-          "count": 68,
-          "pct": 0.2
         },
         {
           "label": "time-series forecasting",
@@ -7882,7 +7872,12 @@
           "pct": 0.2
         },
         {
-          "label": "causal discovery",
+          "label": "shortcut learning",
+          "count": 68,
+          "pct": 0.2
+        },
+        {
+          "label": "3d reconstruction",
           "count": 67,
           "pct": 0.2
         },
@@ -7913,6 +7908,11 @@
         },
         {
           "label": "tool-using agents",
+          "count": 66,
+          "pct": 0.2
+        },
+        {
+          "label": "causal discovery",
           "count": 66,
           "pct": 0.2
         },
@@ -8371,7 +8371,7 @@
         {
           "id": "LLM_General",
           "label": "LLM (General)",
-          "hits": 4133,
+          "hits": 4132,
           "keywords": [
             {
               "keyword": "large language model",
@@ -8379,7 +8379,7 @@
             },
             {
               "keyword": "large language models",
-              "count": 2535
+              "count": 2534
             },
             {
               "keyword": "llm",
@@ -8398,7 +8398,7 @@
         {
           "id": "Reinforcement_Learning",
           "label": "Reinforcement Learning & RLHF",
-          "hits": 2188,
+          "hits": 2187,
           "keywords": [
             {
               "keyword": "reinforcement learning",
@@ -8406,7 +8406,7 @@
             },
             {
               "keyword": "rl",
-              "count": 93
+              "count": 92
             },
             {
               "keyword": "rlhf",
@@ -8610,7 +8610,7 @@
         {
           "id": "Robotics_Embodied",
           "label": "Robotics / Embodied AI",
-          "hits": 808,
+          "hits": 806,
           "keywords": [
             {
               "keyword": "robotics",
@@ -8630,14 +8630,14 @@
             },
             {
               "keyword": "manipulation",
-              "count": 27
+              "count": 26
             }
           ]
         },
         {
           "id": "Reasoning_CoT",
           "label": "Reasoning / CoT / Test-Time Scaling",
-          "hits": 650,
+          "hits": 649,
           "keywords": [
             {
               "keyword": "reasoning",
@@ -8657,7 +8657,7 @@
             },
             {
               "keyword": "test-time scaling",
-              "count": 147
+              "count": 146
             }
           ]
         },
@@ -8733,7 +8733,7 @@
         {
           "id": "3D_Spatial",
           "label": "3D / Spatial / Rendering",
-          "hits": 300,
+          "hits": 299,
           "keywords": [
             {
               "keyword": "3d",
@@ -8760,7 +8760,7 @@
         {
           "id": "Scientific_ML",
           "label": "Scientific ML / AI4Science",
-          "hits": 173,
+          "hits": 172,
           "keywords": [
             {
               "keyword": "protein",
@@ -8768,7 +8768,7 @@
             },
             {
               "keyword": "ai for science",
-              "count": 135
+              "count": 134
             },
             {
               "keyword": "physics-informed",
@@ -8860,9 +8860,9 @@
         },
         {
           "label": "Reasoning / CoT / Test-Time Scaling",
-          "currentRate": 1.96,
+          "currentRate": 1.95,
           "baselineRate": 4.07,
-          "delta": -2.11
+          "delta": -2.12
         },
         {
           "label": "Diffusion & Flow Models",
@@ -8919,7 +8919,7 @@
         "label": "ICLR 2027",
         "phase": "pre_decision",
         "population": "active submissions",
-        "paperCount": 33234
+        "paperCount": 33227
       }
     ],
     "series": [
@@ -8991,7 +8991,7 @@
           "2024": 0.88,
           "2025": 1.67,
           "2026": 4.07,
-          "2027": 1.96
+          "2027": 1.95
         },
         "delta": 3.19
       },
@@ -9137,7 +9137,7 @@
           "2024": 0.88,
           "2025": 1.67,
           "2026": 4.07,
-          "2027": 1.96
+          "2027": 1.95
         },
         "delta": 3.19
       },

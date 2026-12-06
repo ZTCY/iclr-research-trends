@@ -1,14 +1,14 @@
 {
   "conference": "ICLR 2027",
   "population": "active submissions",
-  "total_papers": 33234,
+  "total_papers": 33227,
   "groups": {
     "LLM_General": {
       "label": "LLM (General)",
-      "total_keyword_hits": 4133,
+      "total_keyword_hits": 4132,
       "keywords": {
         "large language model": 435,
-        "large language models": 2535,
+        "large language models": 2534,
         "llm": 594,
         "llms": 232,
         "language model": 49,
@@ -18,10 +18,10 @@
     },
     "Reinforcement_Learning": {
       "label": "Reinforcement Learning & RLHF",
-      "total_keyword_hits": 2188,
+      "total_keyword_hits": 2187,
       "keywords": {
         "reinforcement learning": 1718,
-        "rl": 93,
+        "rl": 92,
         "rlhf": 37,
         "ppo": 16,
         "preference": 1,
@@ -142,27 +142,27 @@
     },
     "Robotics_Embodied": {
       "label": "Robotics / Embodied AI",
-      "total_keyword_hits": 808,
+      "total_keyword_hits": 806,
       "keywords": {
         "robotics": 115,
         "robot": 5,
         "robot learning": 232,
         "embodied ai": 167,
-        "manipulation": 27,
+        "manipulation": 26,
         "vision-language-action": 17,
-        "vla": 72,
+        "vla": 71,
         "autonomous driving": 173
       }
     },
     "Reasoning_CoT": {
       "label": "Reasoning / CoT / Test-Time Scaling",
-      "total_keyword_hits": 650,
+      "total_keyword_hits": 649,
       "keywords": {
         "reasoning": 304,
         "chain-of-thought": 94,
         "cot": 7,
         "test-time compute": 84,
-        "test-time scaling": 147,
+        "test-time scaling": 146,
         "inference-time": 1,
         "self-reflection": 13
       }
@@ -199,24 +199,24 @@
     },
     "3D_Spatial": {
       "label": "3D / Spatial / Rendering",
-      "total_keyword_hits": 300,
+      "total_keyword_hits": 299,
       "keywords": {
         "3d": 21,
         "nerf": 1,
         "3d gaussian splatting": 126,
         "gaussian splatting": 50,
         "point cloud": 10,
-        "3d reconstruction": 68,
+        "3d reconstruction": 67,
         "neural rendering": 21,
         "spatial": 3
       }
     },
     "Scientific_ML": {
       "label": "Scientific ML / AI4Science",
-      "total_keyword_hits": 173,
+      "total_keyword_hits": 172,
       "keywords": {
         "protein": 9,
-        "ai for science": 135,
+        "ai for science": 134,
         "physics-informed": 2,
         "pde": 20,
         "climate": 1,

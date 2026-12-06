@@ -1,18 +1,18 @@
 # ICLR 2027 public submission record
 
 - **Source:** [nielsr/iclr-2027-reviews](https://huggingface.co/datasets/nielsr/iclr-2027-reviews)
-- **Source revision:** `eac12e93e2338d918ec3c171f097d1d5d38ae936`
-- **Source last modified:** `2026-12-05 20:23 HKT`
+- **Source revision:** `126c970edbad6d03101ceb77acd2dd82b6b4ffd8`
+- **Source last modified:** `2026-12-06 02:23 HKT`
 - **Public records:** 42,762
-- **Analysis population:** active submissions (33,234)
+- **Analysis population:** active submissions (33,227)
 - **Decision status:** Final decisions are scheduled for 2026-12-16 (AOE). This snapshot analyzes active submissions until acceptance labels appear.
 
 ## Status
 
 | Status | Count |
 | --- | ---: |
-| Submission | 33,234 |
-| Withdrawn_Submission | 7,324 |
+| Submission | 33,227 |
+| Withdrawn_Submission | 7,331 |
 | Desk_Rejected_Submission | 2,204 |
 
 ## Top primary areas
@@ -23,13 +23,13 @@
 | applications to computer vision, audio, language, and other modalities | 3,723 |
 | alignment, fairness, safety, privacy, and societal considerations | 2,602 |
 | datasets and benchmarks | 2,460 |
-| generative models | 2,171 |
+| generative models | 2,170 |
 
 ## Top keywords
 
 | Keyword | Papers |
 | --- | ---: |
-| large language models | 2,535 |
+| large language models | 2,534 |
 | reinforcement learning | 1,718 |
 | llm agents | 1,119 |
 | representation learning | 753 |
@@ -44,8 +44,8 @@
 
 | Theme | Keyword hits |
 | --- | ---: |
-| LLM (General) | 4,133 |
-| Reinforcement Learning & RLHF | 2,188 |
+| LLM (General) | 4,132 |
+| Reinforcement Learning & RLHF | 2,187 |
 | Agents / Tool Use | 1,863 |
 | Diffusion & Flow Models | 1,578 |
 | Efficient Training & Inference | 1,378 |
@@ -53,4 +53,4 @@
 | Multimodal / Vision-Language | 1,142 |
 | Alignment / Safety | 1,038 |
 | World Models / Video Generation | 868 |
-| Robotics / Embodied AI | 808 |
+| Robotics / Embodied AI | 806 |
