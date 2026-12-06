@@ -5,7 +5,7 @@ llm agents,1119,3.37
 representation learning,753,2.27
 benchmark,686,2.06
 vision-language models,685,2.06
-diffusion models,646,1.94
+diffusion models,645,1.94
 mechanistic interpretability,629,1.89
 llm,594,1.79
 flow matching,559,1.68
@@ -20,7 +20,7 @@ multi-agent systems,330,0.99
 efficient inference,319,0.96
 on-policy distillation,318,0.96
 ai safety,315,0.95
-reasoning,304,0.91
+reasoning,304,0.92
 graph neural networks,303,0.91
 generative models,287,0.86
 self-supervised learning,284,0.85
@@ -84,7 +84,7 @@ post-training quantization,131,0.39
 reinforcement learning with verifiable rewards,130,0.39
 mixture of experts,130,0.39
 grpo,129,0.39
-conformal prediction,129,0.39
+conformal prediction,128,0.39
 neural operators,126,0.38
 sparse attention,126,0.38
 3d gaussian splatting,126,0.38
@@ -95,9 +95,9 @@ lora,123,0.37
 computer vision,122,0.37
 imitation learning,121,0.36
 supervised fine-tuning,121,0.36
-large language model agents,120,0.36
 catastrophic forgetting,120,0.36
 kv cache,119,0.36
+large language model agents,119,0.36
 robotic manipulation,119,0.36
 llm agent,119,0.36
 mathematical reasoning,119,0.36
@@ -133,8 +133,8 @@ llm reasoning,98,0.29
 offline reinforcement learning,98,0.29
 anomaly detection,97,0.29
 geometric deep learning,96,0.29
-model merging,96,0.29
 reproducibility,96,0.29
+model merging,95,0.29
 distillation,95,0.29
 visual grounding,94,0.28
 chain-of-thought,94,0.28

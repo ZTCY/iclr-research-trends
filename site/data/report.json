@@ -6737,21 +6737,21 @@
       "label": "ICLR 2027",
       "phase": "pre_decision",
       "population": "active submissions",
-      "paperCount": 33227,
+      "paperCount": 33224,
       "publicRecords": 42762,
-      "sourceRevision": "126c970edbad6d03101ceb77acd2dd82b6b4ffd8",
-      "sourceDate": "2026-12-06 02:23 HKT",
+      "sourceRevision": "768a238d7b1443ce93d68439f2b1f084c1c3c065",
+      "sourceDate": "2026-12-06 14:23 HKT",
       "sourceUrl": "https://huggingface.co/datasets/nielsr/iclr-2027-reviews",
       "sourceLicense": "CC BY 4.0",
       "description": "Final decisions are scheduled for 2026-12-16 (AOE). This snapshot analyzes active submissions until acceptance labels appear.",
       "status": [
         {
           "label": "Withdrawn Submission",
-          "count": 7331
+          "count": 7334
         },
         {
           "label": "Submission",
-          "count": 33227
+          "count": 33224
         },
         {
           "label": "Desk Rejected Submission",
@@ -6761,13 +6761,13 @@
       "areas": [
         {
           "label": "foundation or frontier models, including LLMs",
-          "count": 5478,
-          "pct": 16.49
+          "count": 5476,
+          "pct": 16.48
         },
         {
           "label": "applications to computer vision, audio, language, and other modalities",
           "count": 3723,
-          "pct": 11.2
+          "pct": 11.21
         },
         {
           "label": "alignment, fairness, safety, privacy, and societal considerations",
@@ -6781,7 +6781,7 @@
         },
         {
           "label": "generative models",
-          "count": 2170,
+          "count": 2169,
           "pct": 6.53
         },
         {
@@ -6898,7 +6898,7 @@
         },
         {
           "label": "diffusion models",
-          "count": 646,
+          "count": 645,
           "pct": 1.94
         },
         {
@@ -6974,7 +6974,7 @@
         {
           "label": "reasoning",
           "count": 304,
-          "pct": 0.91
+          "pct": 0.92
         },
         {
           "label": "graph neural networks",
@@ -7293,7 +7293,7 @@
         },
         {
           "label": "conformal prediction",
-          "count": 129,
+          "count": 128,
           "pct": 0.39
         },
         {
@@ -7347,17 +7347,17 @@
           "pct": 0.36
         },
         {
-          "label": "large language model agents",
-          "count": 120,
-          "pct": 0.36
-        },
-        {
           "label": "catastrophic forgetting",
           "count": 120,
           "pct": 0.36
         },
         {
           "label": "kv cache",
+          "count": 119,
+          "pct": 0.36
+        },
+        {
+          "label": "large language model agents",
           "count": 119,
           "pct": 0.36
         },
@@ -7537,13 +7537,13 @@
           "pct": 0.29
         },
         {
-          "label": "model merging",
+          "label": "reproducibility",
           "count": 96,
           "pct": 0.29
         },
         {
-          "label": "reproducibility",
-          "count": 96,
+          "label": "model merging",
+          "count": 95,
           "pct": 0.29
         },
         {
@@ -8452,7 +8452,7 @@
         {
           "id": "Diffusion_Flow",
           "label": "Diffusion & Flow Models",
-          "hits": 1578,
+          "hits": 1577,
           "keywords": [
             {
               "keyword": "diffusion",
@@ -8464,7 +8464,7 @@
             },
             {
               "keyword": "diffusion models",
-              "count": 646
+              "count": 645
             },
             {
               "keyword": "flow matching",
@@ -8919,7 +8919,7 @@
         "label": "ICLR 2027",
         "phase": "pre_decision",
         "population": "active submissions",
-        "paperCount": 33227
+        "paperCount": 33224
       }
     ],
     "series": [

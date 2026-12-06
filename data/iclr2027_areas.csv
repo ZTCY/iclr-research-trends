@@ -1,9 +1,9 @@
 area,count,pct_of_papers
-"foundation or frontier models, including LLMs",5478,16.49
-"applications to computer vision, audio, language, and other modalities",3723,11.2
+"foundation or frontier models, including LLMs",5476,16.48
+"applications to computer vision, audio, language, and other modalities",3723,11.21
 "alignment, fairness, safety, privacy, and societal considerations",2602,7.83
 datasets and benchmarks,2460,7.4
-generative models,2170,6.53
+generative models,2169,6.53
 reinforcement learning,1941,5.84
 "unsupervised, self-supervised, semi-supervised, and supervised representation learning",1638,4.93
 "applications to physical sciences (physics, chemistry, biology, etc.)",1600,4.82
