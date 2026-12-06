@@ -1,14 +1,14 @@
 {
   "conference": "ICLR 2027",
   "population": "active submissions",
-  "total_papers": 33224,
+  "total_papers": 33219,
   "groups": {
     "LLM_General": {
       "label": "LLM (General)",
-      "total_keyword_hits": 4132,
+      "total_keyword_hits": 4131,
       "keywords": {
         "large language model": 435,
-        "large language models": 2534,
+        "large language models": 2533,
         "llm": 594,
         "llms": 232,
         "language model": 49,
@@ -34,17 +34,17 @@
     },
     "Agents_ToolUse": {
       "label": "Agents / Tool Use",
-      "total_keyword_hits": 1863,
+      "total_keyword_hits": 1861,
       "keywords": {
         "agent": 224,
         "agents": 142,
         "multi-agent": 58,
-        "tool use": 174,
+        "tool use": 173,
         "tool-using": 1,
         "tool learning": 6,
         "agentic": 20,
         "llm agent": 119,
-        "llm agents": 1119
+        "llm agents": 1118
       }
     },
     "Diffusion_Flow": {
@@ -142,12 +142,12 @@
     },
     "Robotics_Embodied": {
       "label": "Robotics / Embodied AI",
-      "total_keyword_hits": 806,
+      "total_keyword_hits": 804,
       "keywords": {
         "robotics": 115,
         "robot": 5,
-        "robot learning": 232,
-        "embodied ai": 167,
+        "robot learning": 231,
+        "embodied ai": 166,
         "manipulation": 26,
         "vision-language-action": 17,
         "vla": 71,

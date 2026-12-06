@@ -6737,21 +6737,21 @@
       "label": "ICLR 2027",
       "phase": "pre_decision",
       "population": "active submissions",
-      "paperCount": 33224,
+      "paperCount": 33219,
       "publicRecords": 42762,
-      "sourceRevision": "768a238d7b1443ce93d68439f2b1f084c1c3c065",
-      "sourceDate": "2026-12-06 14:23 HKT",
+      "sourceRevision": "f7854843cae734b2e708b3f38b063690c1f99544",
+      "sourceDate": "2026-12-07 02:23 HKT",
       "sourceUrl": "https://huggingface.co/datasets/nielsr/iclr-2027-reviews",
       "sourceLicense": "CC BY 4.0",
       "description": "Final decisions are scheduled for 2026-12-16 (AOE). This snapshot analyzes active submissions until acceptance labels appear.",
       "status": [
         {
           "label": "Withdrawn Submission",
-          "count": 7334
+          "count": 7339
         },
         {
           "label": "Submission",
-          "count": 33224
+          "count": 33219
         },
         {
           "label": "Desk Rejected Submission",
@@ -6777,7 +6777,7 @@
         {
           "label": "datasets and benchmarks",
           "count": 2460,
-          "pct": 7.4
+          "pct": 7.41
         },
         {
           "label": "generative models",
@@ -6801,7 +6801,7 @@
         },
         {
           "label": "applications to robotics, autonomy, planning",
-          "count": 1573,
+          "count": 1572,
           "pct": 4.73
         },
         {
@@ -6816,7 +6816,7 @@
         },
         {
           "label": "learning theory",
-          "count": 1170,
+          "count": 1169,
           "pct": 3.52
         },
         {
@@ -6826,7 +6826,7 @@
         },
         {
           "label": "other topics in machine learning (i.e., none of the above)",
-          "count": 898,
+          "count": 896,
           "pct": 2.7
         },
         {
@@ -6861,14 +6861,14 @@
         },
         {
           "label": "causal reasoning",
-          "count": 273,
+          "count": 272,
           "pct": 0.82
         }
       ],
       "keywords": [
         {
           "label": "large language models",
-          "count": 2534,
+          "count": 2533,
           "pct": 7.63
         },
         {
@@ -6878,7 +6878,7 @@
         },
         {
           "label": "llm agents",
-          "count": 1119,
+          "count": 1118,
           "pct": 3.37
         },
         {
@@ -6889,7 +6889,7 @@
         {
           "label": "benchmark",
           "count": 686,
-          "pct": 2.06
+          "pct": 2.07
         },
         {
           "label": "vision-language models",
@@ -7027,13 +7027,13 @@
           "pct": 0.72
         },
         {
-          "label": "robot learning",
+          "label": "llms",
           "count": 232,
           "pct": 0.7
         },
         {
-          "label": "llms",
-          "count": 232,
+          "label": "robot learning",
+          "count": 231,
           "pct": 0.7
         },
         {
@@ -7122,13 +7122,13 @@
           "pct": 0.53
         },
         {
-          "label": "tool use",
+          "label": "mixture-of-experts",
           "count": 174,
           "pct": 0.52
         },
         {
-          "label": "mixture-of-experts",
-          "count": 174,
+          "label": "tool use",
+          "count": 173,
           "pct": 0.52
         },
         {
@@ -7142,12 +7142,12 @@
           "pct": 0.52
         },
         {
-          "label": "embodied ai",
-          "count": 167,
+          "label": "speculative decoding",
+          "count": 166,
           "pct": 0.5
         },
         {
-          "label": "speculative decoding",
+          "label": "embodied ai",
           "count": 166,
           "pct": 0.5
         },
@@ -7514,17 +7514,17 @@
         {
           "label": "self-distillation",
           "count": 98,
-          "pct": 0.29
+          "pct": 0.3
         },
         {
           "label": "llm reasoning",
           "count": 98,
-          "pct": 0.29
+          "pct": 0.3
         },
         {
           "label": "offline reinforcement learning",
           "count": 98,
-          "pct": 0.29
+          "pct": 0.3
         },
         {
           "label": "anomaly detection",
@@ -7912,17 +7912,17 @@
           "pct": 0.2
         },
         {
-          "label": "causal discovery",
-          "count": 66,
-          "pct": 0.2
-        },
-        {
           "label": "information theory",
           "count": 66,
           "pct": 0.2
         },
         {
           "label": "causal intervention",
+          "count": 65,
+          "pct": 0.2
+        },
+        {
+          "label": "causal discovery",
           "count": 65,
           "pct": 0.2
         },
@@ -7968,11 +7968,6 @@
         },
         {
           "label": "mllm",
-          "count": 62,
-          "pct": 0.19
-        },
-        {
-          "label": "recommender systems",
           "count": 62,
           "pct": 0.19
         },
@@ -8033,6 +8028,11 @@
         },
         {
           "label": "image editing",
+          "count": 60,
+          "pct": 0.18
+        },
+        {
+          "label": "recommender systems",
           "count": 60,
           "pct": 0.18
         },
@@ -8371,7 +8371,7 @@
         {
           "id": "LLM_General",
           "label": "LLM (General)",
-          "hits": 4132,
+          "hits": 4131,
           "keywords": [
             {
               "keyword": "large language model",
@@ -8379,7 +8379,7 @@
             },
             {
               "keyword": "large language models",
-              "count": 2534
+              "count": 2533
             },
             {
               "keyword": "llm",
@@ -8425,7 +8425,7 @@
         {
           "id": "Agents_ToolUse",
           "label": "Agents / Tool Use",
-          "hits": 1863,
+          "hits": 1861,
           "keywords": [
             {
               "keyword": "agent",
@@ -8441,7 +8441,7 @@
             },
             {
               "keyword": "tool use",
-              "count": 174
+              "count": 173
             },
             {
               "keyword": "tool-using",
@@ -8610,7 +8610,7 @@
         {
           "id": "Robotics_Embodied",
           "label": "Robotics / Embodied AI",
-          "hits": 806,
+          "hits": 804,
           "keywords": [
             {
               "keyword": "robotics",
@@ -8622,11 +8622,11 @@
             },
             {
               "keyword": "robot learning",
-              "count": 232
+              "count": 231
             },
             {
               "keyword": "embodied ai",
-              "count": 167
+              "count": 166
             },
             {
               "keyword": "manipulation",
@@ -8788,9 +8788,9 @@
       "comparison": [
         {
           "label": "Agents / Tool Use",
-          "currentRate": 5.61,
+          "currentRate": 5.6,
           "baselineRate": 2.84,
-          "delta": 2.77
+          "delta": 2.76
         },
         {
           "label": "World Models / Video Generation",
@@ -8806,9 +8806,9 @@
         },
         {
           "label": "Robotics / Embodied AI",
-          "currentRate": 2.43,
+          "currentRate": 2.42,
           "baselineRate": 2.24,
-          "delta": 0.19
+          "delta": 0.18
         },
         {
           "label": "Time Series / Dynamical Systems",
@@ -8919,7 +8919,7 @@
         "label": "ICLR 2027",
         "phase": "pre_decision",
         "population": "active submissions",
-        "paperCount": 33224
+        "paperCount": 33219
       }
     ],
     "series": [
@@ -9027,7 +9027,7 @@
           "2024": 0.66,
           "2025": 1.65,
           "2026": 2.84,
-          "2027": 5.61
+          "2027": 5.6
         },
         "delta": 2.18
       },
@@ -9039,7 +9039,7 @@
           "2024": 1.95,
           "2025": 1.51,
           "2026": 2.24,
-          "2027": 2.43
+          "2027": 2.42
         },
         "delta": 0.29
       },
@@ -9149,7 +9149,7 @@
           "2024": 0.66,
           "2025": 1.65,
           "2026": 2.84,
-          "2027": 5.61
+          "2027": 5.6
         },
         "delta": 2.18
       },

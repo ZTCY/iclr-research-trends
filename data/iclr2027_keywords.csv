@@ -1,9 +1,9 @@
 keyword,count,pct_of_papers
-large language models,2534,7.63
+large language models,2533,7.63
 reinforcement learning,1718,5.17
-llm agents,1119,3.37
+llm agents,1118,3.37
 representation learning,753,2.27
-benchmark,686,2.06
+benchmark,686,2.07
 vision-language models,685,2.06
 diffusion models,645,1.94
 mechanistic interpretability,629,1.89
@@ -31,8 +31,8 @@ in-context learning,248,0.75
 agent memory,244,0.73
 evaluation,244,0.73
 video generation,238,0.72
-robot learning,232,0.7
 llms,232,0.7
+robot learning,231,0.7
 federated learning,225,0.68
 agent,224,0.67
 language models,224,0.67
@@ -50,12 +50,12 @@ time series forecasting,183,0.55
 distribution shift,179,0.54
 diffusion language models,177,0.53
 deep learning,176,0.53
-tool use,174,0.52
 mixture-of-experts,174,0.52
+tool use,173,0.52
 autonomous driving,173,0.52
 machine unlearning,172,0.52
-embodied ai,167,0.5
 speculative decoding,166,0.5
+embodied ai,166,0.5
 model compression,165,0.5
 quantization,164,0.49
 llm evaluation,159,0.48
@@ -128,9 +128,9 @@ safety,100,0.3
 privacy,100,0.3
 spatial reasoning,100,0.3
 representation geometry,100,0.3
-self-distillation,98,0.29
-llm reasoning,98,0.29
-offline reinforcement learning,98,0.29
+self-distillation,98,0.3
+llm reasoning,98,0.3
+offline reinforcement learning,98,0.3
 anomaly detection,97,0.29
 geometric deep learning,96,0.29
 reproducibility,96,0.29
@@ -208,9 +208,9 @@ test-time training,66,0.2
 dataset,66,0.2
 agent skills,66,0.2
 tool-using agents,66,0.2
-causal discovery,66,0.2
 information theory,66,0.2
 causal intervention,65,0.2
+causal discovery,65,0.2
 language modeling,64,0.19
 representation analysis,63,0.19
 vision language models,63,0.19
@@ -220,7 +220,6 @@ multi-agent system,63,0.19
 partial differential equations,63,0.19
 world action models,62,0.19
 mllm,62,0.19
-recommender systems,62,0.19
 state space models,62,0.19
 discrete diffusion,62,0.19
 exploration,62,0.19
@@ -233,6 +232,7 @@ agentic rl,61,0.18
 agent harness,61,0.18
 graph representation learning,61,0.18
 image editing,60,0.18
+recommender systems,60,0.18
 harness,60,0.18
 memorization,60,0.18
 multimodal,59,0.18
