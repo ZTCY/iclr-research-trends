@@ -1,18 +1,18 @@
 # ICLR 2027 public submission record
 
 - **Source:** [nielsr/iclr-2027-reviews](https://huggingface.co/datasets/nielsr/iclr-2027-reviews)
-- **Source revision:** `f7854843cae734b2e708b3f38b063690c1f99544`
-- **Source last modified:** `2026-12-07 02:23 HKT`
+- **Source revision:** `8e2bbbbaed811382ad7c9b29be57cb349cfb2f88`
+- **Source last modified:** `2026-12-07 14:23 HKT`
 - **Public records:** 42,762
-- **Analysis population:** active submissions (33,219)
+- **Analysis population:** active submissions (33,214)
 - **Decision status:** Final decisions are scheduled for 2026-12-16 (AOE). This snapshot analyzes active submissions until acceptance labels appear.
 
 ## Status
 
 | Status | Count |
 | --- | ---: |
-| Submission | 33,219 |
-| Withdrawn_Submission | 7,339 |
+| Submission | 33,214 |
+| Withdrawn_Submission | 7,344 |
 | Desk_Rejected_Submission | 2,204 |
 
 ## Top primary areas
@@ -32,7 +32,7 @@
 | large language models | 2,533 |
 | reinforcement learning | 1,718 |
 | llm agents | 1,118 |
-| representation learning | 753 |
+| representation learning | 752 |
 | benchmark | 686 |
 | vision-language models | 685 |
 | diffusion models | 645 |

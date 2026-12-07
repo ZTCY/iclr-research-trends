@@ -1,7 +1,7 @@
 {
   "conference": "ICLR 2027",
   "population": "active submissions",
-  "total_papers": 33219,
+  "total_papers": 33214,
   "groups": {
     "LLM_General": {
       "label": "LLM (General)",
