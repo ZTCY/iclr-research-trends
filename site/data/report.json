@@ -6737,21 +6737,21 @@
       "label": "ICLR 2027",
       "phase": "pre_decision",
       "population": "active submissions",
-      "paperCount": 33205,
+      "paperCount": 33195,
       "publicRecords": 42762,
-      "sourceRevision": "c93a6be4d1dfbc8a8063f8b636ffb1bbf6c2a230",
-      "sourceDate": "2026-12-08 08:23 HKT",
+      "sourceRevision": "7c88e6b723433bd891de173d750dd90c10293eca",
+      "sourceDate": "2026-12-08 20:24 HKT",
       "sourceUrl": "https://huggingface.co/datasets/nielsr/iclr-2027-reviews",
       "sourceLicense": "CC BY 4.0",
       "description": "Final decisions are scheduled for 2026-12-16 (AOE). This snapshot analyzes active submissions until acceptance labels appear.",
       "status": [
         {
           "label": "Withdrawn Submission",
-          "count": 7353
+          "count": 7363
         },
         {
           "label": "Submission",
-          "count": 33205
+          "count": 33195
         },
         {
           "label": "Desk Rejected Submission",
@@ -6761,17 +6761,17 @@
       "areas": [
         {
           "label": "foundation or frontier models, including LLMs",
-          "count": 5475,
+          "count": 5474,
           "pct": 16.49
         },
         {
           "label": "applications to computer vision, audio, language, and other modalities",
-          "count": 3722,
+          "count": 3721,
           "pct": 11.21
         },
         {
           "label": "alignment, fairness, safety, privacy, and societal considerations",
-          "count": 2601,
+          "count": 2600,
           "pct": 7.83
         },
         {
@@ -6796,12 +6796,12 @@
         },
         {
           "label": "applications to physical sciences (physics, chemistry, biology, etc.)",
-          "count": 1599,
-          "pct": 4.82
+          "count": 1598,
+          "pct": 4.81
         },
         {
           "label": "applications to robotics, autonomy, planning",
-          "count": 1570,
+          "count": 1569,
           "pct": 4.73
         },
         {
@@ -6811,17 +6811,17 @@
         },
         {
           "label": "optimization",
-          "count": 1347,
-          "pct": 4.06
+          "count": 1346,
+          "pct": 4.05
         },
         {
           "label": "learning theory",
-          "count": 1169,
+          "count": 1167,
           "pct": 3.52
         },
         {
           "label": "learning on time series and dynamical systems",
-          "count": 936,
+          "count": 935,
           "pct": 2.82
         },
         {
@@ -6846,7 +6846,7 @@
         },
         {
           "label": "applications to neuroscience & cognitive science",
-          "count": 587,
+          "count": 586,
           "pct": 1.77
         },
         {
@@ -6874,7 +6874,7 @@
         {
           "label": "reinforcement learning",
           "count": 1718,
-          "pct": 5.17
+          "pct": 5.18
         },
         {
           "label": "llm agents",
@@ -6884,7 +6884,7 @@
         {
           "label": "representation learning",
           "count": 752,
-          "pct": 2.26
+          "pct": 2.27
         },
         {
           "label": "benchmark",
@@ -6943,7 +6943,7 @@
         },
         {
           "label": "multimodal large language models",
-          "count": 335,
+          "count": 334,
           "pct": 1.01
         },
         {
@@ -6988,8 +6988,8 @@
         },
         {
           "label": "self-supervised learning",
-          "count": 284,
-          "pct": 0.86
+          "count": 283,
+          "pct": 0.85
         },
         {
           "label": "vision-language-action models",
@@ -7014,12 +7014,12 @@
         {
           "label": "agent memory",
           "count": 244,
-          "pct": 0.73
+          "pct": 0.74
         },
         {
           "label": "evaluation",
           "count": 244,
-          "pct": 0.73
+          "pct": 0.74
         },
         {
           "label": "video generation",
@@ -7407,11 +7407,6 @@
           "pct": 0.35
         },
         {
-          "label": "identifiability",
-          "count": 113,
-          "pct": 0.34
-        },
-        {
           "label": "long-term memory",
           "count": 112,
           "pct": 0.34
@@ -7428,6 +7423,11 @@
         },
         {
           "label": "synthetic data",
+          "count": 112,
+          "pct": 0.34
+        },
+        {
+          "label": "identifiability",
           "count": 112,
           "pct": 0.34
         },
@@ -7512,11 +7512,6 @@
           "pct": 0.3
         },
         {
-          "label": "self-distillation",
-          "count": 98,
-          "pct": 0.3
-        },
-        {
           "label": "llm reasoning",
           "count": 98,
           "pct": 0.3
@@ -7525,6 +7520,11 @@
           "label": "offline reinforcement learning",
           "count": 98,
           "pct": 0.3
+        },
+        {
+          "label": "self-distillation",
+          "count": 97,
+          "pct": 0.29
         },
         {
           "label": "anomaly detection",
@@ -7582,12 +7582,12 @@
           "pct": 0.28
         },
         {
-          "label": "out-of-distribution generalization",
-          "count": 93,
+          "label": "rl",
+          "count": 92,
           "pct": 0.28
         },
         {
-          "label": "rl",
+          "label": "out-of-distribution generalization",
           "count": 92,
           "pct": 0.28
         },
@@ -7892,11 +7892,6 @@
           "pct": 0.2
         },
         {
-          "label": "test-time training",
-          "count": 66,
-          "pct": 0.2
-        },
-        {
           "label": "dataset",
           "count": 66,
           "pct": 0.2
@@ -7914,6 +7909,11 @@
         {
           "label": "information theory",
           "count": 66,
+          "pct": 0.2
+        },
+        {
+          "label": "test-time training",
+          "count": 65,
           "pct": 0.2
         },
         {
@@ -8112,11 +8112,6 @@
           "pct": 0.17
         },
         {
-          "label": "multimodal large language model",
-          "count": 57,
-          "pct": 0.17
-        },
-        {
           "label": "representation alignment",
           "count": 57,
           "pct": 0.17
@@ -8143,6 +8138,11 @@
         },
         {
           "label": "vision-language model",
+          "count": 56,
+          "pct": 0.17
+        },
+        {
+          "label": "multimodal large language model",
           "count": 56,
           "pct": 0.17
         },
@@ -8788,7 +8788,7 @@
       "comparison": [
         {
           "label": "Agents / Tool Use",
-          "currentRate": 5.6,
+          "currentRate": 5.61,
           "baselineRate": 2.84,
           "delta": 2.77
         },
@@ -8860,7 +8860,7 @@
         },
         {
           "label": "Reasoning / CoT / Test-Time Scaling",
-          "currentRate": 1.95,
+          "currentRate": 1.96,
           "baselineRate": 4.07,
           "delta": -2.12
         },
@@ -8919,7 +8919,7 @@
         "label": "ICLR 2027",
         "phase": "pre_decision",
         "population": "active submissions",
-        "paperCount": 33205
+        "paperCount": 33195
       }
     ],
     "series": [
@@ -8991,7 +8991,7 @@
           "2024": 0.88,
           "2025": 1.67,
           "2026": 4.07,
-          "2027": 1.95
+          "2027": 1.96
         },
         "delta": 3.19
       },
@@ -9027,7 +9027,7 @@
           "2024": 0.66,
           "2025": 1.65,
           "2026": 2.84,
-          "2027": 5.6
+          "2027": 5.61
         },
         "delta": 2.18
       },
@@ -9137,7 +9137,7 @@
           "2024": 0.88,
           "2025": 1.67,
           "2026": 4.07,
-          "2027": 1.95
+          "2027": 1.96
         },
         "delta": 3.19
       },
@@ -9149,7 +9149,7 @@
           "2024": 0.66,
           "2025": 1.65,
           "2026": 2.84,
-          "2027": 5.6
+          "2027": 5.61
         },
         "delta": 2.18
       },

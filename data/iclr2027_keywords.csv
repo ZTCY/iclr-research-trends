@@ -1,8 +1,8 @@
 keyword,count,pct_of_papers
 large language models,2533,7.63
-reinforcement learning,1718,5.17
+reinforcement learning,1718,5.18
 llm agents,1118,3.37
-representation learning,752,2.26
+representation learning,752,2.27
 benchmark,686,2.07
 vision-language models,685,2.06
 diffusion models,644,1.94
@@ -14,7 +14,7 @@ world models,437,1.32
 large language model,435,1.31
 continual learning,359,1.08
 knowledge distillation,346,1.04
-multimodal large language models,335,1.01
+multimodal large language models,334,1.01
 uncertainty quantification,333,1.0
 multi-agent systems,330,0.99
 efficient inference,319,0.96
@@ -23,13 +23,13 @@ ai safety,315,0.95
 reasoning,304,0.92
 graph neural networks,303,0.91
 generative models,287,0.86
-self-supervised learning,284,0.86
+self-supervised learning,283,0.85
 vision-language-action models,269,0.81
 post-training,265,0.8
 retrieval-augmented generation,264,0.8
 in-context learning,248,0.75
-agent memory,244,0.73
-evaluation,244,0.73
+agent memory,244,0.74
+evaluation,244,0.74
 video generation,238,0.72
 llms,232,0.7
 robot learning,231,0.7
@@ -107,11 +107,11 @@ robotics,115,0.35
 generative modeling,115,0.35
 memory,115,0.35
 adversarial robustness,115,0.35
-identifiability,113,0.34
 long-term memory,112,0.34
 multimodal reasoning,112,0.34
 training dynamics,112,0.34
 synthetic data,112,0.34
+identifiability,112,0.34
 llm safety,111,0.33
 differential privacy,110,0.33
 fine-tuning,109,0.33
@@ -128,9 +128,9 @@ safety,100,0.3
 privacy,100,0.3
 spatial reasoning,100,0.3
 representation geometry,100,0.3
-self-distillation,98,0.3
 llm reasoning,98,0.3
 offline reinforcement learning,98,0.3
+self-distillation,97,0.29
 anomaly detection,97,0.29
 geometric deep learning,96,0.29
 reproducibility,96,0.29
@@ -142,8 +142,8 @@ rlvr,94,0.28
 preference optimization,94,0.28
 scaling laws,93,0.28
 agentic ai,93,0.28
-out-of-distribution generalization,93,0.28
 rl,92,0.28
+out-of-distribution generalization,92,0.28
 on-policy self-distillation,91,0.27
 activation patching,91,0.27
 latent reasoning,90,0.27
@@ -204,11 +204,11 @@ shortcut learning,68,0.2
 time-series forecasting,67,0.2
 datasets and benchmarks,67,0.2
 scientific discovery,67,0.2
-test-time training,66,0.2
 dataset,66,0.2
 agent skills,66,0.2
 tool-using agents,66,0.2
 information theory,66,0.2
+test-time training,65,0.2
 causal intervention,65,0.2
 causal discovery,65,0.2
 language modeling,64,0.19
@@ -248,13 +248,13 @@ domain generalization,58,0.17
 probabilistic forecasting,58,0.17
 meta-learning,58,0.17
 formal verification,58,0.17
-multimodal large language model,57,0.17
 representation alignment,57,0.17
 counterfactual evaluation,57,0.17
 diffusion transformers,56,0.17
 hallucination,56,0.17
 few-shot learning,56,0.17
 vision-language model,56,0.17
+multimodal large language model,56,0.17
 personalization,56,0.17
 operator learning,56,0.17
 self-improvement,56,0.17

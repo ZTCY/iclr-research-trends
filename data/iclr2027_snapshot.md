@@ -1,27 +1,27 @@
 # ICLR 2027 public submission record
 
 - **Source:** [nielsr/iclr-2027-reviews](https://huggingface.co/datasets/nielsr/iclr-2027-reviews)
-- **Source revision:** `c93a6be4d1dfbc8a8063f8b636ffb1bbf6c2a230`
-- **Source last modified:** `2026-12-08 08:23 HKT`
+- **Source revision:** `7c88e6b723433bd891de173d750dd90c10293eca`
+- **Source last modified:** `2026-12-08 20:24 HKT`
 - **Public records:** 42,762
-- **Analysis population:** active submissions (33,205)
+- **Analysis population:** active submissions (33,195)
 - **Decision status:** Final decisions are scheduled for 2026-12-16 (AOE). This snapshot analyzes active submissions until acceptance labels appear.
 
 ## Status
 
 | Status | Count |
 | --- | ---: |
-| Submission | 33,205 |
-| Withdrawn_Submission | 7,353 |
+| Submission | 33,195 |
+| Withdrawn_Submission | 7,363 |
 | Desk_Rejected_Submission | 2,204 |
 
 ## Top primary areas
 
 | Area | Papers |
 | --- | ---: |
-| foundation or frontier models, including LLMs | 5,475 |
-| applications to computer vision, audio, language, and other modalities | 3,722 |
-| alignment, fairness, safety, privacy, and societal considerations | 2,601 |
+| foundation or frontier models, including LLMs | 5,474 |
+| applications to computer vision, audio, language, and other modalities | 3,721 |
+| alignment, fairness, safety, privacy, and societal considerations | 2,600 |
 | datasets and benchmarks | 2,460 |
 | generative models | 2,169 |
 
