@@ -8,10 +8,10 @@ Graph Learning,1.17,1.33,-0.16
 Scientific ML / AI4Science,0.52,0.69,-0.17
 Multimodal / Vision-Language,3.44,3.79,-0.35
 Efficient Training & Inference,4.15,4.54,-0.39
-Privacy / Federated Learning,1.31,1.72,-0.41
+Privacy / Federated Learning,1.31,1.72,-0.4
 3D / Spatial / Rendering,0.9,1.49,-0.59
 Alignment / Safety,3.13,4.57,-1.45
 Reasoning / CoT / Test-Time Scaling,1.95,4.07,-2.12
 Diffusion & Flow Models,4.75,7.64,-2.89
-Reinforcement Learning & RLHF,6.58,10.31,-3.72
-LLM (General),12.44,18.63,-6.2
+Reinforcement Learning & RLHF,6.59,10.31,-3.72
+LLM (General),12.44,18.63,-6.19

@@ -1,27 +1,27 @@
 # ICLR 2027 public submission record
 
 - **Source:** [nielsr/iclr-2027-reviews](https://huggingface.co/datasets/nielsr/iclr-2027-reviews)
-- **Source revision:** `8e2bbbbaed811382ad7c9b29be57cb349cfb2f88`
-- **Source last modified:** `2026-12-07 14:23 HKT`
+- **Source revision:** `c93a6be4d1dfbc8a8063f8b636ffb1bbf6c2a230`
+- **Source last modified:** `2026-12-08 08:23 HKT`
 - **Public records:** 42,762
-- **Analysis population:** active submissions (33,214)
+- **Analysis population:** active submissions (33,205)
 - **Decision status:** Final decisions are scheduled for 2026-12-16 (AOE). This snapshot analyzes active submissions until acceptance labels appear.
 
 ## Status
 
 | Status | Count |
 | --- | ---: |
-| Submission | 33,214 |
-| Withdrawn_Submission | 7,344 |
+| Submission | 33,205 |
+| Withdrawn_Submission | 7,353 |
 | Desk_Rejected_Submission | 2,204 |
 
 ## Top primary areas
 
 | Area | Papers |
 | --- | ---: |
-| foundation or frontier models, including LLMs | 5,476 |
-| applications to computer vision, audio, language, and other modalities | 3,723 |
-| alignment, fairness, safety, privacy, and societal considerations | 2,602 |
+| foundation or frontier models, including LLMs | 5,475 |
+| applications to computer vision, audio, language, and other modalities | 3,722 |
+| alignment, fairness, safety, privacy, and societal considerations | 2,601 |
 | datasets and benchmarks | 2,460 |
 | generative models | 2,169 |
 
@@ -35,7 +35,7 @@
 | representation learning | 752 |
 | benchmark | 686 |
 | vision-language models | 685 |
-| diffusion models | 645 |
+| diffusion models | 644 |
 | mechanistic interpretability | 629 |
 | llm | 594 |
 | flow matching | 559 |
@@ -47,7 +47,7 @@
 | LLM (General) | 4,131 |
 | Reinforcement Learning & RLHF | 2,187 |
 | Agents / Tool Use | 1,861 |
-| Diffusion & Flow Models | 1,577 |
+| Diffusion & Flow Models | 1,576 |
 | Efficient Training & Inference | 1,378 |
 | Interpretability | 1,166 |
 | Multimodal / Vision-Language | 1,142 |

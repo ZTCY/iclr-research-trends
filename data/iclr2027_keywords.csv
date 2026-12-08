@@ -5,11 +5,11 @@ llm agents,1118,3.37
 representation learning,752,2.26
 benchmark,686,2.07
 vision-language models,685,2.06
-diffusion models,645,1.94
+diffusion models,644,1.94
 mechanistic interpretability,629,1.89
 llm,594,1.79
 flow matching,559,1.68
-interpretability,460,1.38
+interpretability,460,1.39
 world models,437,1.32
 large language model,435,1.31
 continual learning,359,1.08
@@ -24,9 +24,9 @@ reasoning,304,0.92
 graph neural networks,303,0.91
 generative models,287,0.86
 self-supervised learning,284,0.86
-vision-language-action models,270,0.81
+vision-language-action models,269,0.81
 post-training,265,0.8
-retrieval-augmented generation,264,0.79
+retrieval-augmented generation,264,0.8
 in-context learning,248,0.75
 agent memory,244,0.73
 evaluation,244,0.73
@@ -94,7 +94,7 @@ causal inference,123,0.37
 lora,123,0.37
 computer vision,122,0.37
 imitation learning,121,0.36
-supervised fine-tuning,121,0.36
+supervised fine-tuning,120,0.36
 catastrophic forgetting,120,0.36
 kv cache,119,0.36
 large language model agents,119,0.36
@@ -117,7 +117,7 @@ differential privacy,110,0.33
 fine-tuning,109,0.33
 code generation,109,0.33
 benchmarks,109,0.33
-time series,106,0.32
+time series,105,0.32
 machine learning,105,0.32
 transformer,104,0.31
 video understanding,103,0.31
@@ -148,15 +148,15 @@ on-policy self-distillation,91,0.27
 activation patching,91,0.27
 latent reasoning,90,0.27
 attention,90,0.27
-vlm,88,0.26
-self-evolving agents,88,0.26
+vlm,88,0.27
+self-evolving agents,88,0.27
 active learning,87,0.26
 linear attention,87,0.26
 reward hacking,87,0.26
 policy optimization,87,0.26
-combinatorial optimization,86,0.26
 jepa,86,0.26
 inverse problems,86,0.26
+combinatorial optimization,85,0.26
 benchmark evaluation,85,0.26
 agent safety,85,0.26
 test-time compute,84,0.25
@@ -191,10 +191,10 @@ model evaluation,72,0.22
 efficient llm inference,71,0.21
 prompt injection,71,0.21
 safety alignment,71,0.21
-eeg,71,0.21
 vla,71,0.21
 long-context inference,71,0.21
 preference learning,70,0.21
+eeg,70,0.21
 sample complexity,70,0.21
 inference acceleration,69,0.21
 long-horizon agents,69,0.21

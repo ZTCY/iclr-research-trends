@@ -3,16 +3,16 @@
   "source_dataset": "nielsr/iclr-2027-reviews",
   "source_url": "https://huggingface.co/datasets/nielsr/iclr-2027-reviews",
   "source_license": "CC BY 4.0",
-  "source_revision": "8e2bbbbaed811382ad7c9b29be57cb349cfb2f88",
-  "source_last_modified": "2026-12-07T06:23:24.000Z",
-  "source_last_modified_hkt": "2026-12-07 14:23 HKT",
+  "source_revision": "c93a6be4d1dfbc8a8063f8b636ffb1bbf6c2a230",
+  "source_last_modified": "2026-12-08T00:23:47.000Z",
+  "source_last_modified_hkt": "2026-12-08 08:23 HKT",
   "snapshot_rows": 42762,
   "analysis_phase": "pre_decision",
   "analysis_population": "active submissions",
-  "analysis_rows": 33214,
+  "analysis_rows": 33205,
   "status_counts": {
-    "Withdrawn_Submission": 7344,
-    "Submission": 33214,
+    "Withdrawn_Submission": 7353,
+    "Submission": 33205,
     "Desk_Rejected_Submission": 2204
   },
   "note": "Final decisions are scheduled for 2026-12-16 (AOE). This snapshot analyzes active submissions until acceptance labels appear."
