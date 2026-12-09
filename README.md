@@ -32,15 +32,15 @@ The [scheduled workflow](.github/workflows/update-iclr2027.yml) checks the mirro
 every six hours. The revision date describes the source used for the analysis.
 
 <!-- ICLR2027:START -->
-_OpenReview mirror revision date: **2026-12-08 20:24 HKT**._
+_OpenReview mirror revision date: **2026-12-09 14:23 HKT**._
 
 | Public record status | Records |
 | --- | ---: |
-| Withdrawn Submission | 7,363 |
-| Submission | 33,195 |
+| Withdrawn Submission | 7,375 |
+| Submission | 33,183 |
 | Desk Rejected Submission | 2,204 |
 
-**Analysis population:** active submissions (33,195 papers). **Public records:** 42,762.
+**Analysis population:** active submissions (33,183 papers). **Public records:** 42,762.
 
 Final decisions are scheduled for 2026-12-16 (AOE). This snapshot analyzes active submissions until acceptance labels appear.
 <!-- ICLR2027:END -->

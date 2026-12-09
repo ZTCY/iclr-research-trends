@@ -1,22 +1,22 @@
 keyword,count,pct_of_papers
-large language models,2533,7.63
-reinforcement learning,1718,5.18
-llm agents,1118,3.37
+large language models,2532,7.63
+reinforcement learning,1717,5.17
+llm agents,1117,3.37
 representation learning,752,2.27
 benchmark,686,2.07
 vision-language models,685,2.06
-diffusion models,644,1.94
-mechanistic interpretability,629,1.89
-llm,594,1.79
+diffusion models,643,1.94
+mechanistic interpretability,629,1.9
+llm,593,1.79
 flow matching,559,1.68
 interpretability,460,1.39
 world models,437,1.32
-large language model,435,1.31
-continual learning,359,1.08
+large language model,434,1.31
+continual learning,358,1.08
 knowledge distillation,346,1.04
 multimodal large language models,334,1.01
 uncertainty quantification,333,1.0
-multi-agent systems,330,0.99
+multi-agent systems,329,0.99
 efficient inference,319,0.96
 on-policy distillation,318,0.96
 ai safety,315,0.95
@@ -25,7 +25,7 @@ graph neural networks,303,0.91
 generative models,287,0.86
 self-supervised learning,283,0.85
 vision-language-action models,269,0.81
-post-training,265,0.8
+post-training,264,0.8
 retrieval-augmented generation,264,0.8
 in-context learning,248,0.75
 agent memory,244,0.74
@@ -34,8 +34,8 @@ video generation,238,0.72
 llms,232,0.7
 robot learning,231,0.7
 federated learning,225,0.68
-agent,224,0.67
-language models,224,0.67
+agent,224,0.68
+language models,224,0.68
 optimization,213,0.64
 parameter-efficient fine-tuning,208,0.63
 agent evaluation,207,0.62
@@ -52,7 +52,7 @@ diffusion language models,177,0.53
 deep learning,176,0.53
 mixture-of-experts,174,0.52
 tool use,173,0.52
-autonomous driving,173,0.52
+autonomous driving,172,0.52
 machine unlearning,172,0.52
 speculative decoding,166,0.5
 embodied ai,166,0.5
@@ -63,10 +63,10 @@ optimal transport,158,0.48
 foundation models,158,0.48
 test-time adaptation,157,0.47
 contrastive learning,155,0.47
-coding agents,151,0.45
-robustness,151,0.45
-online learning,151,0.45
-evaluation methodology,151,0.45
+coding agents,151,0.46
+robustness,151,0.46
+online learning,151,0.46
+evaluation methodology,151,0.46
 diffusion model,150,0.45
 test-time scaling,146,0.44
 transfer learning,146,0.44
@@ -81,9 +81,9 @@ ai for science,134,0.4
 diffusion,132,0.4
 robot manipulation,131,0.39
 post-training quantization,131,0.39
-reinforcement learning with verifiable rewards,130,0.39
 mixture of experts,130,0.39
 grpo,129,0.39
+reinforcement learning with verifiable rewards,129,0.39
 conformal prediction,128,0.39
 neural operators,126,0.38
 sparse attention,126,0.38
@@ -94,10 +94,10 @@ causal inference,123,0.37
 lora,123,0.37
 computer vision,122,0.37
 imitation learning,121,0.36
-supervised fine-tuning,120,0.36
 catastrophic forgetting,120,0.36
 kv cache,119,0.36
 large language model agents,119,0.36
+supervised fine-tuning,119,0.36
 robotic manipulation,119,0.36
 llm agent,119,0.36
 mathematical reasoning,119,0.36
@@ -172,7 +172,7 @@ explainable ai,81,0.24
 tabular foundation models,80,0.24
 llm post-training,80,0.24
 generative model,80,0.24
-agentic reinforcement learning,78,0.23
+agentic reinforcement learning,78,0.24
 vision transformers,77,0.23
 bayesian optimization,77,0.23
 causal interventions,76,0.23
@@ -208,9 +208,9 @@ dataset,66,0.2
 agent skills,66,0.2
 tool-using agents,66,0.2
 information theory,66,0.2
-test-time training,65,0.2
 causal intervention,65,0.2
 causal discovery,65,0.2
+test-time training,64,0.19
 language modeling,64,0.19
 representation analysis,63,0.19
 vision language models,63,0.19
