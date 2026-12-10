@@ -1,14 +1,14 @@
 {
   "conference": "ICLR 2027",
   "population": "active submissions",
-  "total_papers": 33183,
+  "total_papers": 33175,
   "groups": {
     "LLM_General": {
       "label": "LLM (General)",
-      "total_keyword_hits": 4128,
+      "total_keyword_hits": 4127,
       "keywords": {
         "large language model": 434,
-        "large language models": 2532,
+        "large language models": 2531,
         "llm": 593,
         "llms": 232,
         "language model": 49,
@@ -18,9 +18,9 @@
     },
     "Reinforcement_Learning": {
       "label": "Reinforcement Learning & RLHF",
-      "total_keyword_hits": 2186,
+      "total_keyword_hits": 2184,
       "keywords": {
-        "reinforcement learning": 1717,
+        "reinforcement learning": 1715,
         "rl": 92,
         "rlhf": 37,
         "ppo": 16,
@@ -34,10 +34,10 @@
     },
     "Agents_ToolUse": {
       "label": "Agents / Tool Use",
-      "total_keyword_hits": 1860,
+      "total_keyword_hits": 1859,
       "keywords": {
         "agent": 224,
-        "agents": 142,
+        "agents": 141,
         "multi-agent": 58,
         "tool use": 173,
         "tool-using": 1,
@@ -129,10 +129,10 @@
     },
     "WorldModels_Video": {
       "label": "World Models / Video Generation",
-      "total_keyword_hits": 868,
+      "total_keyword_hits": 867,
       "keywords": {
         "world model": 137,
-        "world models": 437,
+        "world models": 436,
         "video generation": 238,
         "video prediction": 9,
         "video": 9,
@@ -169,11 +169,11 @@
     },
     "Privacy_Federated": {
       "label": "Privacy / Federated Learning",
-      "total_keyword_hits": 436,
+      "total_keyword_hits": 434,
       "keywords": {
         "privacy": 100,
-        "differential privacy": 110,
-        "federated learning": 225,
+        "differential privacy": 109,
+        "federated learning": 224,
         "federated": 1
       }
     },

@@ -1,6 +1,6 @@
 keyword,count,pct_of_papers
-large language models,2532,7.63
-reinforcement learning,1717,5.17
+large language models,2531,7.63
+reinforcement learning,1715,5.17
 llm agents,1117,3.37
 representation learning,752,2.27
 benchmark,686,2.07
@@ -8,9 +8,9 @@ vision-language models,685,2.06
 diffusion models,643,1.94
 mechanistic interpretability,629,1.9
 llm,593,1.79
-flow matching,559,1.68
+flow matching,559,1.69
 interpretability,460,1.39
-world models,437,1.32
+world models,436,1.31
 large language model,434,1.31
 continual learning,358,1.08
 knowledge distillation,346,1.04
@@ -22,7 +22,7 @@ on-policy distillation,318,0.96
 ai safety,315,0.95
 reasoning,304,0.92
 graph neural networks,303,0.91
-generative models,287,0.86
+generative models,287,0.87
 self-supervised learning,283,0.85
 vision-language-action models,269,0.81
 post-training,264,0.8
@@ -33,7 +33,7 @@ evaluation,244,0.74
 video generation,238,0.72
 llms,232,0.7
 robot learning,231,0.7
-federated learning,225,0.68
+federated learning,224,0.68
 agent,224,0.68
 language models,224,0.68
 optimization,213,0.64
@@ -70,8 +70,8 @@ evaluation methodology,151,0.46
 diffusion model,150,0.45
 test-time scaling,146,0.44
 transfer learning,146,0.44
-agents,142,0.43
-generalization,141,0.42
+generalization,141,0.43
+agents,141,0.43
 alignment,140,0.42
 calibration,138,0.42
 sparse autoencoders,138,0.42
@@ -113,8 +113,8 @@ training dynamics,112,0.34
 synthetic data,112,0.34
 identifiability,112,0.34
 llm safety,111,0.33
-differential privacy,110,0.33
 fine-tuning,109,0.33
+differential privacy,109,0.33
 code generation,109,0.33
 benchmarks,109,0.33
 time series,105,0.32

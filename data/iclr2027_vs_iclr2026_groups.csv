@@ -1,6 +1,6 @@
 group,iclr2027_hits_per_100_papers,iclr2026_hits_per_100_papers,delta_per_100_papers
-Agents / Tool Use,5.61,2.84,2.77
-World Models / Video Generation,2.62,1.94,0.67
+Agents / Tool Use,5.6,2.84,2.77
+World Models / Video Generation,2.61,1.94,0.67
 Interpretability,3.51,3.16,0.36
 Robotics / Embodied AI,2.42,2.24,0.18
 Time Series / Dynamical Systems,1.2,1.27,-0.07
@@ -8,10 +8,10 @@ Graph Learning,1.17,1.33,-0.16
 Scientific ML / AI4Science,0.52,0.69,-0.17
 Multimodal / Vision-Language,3.44,3.79,-0.35
 Efficient Training & Inference,4.15,4.54,-0.38
-Privacy / Federated Learning,1.31,1.72,-0.4
+Privacy / Federated Learning,1.31,1.72,-0.41
 3D / Spatial / Rendering,0.9,1.49,-0.59
 Alignment / Safety,3.13,4.57,-1.45
 Reasoning / CoT / Test-Time Scaling,1.96,4.07,-2.11
 Diffusion & Flow Models,4.75,7.64,-2.89
-Reinforcement Learning & RLHF,6.59,10.31,-3.72
+Reinforcement Learning & RLHF,6.58,10.31,-3.72
 LLM (General),12.44,18.63,-6.19

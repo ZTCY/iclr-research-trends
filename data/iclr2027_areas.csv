@@ -1,14 +1,14 @@
 area,count,pct_of_papers
-"foundation or frontier models, including LLMs",5471,16.49
-"applications to computer vision, audio, language, and other modalities",3720,11.21
-"alignment, fairness, safety, privacy, and societal considerations",2599,7.83
-datasets and benchmarks,2460,7.41
-generative models,2169,6.54
-reinforcement learning,1939,5.84
+"foundation or frontier models, including LLMs",5470,16.49
+"applications to computer vision, audio, language, and other modalities",3719,11.21
+"alignment, fairness, safety, privacy, and societal considerations",2597,7.83
+datasets and benchmarks,2460,7.42
+generative models,2168,6.54
+reinforcement learning,1938,5.84
 "unsupervised, self-supervised, semi-supervised, and supervised representation learning",1638,4.94
 "applications to physical sciences (physics, chemistry, biology, etc.)",1598,4.82
-"applications to robotics, autonomy, planning",1567,4.72
-interpretability and explainable AI,1415,4.26
+"applications to robotics, autonomy, planning",1566,4.72
+interpretability and explainable AI,1415,4.27
 optimization,1346,4.06
 learning theory,1167,3.52
 learning on time series and dynamical systems,935,2.82
@@ -16,7 +16,7 @@ learning on time series and dynamical systems,935,2.82
 "transfer learning, meta learning, and lifelong learning",872,2.63
 learning on graphs and other geometries & topologies,776,2.34
 "probabilistic methods (Bayesian methods, variational inference, sampling, UQ, etc.)",741,2.23
-applications to neuroscience & cognitive science,586,1.77
+applications to neuroscience & cognitive science,585,1.76
 "infrastructure, software libraries, hardware, systems, etc.",573,1.73
 "neurosymbolic & hybrid AI systems (physics-informed, logic & formal reasoning, etc.)",446,1.34
 causal reasoning,272,0.82
