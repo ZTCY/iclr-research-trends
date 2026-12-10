@@ -1,26 +1,26 @@
 keyword,count,pct_of_papers
 large language models,2531,7.63
-reinforcement learning,1715,5.17
+reinforcement learning,1713,5.17
 llm agents,1117,3.37
 representation learning,752,2.27
 benchmark,686,2.07
-vision-language models,685,2.06
+vision-language models,685,2.07
 diffusion models,643,1.94
 mechanistic interpretability,629,1.9
-llm,593,1.79
+llm,592,1.79
 flow matching,559,1.69
-interpretability,460,1.39
-world models,436,1.31
+interpretability,459,1.38
+world models,436,1.32
 large language model,434,1.31
-continual learning,358,1.08
+continual learning,357,1.08
 knowledge distillation,346,1.04
 multimodal large language models,334,1.01
 uncertainty quantification,333,1.0
-multi-agent systems,329,0.99
+multi-agent systems,328,0.99
 efficient inference,319,0.96
 on-policy distillation,318,0.96
-ai safety,315,0.95
-reasoning,304,0.92
+ai safety,314,0.95
+reasoning,303,0.91
 graph neural networks,303,0.91
 generative models,287,0.87
 self-supervised learning,283,0.85
@@ -44,12 +44,12 @@ transformers,200,0.6
 scientific machine learning,200,0.6
 multimodal learning,193,0.58
 credit assignment,190,0.57
-llm-as-a-judge,189,0.57
+llm-as-a-judge,188,0.57
 benchmarking,186,0.56
 time series forecasting,183,0.55
 distribution shift,179,0.54
 diffusion language models,177,0.53
-deep learning,176,0.53
+deep learning,175,0.53
 mixture-of-experts,174,0.52
 tool use,173,0.52
 autonomous driving,172,0.52
@@ -77,10 +77,10 @@ calibration,138,0.42
 sparse autoencoders,138,0.42
 world model,137,0.41
 low-rank adaptation,135,0.41
-ai for science,134,0.4
+ai for science,133,0.4
 diffusion,132,0.4
-robot manipulation,131,0.39
-post-training quantization,131,0.39
+robot manipulation,131,0.4
+post-training quantization,131,0.4
 mixture of experts,130,0.39
 grpo,129,0.39
 reinforcement learning with verifiable rewards,129,0.39
@@ -98,15 +98,15 @@ catastrophic forgetting,120,0.36
 kv cache,119,0.36
 large language model agents,119,0.36
 supervised fine-tuning,119,0.36
-robotic manipulation,119,0.36
 llm agent,119,0.36
 mathematical reasoning,119,0.36
 learning theory,118,0.36
+robotic manipulation,118,0.36
 multi-agent reinforcement learning,118,0.36
 robotics,115,0.35
 generative modeling,115,0.35
-memory,115,0.35
 adversarial robustness,115,0.35
+memory,114,0.34
 long-term memory,112,0.34
 multimodal reasoning,112,0.34
 training dynamics,112,0.34
@@ -122,8 +122,8 @@ machine learning,105,0.32
 transformer,104,0.31
 video understanding,103,0.31
 data selection,103,0.31
-text-to-image generation,102,0.31
 kv cache compression,101,0.3
+text-to-image generation,101,0.3
 safety,100,0.3
 privacy,100,0.3
 spatial reasoning,100,0.3
@@ -150,10 +150,10 @@ latent reasoning,90,0.27
 attention,90,0.27
 vlm,88,0.27
 self-evolving agents,88,0.27
-active learning,87,0.26
 linear attention,87,0.26
 reward hacking,87,0.26
 policy optimization,87,0.26
+active learning,86,0.26
 jepa,86,0.26
 inverse problems,86,0.26
 combinatorial optimization,85,0.26
@@ -187,11 +187,11 @@ model-based reinforcement learning,73,0.22
 uncertainty estimation,72,0.22
 adaptive computation,72,0.22
 curriculum learning,72,0.22
-model evaluation,72,0.22
 efficient llm inference,71,0.21
 prompt injection,71,0.21
 safety alignment,71,0.21
 vla,71,0.21
+model evaluation,71,0.21
 long-context inference,71,0.21
 preference learning,70,0.21
 eeg,70,0.21
@@ -199,7 +199,7 @@ sample complexity,70,0.21
 inference acceleration,69,0.21
 long-horizon agents,69,0.21
 retrieval,69,0.21
-shortcut learning,68,0.2
+shortcut learning,68,0.21
 3d reconstruction,67,0.2
 time-series forecasting,67,0.2
 datasets and benchmarks,67,0.2
@@ -226,16 +226,16 @@ exploration,62,0.19
 agent security,62,0.19
 llm serving,61,0.18
 prompt optimization,61,0.18
-graph neural network,61,0.18
 learning dynamics,61,0.18
 agentic rl,61,0.18
 agent harness,61,0.18
 graph representation learning,61,0.18
 image editing,60,0.18
-recommender systems,60,0.18
+graph neural network,60,0.18
 harness,60,0.18
 memorization,60,0.18
 multimodal,59,0.18
+recommender systems,59,0.18
 information retrieval,59,0.18
 looped transformers,59,0.18
 stochastic optimization,59,0.18
@@ -257,12 +257,12 @@ vision-language model,56,0.17
 multimodal large language model,56,0.17
 personalization,56,0.17
 operator learning,56,0.17
-self-improvement,56,0.17
 recurrent neural networks,56,0.17
 game theory,56,0.17
 visual reasoning,55,0.17
 multimodal representation learning,55,0.17
 gui agents,55,0.17
+self-improvement,55,0.17
 synthetic data generation,54,0.16
 coding agent,54,0.16
 verification,53,0.16

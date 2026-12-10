@@ -1,15 +1,15 @@
 {
   "conference": "ICLR 2027",
   "population": "active submissions",
-  "total_papers": 33175,
+  "total_papers": 33154,
   "groups": {
     "LLM_General": {
       "label": "LLM (General)",
-      "total_keyword_hits": 4127,
+      "total_keyword_hits": 4126,
       "keywords": {
         "large language model": 434,
         "large language models": 2531,
-        "llm": 593,
+        "llm": 592,
         "llms": 232,
         "language model": 49,
         "language models": 224,
@@ -18,9 +18,9 @@
     },
     "Reinforcement_Learning": {
       "label": "Reinforcement Learning & RLHF",
-      "total_keyword_hits": 2184,
+      "total_keyword_hits": 2182,
       "keywords": {
-        "reinforcement learning": 1715,
+        "reinforcement learning": 1713,
         "rl": 92,
         "rlhf": 37,
         "ppo": 16,
@@ -85,9 +85,9 @@
     },
     "Interpretability": {
       "label": "Interpretability",
-      "total_keyword_hits": 1166,
+      "total_keyword_hits": 1165,
       "keywords": {
-        "interpretability": 460,
+        "interpretability": 459,
         "mechanistic interpretability": 629,
         "explainability": 53,
         "attribution": 24
@@ -111,12 +111,12 @@
     },
     "Alignment_Safety": {
       "label": "Alignment / Safety",
-      "total_keyword_hits": 1038,
+      "total_keyword_hits": 1036,
       "keywords": {
         "alignment": 140,
         "safety": 100,
-        "ai safety": 315,
-        "jailbreak": 33,
+        "ai safety": 314,
+        "jailbreak": 32,
         "red teaming": 30,
         "robustness": 151,
         "adversarial": 5,
@@ -156,9 +156,9 @@
     },
     "Reasoning_CoT": {
       "label": "Reasoning / CoT / Test-Time Scaling",
-      "total_keyword_hits": 649,
+      "total_keyword_hits": 648,
       "keywords": {
-        "reasoning": 304,
+        "reasoning": 303,
         "chain-of-thought": 94,
         "cot": 7,
         "test-time compute": 84,
@@ -189,9 +189,9 @@
     },
     "Graph_Learning": {
       "label": "Graph Learning",
-      "total_keyword_hits": 387,
+      "total_keyword_hits": 386,
       "keywords": {
-        "graph neural network": 61,
+        "graph neural network": 60,
         "graph neural networks": 303,
         "gnn": 15,
         "graph transformer": 8
@@ -213,10 +213,10 @@
     },
     "Scientific_ML": {
       "label": "Scientific ML / AI4Science",
-      "total_keyword_hits": 172,
+      "total_keyword_hits": 171,
       "keywords": {
         "protein": 9,
-        "ai for science": 134,
+        "ai for science": 133,
         "physics-informed": 2,
         "pde": 20,
         "climate": 1,
