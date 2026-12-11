@@ -6737,21 +6737,21 @@
       "label": "ICLR 2027",
       "phase": "pre_decision",
       "population": "active submissions",
-      "paperCount": 33154,
+      "paperCount": 33146,
       "publicRecords": 42762,
-      "sourceRevision": "72bc8af2231cbf89266f6cbccf8880fce11a0d8c",
-      "sourceDate": "2026-12-11 02:23 HKT",
+      "sourceRevision": "e50f6b9b525d3480d01ed8fb01894d514cc74ec8",
+      "sourceDate": "2026-12-11 20:23 HKT",
       "sourceUrl": "https://huggingface.co/datasets/nielsr/iclr-2027-reviews",
       "sourceLicense": "CC BY 4.0",
       "description": "Final decisions are scheduled for 2026-12-16 (AOE). This snapshot analyzes active submissions until acceptance labels appear.",
       "status": [
         {
           "label": "Withdrawn Submission",
-          "count": 7404
+          "count": 7412
         },
         {
           "label": "Submission",
-          "count": 33154
+          "count": 33146
         },
         {
           "label": "Desk Rejected Submission",
@@ -6761,12 +6761,12 @@
       "areas": [
         {
           "label": "foundation or frontier models, including LLMs",
-          "count": 5467,
+          "count": 5466,
           "pct": 16.49
         },
         {
           "label": "applications to computer vision, audio, language, and other modalities",
-          "count": 3717,
+          "count": 3715,
           "pct": 11.21
         },
         {
@@ -6801,7 +6801,7 @@
         },
         {
           "label": "applications to robotics, autonomy, planning",
-          "count": 1564,
+          "count": 1563,
           "pct": 4.72
         },
         {
@@ -6816,7 +6816,7 @@
         },
         {
           "label": "learning theory",
-          "count": 1165,
+          "count": 1164,
           "pct": 3.51
         },
         {
@@ -6826,7 +6826,7 @@
         },
         {
           "label": "other topics in machine learning (i.e., none of the above)",
-          "count": 893,
+          "count": 892,
           "pct": 2.69
         },
         {
@@ -6851,8 +6851,8 @@
         },
         {
           "label": "infrastructure, software libraries, hardware, systems, etc.",
-          "count": 573,
-          "pct": 1.73
+          "count": 571,
+          "pct": 1.72
         },
         {
           "label": "neurosymbolic & hybrid AI systems (physics-informed, logic & formal reasoning, etc.)",
@@ -6868,7 +6868,7 @@
       "keywords": [
         {
           "label": "large language models",
-          "count": 2531,
+          "count": 2530,
           "pct": 7.63
         },
         {
@@ -6878,12 +6878,12 @@
         },
         {
           "label": "llm agents",
-          "count": 1117,
+          "count": 1116,
           "pct": 3.37
         },
         {
           "label": "representation learning",
-          "count": 752,
+          "count": 751,
           "pct": 2.27
         },
         {
@@ -6988,7 +6988,7 @@
         },
         {
           "label": "self-supervised learning",
-          "count": 283,
+          "count": 282,
           "pct": 0.85
         },
         {
@@ -7003,8 +7003,8 @@
         },
         {
           "label": "retrieval-augmented generation",
-          "count": 264,
-          "pct": 0.8
+          "count": 263,
+          "pct": 0.79
         },
         {
           "label": "in-context learning",
@@ -7062,13 +7062,13 @@
           "pct": 0.63
         },
         {
-          "label": "agent evaluation",
+          "label": "activation steering",
           "count": 207,
           "pct": 0.62
         },
         {
-          "label": "activation steering",
-          "count": 207,
+          "label": "agent evaluation",
+          "count": 206,
           "pct": 0.62
         },
         {
@@ -7088,7 +7088,7 @@
         },
         {
           "label": "credit assignment",
-          "count": 190,
+          "count": 189,
           "pct": 0.57
         },
         {
@@ -7103,7 +7103,7 @@
         },
         {
           "label": "time series forecasting",
-          "count": 183,
+          "count": 182,
           "pct": 0.55
         },
         {
@@ -7142,13 +7142,13 @@
           "pct": 0.52
         },
         {
-          "label": "speculative decoding",
+          "label": "embodied ai",
           "count": 166,
           "pct": 0.5
         },
         {
-          "label": "embodied ai",
-          "count": 166,
+          "label": "speculative decoding",
+          "count": 165,
           "pct": 0.5
         },
         {
@@ -7183,8 +7183,8 @@
         },
         {
           "label": "contrastive learning",
-          "count": 155,
-          "pct": 0.47
+          "count": 154,
+          "pct": 0.46
         },
         {
           "label": "coding agents",
@@ -7218,7 +7218,7 @@
         },
         {
           "label": "transfer learning",
-          "count": 146,
+          "count": 145,
           "pct": 0.44
         },
         {
@@ -7258,7 +7258,7 @@
         },
         {
           "label": "ai for science",
-          "count": 133,
+          "count": 132,
           "pct": 0.4
         },
         {
@@ -7339,7 +7339,7 @@
         {
           "label": "imitation learning",
           "count": 121,
-          "pct": 0.36
+          "pct": 0.37
         },
         {
           "label": "catastrophic forgetting",
@@ -7348,11 +7348,6 @@
         },
         {
           "label": "kv cache",
-          "count": 119,
-          "pct": 0.36
-        },
-        {
-          "label": "large language model agents",
           "count": 119,
           "pct": 0.36
         },
@@ -7372,7 +7367,7 @@
           "pct": 0.36
         },
         {
-          "label": "learning theory",
+          "label": "large language model agents",
           "count": 118,
           "pct": 0.36
         },
@@ -7385,6 +7380,11 @@
           "label": "multi-agent reinforcement learning",
           "count": 118,
           "pct": 0.36
+        },
+        {
+          "label": "learning theory",
+          "count": 117,
+          "pct": 0.35
         },
         {
           "label": "robotics",
@@ -7677,11 +7677,6 @@
           "pct": 0.25
         },
         {
-          "label": "multi-task learning",
-          "count": 83,
-          "pct": 0.25
-        },
-        {
           "label": "ai agents",
           "count": 83,
           "pct": 0.25
@@ -7693,6 +7688,11 @@
         },
         {
           "label": "muon",
+          "count": 82,
+          "pct": 0.25
+        },
+        {
+          "label": "multi-task learning",
           "count": 82,
           "pct": 0.25
         },
@@ -7733,8 +7733,8 @@
         },
         {
           "label": "agentic reinforcement learning",
-          "count": 78,
-          "pct": 0.24
+          "count": 77,
+          "pct": 0.23
         },
         {
           "label": "vision transformers",
@@ -7752,17 +7752,17 @@
           "pct": 0.23
         },
         {
-          "label": "training-free",
-          "count": 76,
-          "pct": 0.23
-        },
-        {
           "label": "model selection",
           "count": 75,
           "pct": 0.23
         },
         {
           "label": "efficiency",
+          "count": 75,
+          "pct": 0.23
+        },
+        {
+          "label": "training-free",
           "count": 75,
           "pct": 0.23
         },
@@ -7807,11 +7807,6 @@
           "pct": 0.22
         },
         {
-          "label": "efficient llm inference",
-          "count": 71,
-          "pct": 0.21
-        },
-        {
           "label": "prompt injection",
           "count": 71,
           "pct": 0.21
@@ -7832,8 +7827,8 @@
           "pct": 0.21
         },
         {
-          "label": "long-context inference",
-          "count": 71,
+          "label": "efficient llm inference",
+          "count": 70,
           "pct": 0.21
         },
         {
@@ -7843,6 +7838,11 @@
         },
         {
           "label": "eeg",
+          "count": 70,
+          "pct": 0.21
+        },
+        {
+          "label": "long-context inference",
           "count": 70,
           "pct": 0.21
         },
@@ -7857,13 +7857,13 @@
           "pct": 0.21
         },
         {
-          "label": "long-horizon agents",
+          "label": "retrieval",
           "count": 69,
           "pct": 0.21
         },
         {
-          "label": "retrieval",
-          "count": 69,
+          "label": "long-horizon agents",
+          "count": 68,
           "pct": 0.21
         },
         {
@@ -7907,17 +7907,17 @@
           "pct": 0.2
         },
         {
-          "label": "information theory",
-          "count": 66,
-          "pct": 0.2
-        },
-        {
           "label": "causal intervention",
           "count": 65,
           "pct": 0.2
         },
         {
           "label": "causal discovery",
+          "count": 65,
+          "pct": 0.2
+        },
+        {
+          "label": "information theory",
           "count": 65,
           "pct": 0.2
         },
@@ -8202,11 +8202,6 @@
           "pct": 0.16
         },
         {
-          "label": "language agents",
-          "count": 53,
-          "pct": 0.16
-        },
-        {
           "label": "reward modeling",
           "count": 53,
           "pct": 0.16
@@ -8239,6 +8234,11 @@
         {
           "label": "context compression",
           "count": 53,
+          "pct": 0.16
+        },
+        {
+          "label": "language agents",
+          "count": 52,
           "pct": 0.16
         },
         {
@@ -8337,11 +8337,6 @@
           "pct": 0.14
         },
         {
-          "label": "constrained optimization",
-          "count": 48,
-          "pct": 0.14
-        },
-        {
           "label": "few-step generation",
           "count": 47,
           "pct": 0.14
@@ -8362,6 +8357,11 @@
           "pct": 0.14
         },
         {
+          "label": "constrained optimization",
+          "count": 47,
+          "pct": 0.14
+        },
+        {
           "label": "inference efficiency",
           "count": 46,
           "pct": 0.14
@@ -8371,7 +8371,7 @@
         {
           "id": "LLM_General",
           "label": "LLM (General)",
-          "hits": 4126,
+          "hits": 4125,
           "keywords": [
             {
               "keyword": "large language model",
@@ -8379,7 +8379,7 @@
             },
             {
               "keyword": "large language models",
-              "count": 2531
+              "count": 2530
             },
             {
               "keyword": "llm",
@@ -8425,7 +8425,7 @@
         {
           "id": "Agents_ToolUse",
           "label": "Agents / Tool Use",
-          "hits": 1859,
+          "hits": 1858,
           "keywords": [
             {
               "keyword": "agent",
@@ -8479,7 +8479,7 @@
         {
           "id": "Efficient_Inference",
           "label": "Efficient Training & Inference",
-          "hits": 1378,
+          "hits": 1377,
           "keywords": [
             {
               "keyword": "efficient",
@@ -8687,7 +8687,7 @@
         {
           "id": "TimeSeries_Forecasting",
           "label": "Time Series / Dynamical Systems",
-          "hits": 399,
+          "hits": 398,
           "keywords": [
             {
               "keyword": "time series",
@@ -8695,7 +8695,7 @@
             },
             {
               "keyword": "time series forecasting",
-              "count": 183
+              "count": 182
             },
             {
               "keyword": "forecasting",
@@ -8760,7 +8760,7 @@
         {
           "id": "Scientific_ML",
           "label": "Scientific ML / AI4Science",
-          "hits": 171,
+          "hits": 170,
           "keywords": [
             {
               "keyword": "protein",
@@ -8768,7 +8768,7 @@
             },
             {
               "keyword": "ai for science",
-              "count": 133
+              "count": 132
             },
             {
               "keyword": "physics-informed",
@@ -8824,19 +8824,19 @@
         },
         {
           "label": "Scientific ML / AI4Science",
-          "currentRate": 0.52,
+          "currentRate": 0.51,
           "baselineRate": 0.69,
           "delta": -0.18
         },
         {
           "label": "Multimodal / Vision-Language",
-          "currentRate": 3.44,
+          "currentRate": 3.45,
           "baselineRate": 3.79,
-          "delta": -0.35
+          "delta": -0.34
         },
         {
           "label": "Efficient Training & Inference",
-          "currentRate": 4.16,
+          "currentRate": 4.15,
           "baselineRate": 4.54,
           "delta": -0.38
         },
@@ -8854,7 +8854,7 @@
         },
         {
           "label": "Alignment / Safety",
-          "currentRate": 3.12,
+          "currentRate": 3.13,
           "baselineRate": 4.57,
           "delta": -1.45
         },
@@ -8868,7 +8868,7 @@
           "label": "Diffusion & Flow Models",
           "currentRate": 4.75,
           "baselineRate": 7.64,
-          "delta": -2.89
+          "delta": -2.88
         },
         {
           "label": "Reinforcement Learning & RLHF",
@@ -8919,7 +8919,7 @@
         "label": "ICLR 2027",
         "phase": "pre_decision",
         "population": "active submissions",
-        "paperCount": 33154
+        "paperCount": 33146
       }
     ],
     "series": [
@@ -8967,7 +8967,7 @@
           "2024": 5.44,
           "2025": 5.51,
           "2026": 4.57,
-          "2027": 3.12
+          "2027": 3.13
         },
         "delta": -0.87
       },
@@ -8979,7 +8979,7 @@
           "2024": 4.38,
           "2025": 4.37,
           "2026": 4.54,
-          "2027": 4.16
+          "2027": 4.15
         },
         "delta": 0.16
       },
@@ -9003,7 +9003,7 @@
           "2024": 1.9,
           "2025": 3.0,
           "2026": 3.79,
-          "2027": 3.44
+          "2027": 3.45
         },
         "delta": 1.89
       },
@@ -9111,7 +9111,7 @@
           "2024": 0.44,
           "2025": 0.51,
           "2026": 0.69,
-          "2027": 0.52
+          "2027": 0.51
         },
         "delta": 0.25
       }
@@ -9173,7 +9173,7 @@
           "2024": 1.9,
           "2025": 3.0,
           "2026": 3.79,
-          "2027": 3.44
+          "2027": 3.45
         },
         "delta": 1.89
       }
@@ -9211,7 +9211,7 @@
           "2024": 5.44,
           "2025": 5.51,
           "2026": 4.57,
-          "2027": 3.12
+          "2027": 3.13
         },
         "delta": -0.87
       },
