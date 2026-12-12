@@ -1,5 +1,5 @@
 keyword,count,pct_of_papers
-large language models,2530,7.63
+large language models,2529,7.63
 reinforcement learning,1713,5.17
 llm agents,1116,3.37
 representation learning,751,2.27
@@ -21,7 +21,7 @@ efficient inference,319,0.96
 on-policy distillation,318,0.96
 ai safety,314,0.95
 reasoning,303,0.91
-graph neural networks,303,0.91
+graph neural networks,302,0.91
 generative models,287,0.87
 self-supervised learning,282,0.85
 vision-language-action models,269,0.81
@@ -197,9 +197,9 @@ eeg,70,0.21
 long-context inference,70,0.21
 sample complexity,70,0.21
 inference acceleration,69,0.21
-retrieval,69,0.21
 long-horizon agents,68,0.21
 shortcut learning,68,0.21
+retrieval,68,0.21
 3d reconstruction,67,0.2
 time-series forecasting,67,0.2
 datasets and benchmarks,67,0.2
@@ -233,13 +233,13 @@ graph representation learning,61,0.18
 image editing,60,0.18
 graph neural network,60,0.18
 harness,60,0.18
-memorization,60,0.18
 multimodal,59,0.18
 recommender systems,59,0.18
 information retrieval,59,0.18
 looped transformers,59,0.18
 stochastic optimization,59,0.18
 remote sensing,59,0.18
+memorization,59,0.18
 fairness,58,0.17
 multi-agent,58,0.17
 direct preference optimization,58,0.17

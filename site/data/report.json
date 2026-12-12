@@ -6737,21 +6737,21 @@
       "label": "ICLR 2027",
       "phase": "pre_decision",
       "population": "active submissions",
-      "paperCount": 33146,
+      "paperCount": 33143,
       "publicRecords": 42762,
-      "sourceRevision": "e50f6b9b525d3480d01ed8fb01894d514cc74ec8",
-      "sourceDate": "2026-12-11 20:23 HKT",
+      "sourceRevision": "38da85d60fd2068a0ec9300bb48b5fa0c29391fe",
+      "sourceDate": "2026-12-12 14:23 HKT",
       "sourceUrl": "https://huggingface.co/datasets/nielsr/iclr-2027-reviews",
       "sourceLicense": "CC BY 4.0",
       "description": "Final decisions are scheduled for 2026-12-16 (AOE). This snapshot analyzes active submissions until acceptance labels appear.",
       "status": [
         {
           "label": "Withdrawn Submission",
-          "count": 7412
+          "count": 7415
         },
         {
           "label": "Submission",
-          "count": 33146
+          "count": 33143
         },
         {
           "label": "Desk Rejected Submission",
@@ -6761,7 +6761,7 @@
       "areas": [
         {
           "label": "foundation or frontier models, including LLMs",
-          "count": 5466,
+          "count": 5465,
           "pct": 16.49
         },
         {
@@ -6791,7 +6791,7 @@
         },
         {
           "label": "unsupervised, self-supervised, semi-supervised, and supervised representation learning",
-          "count": 1637,
+          "count": 1636,
           "pct": 4.94
         },
         {
@@ -6836,7 +6836,7 @@
         },
         {
           "label": "learning on graphs and other geometries & topologies",
-          "count": 776,
+          "count": 775,
           "pct": 2.34
         },
         {
@@ -6868,7 +6868,7 @@
       "keywords": [
         {
           "label": "large language models",
-          "count": 2530,
+          "count": 2529,
           "pct": 7.63
         },
         {
@@ -6978,7 +6978,7 @@
         },
         {
           "label": "graph neural networks",
-          "count": 303,
+          "count": 302,
           "pct": 0.91
         },
         {
@@ -7857,17 +7857,17 @@
           "pct": 0.21
         },
         {
-          "label": "retrieval",
-          "count": 69,
-          "pct": 0.21
-        },
-        {
           "label": "long-horizon agents",
           "count": 68,
           "pct": 0.21
         },
         {
           "label": "shortcut learning",
+          "count": 68,
+          "pct": 0.21
+        },
+        {
+          "label": "retrieval",
           "count": 68,
           "pct": 0.21
         },
@@ -8037,11 +8037,6 @@
           "pct": 0.18
         },
         {
-          "label": "memorization",
-          "count": 60,
-          "pct": 0.18
-        },
-        {
           "label": "multimodal",
           "count": 59,
           "pct": 0.18
@@ -8068,6 +8063,11 @@
         },
         {
           "label": "remote sensing",
+          "count": 59,
+          "pct": 0.18
+        },
+        {
+          "label": "memorization",
           "count": 59,
           "pct": 0.18
         },
@@ -8371,7 +8371,7 @@
         {
           "id": "LLM_General",
           "label": "LLM (General)",
-          "hits": 4125,
+          "hits": 4124,
           "keywords": [
             {
               "keyword": "large language model",
@@ -8379,7 +8379,7 @@
             },
             {
               "keyword": "large language models",
-              "count": 2530
+              "count": 2529
             },
             {
               "keyword": "llm",
@@ -8710,7 +8710,7 @@
         {
           "id": "Graph_Learning",
           "label": "Graph Learning",
-          "hits": 386,
+          "hits": 385,
           "keywords": [
             {
               "keyword": "graph neural network",
@@ -8718,7 +8718,7 @@
             },
             {
               "keyword": "graph neural networks",
-              "count": 303
+              "count": 302
             },
             {
               "keyword": "gnn",
@@ -8800,7 +8800,7 @@
         },
         {
           "label": "Interpretability",
-          "currentRate": 3.51,
+          "currentRate": 3.52,
           "baselineRate": 3.16,
           "delta": 0.36
         },
@@ -8860,7 +8860,7 @@
         },
         {
           "label": "Reasoning / CoT / Test-Time Scaling",
-          "currentRate": 1.95,
+          "currentRate": 1.96,
           "baselineRate": 4.07,
           "delta": -2.12
         },
@@ -8919,7 +8919,7 @@
         "label": "ICLR 2027",
         "phase": "pre_decision",
         "population": "active submissions",
-        "paperCount": 33146
+        "paperCount": 33143
       }
     ],
     "series": [
@@ -8991,7 +8991,7 @@
           "2024": 0.88,
           "2025": 1.67,
           "2026": 4.07,
-          "2027": 1.95
+          "2027": 1.96
         },
         "delta": 3.19
       },
@@ -9015,7 +9015,7 @@
           "2024": 2.61,
           "2025": 3.43,
           "2026": 3.16,
-          "2027": 3.51
+          "2027": 3.52
         },
         "delta": 0.55
       },
@@ -9137,7 +9137,7 @@
           "2024": 0.88,
           "2025": 1.67,
           "2026": 4.07,
-          "2027": 1.95
+          "2027": 1.96
         },
         "delta": 3.19
       },

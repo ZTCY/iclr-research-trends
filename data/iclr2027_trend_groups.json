@@ -1,14 +1,14 @@
 {
   "conference": "ICLR 2027",
   "population": "active submissions",
-  "total_papers": 33146,
+  "total_papers": 33143,
   "groups": {
     "LLM_General": {
       "label": "LLM (General)",
-      "total_keyword_hits": 4125,
+      "total_keyword_hits": 4124,
       "keywords": {
         "large language model": 434,
-        "large language models": 2530,
+        "large language models": 2529,
         "llm": 592,
         "llms": 232,
         "language model": 49,
@@ -189,10 +189,10 @@
     },
     "Graph_Learning": {
       "label": "Graph Learning",
-      "total_keyword_hits": 386,
+      "total_keyword_hits": 385,
       "keywords": {
         "graph neural network": 60,
-        "graph neural networks": 303,
+        "graph neural networks": 302,
         "gnn": 15,
         "graph transformer": 8
       }
