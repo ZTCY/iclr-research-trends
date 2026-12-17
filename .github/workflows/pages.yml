@@ -1,0 +1,62 @@
+name: Deploy dashboard
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "index.html"
+      - "assets/**"
+      - "favicon.svg"
+      - "charts/**"
+      - "site/data/**"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  actions: read
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - name: Stage dashboard files
+        run: |
+          mkdir "$RUNNER_TEMP/iclr-pages"
+          cp -R index.html favicon.svg assets charts data site "$RUNNER_TEMP/iclr-pages/"
+      - name: Upload dashboard
+        id: upload
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/iclr-pages
+      # A finalized upload can take a few seconds to appear in the run listing.
+      - name: Wait for this Pages artifact to be visible
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_ID: ${{ steps.upload.outputs.artifact_id }}
+        run: |
+          for delay in 1 2 4 8 16; do
+            sleep "$delay"
+            if gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=github-pages" \
+              --jq '.artifacts[].id' | grep -Fxq "${ARTIFACT_ID:?Missing Pages upload ID}"; then
+              exit 0
+            fi
+          done
+          echo "::error::Pages artifact $ARTIFACT_ID was not visible after 31 seconds"
+          exit 1
+
+      - id: deployment
+        uses: actions/deploy-pages@v4

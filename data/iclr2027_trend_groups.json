@@ -1,0 +1,227 @@
+{
+  "conference": "ICLR 2027",
+  "population": "active submissions",
+  "total_papers": 32951,
+  "groups": {
+    "LLM_General": {
+      "label": "LLM (General)",
+      "total_keyword_hits": 4104,
+      "keywords": {
+        "large language model": 433,
+        "large language models": 2516,
+        "llm": 589,
+        "llms": 231,
+        "language model": 49,
+        "language models": 224,
+        "language modeling": 62
+      }
+    },
+    "Reinforcement_Learning": {
+      "label": "Reinforcement Learning & RLHF",
+      "total_keyword_hits": 2168,
+      "keywords": {
+        "reinforcement learning": 1704,
+        "rl": 90,
+        "rlhf": 37,
+        "ppo": 16,
+        "preference": 1,
+        "preference learning": 69,
+        "preference alignment": 19,
+        "offline reinforcement learning": 97,
+        "offline rl": 15,
+        "imitation learning": 120
+      }
+    },
+    "Agents_ToolUse": {
+      "label": "Agents / Tool Use",
+      "total_keyword_hits": 1838,
+      "keywords": {
+        "agent": 222,
+        "agents": 140,
+        "multi-agent": 58,
+        "tool use": 172,
+        "tool-using": 1,
+        "tool learning": 6,
+        "agentic": 20,
+        "llm agent": 117,
+        "llm agents": 1102
+      }
+    },
+    "Diffusion_Flow": {
+      "label": "Diffusion & Flow Models",
+      "total_keyword_hits": 1562,
+      "keywords": {
+        "diffusion": 132,
+        "diffusion model": 145,
+        "diffusion models": 641,
+        "flow matching": 553,
+        "rectified flow": 21,
+        "consistency model": 1,
+        "denoising": 7,
+        "discrete diffusion": 62
+      }
+    },
+    "Efficient_Inference": {
+      "label": "Efficient Training & Inference",
+      "total_keyword_hits": 1372,
+      "keywords": {
+        "efficient": 9,
+        "efficiency": 75,
+        "compression": 46,
+        "pruning": 42,
+        "quantization": 164,
+        "distillation": 95,
+        "knowledge distillation": 343,
+        "sparsity": 30,
+        "moe": 34,
+        "mixture-of-experts": 173,
+        "low-rank": 13,
+        "lora": 123,
+        "parameter-efficient": 2,
+        "speculative decoding": 164,
+        "inference efficiency": 46,
+        "training efficiency": 13
+      }
+    },
+    "Interpretability": {
+      "label": "Interpretability",
+      "total_keyword_hits": 1157,
+      "keywords": {
+        "interpretability": 456,
+        "mechanistic interpretability": 624,
+        "explainability": 53,
+        "attribution": 24
+      }
+    },
+    "Multimodal_VLM": {
+      "label": "Multimodal / Vision-Language",
+      "total_keyword_hits": 1137,
+      "keywords": {
+        "multimodal": 59,
+        "vision-language": 3,
+        "vlm": 87,
+        "vision-language model": 56,
+        "vision-language models": 681,
+        "vision language model": 33,
+        "vision language models": 63,
+        "visual question answering": 40,
+        "cross-modal": 3,
+        "multimodal reasoning": 112
+      }
+    },
+    "Alignment_Safety": {
+      "label": "Alignment / Safety",
+      "total_keyword_hits": 1034,
+      "keywords": {
+        "alignment": 140,
+        "safety": 100,
+        "ai safety": 313,
+        "jailbreak": 32,
+        "red teaming": 30,
+        "robustness": 151,
+        "adversarial": 5,
+        "backdoor": 6,
+        "fairness": 58,
+        "bias": 12,
+        "machine unlearning": 171,
+        "privacy auditing": 16
+      }
+    },
+    "WorldModels_Video": {
+      "label": "World Models / Video Generation",
+      "total_keyword_hits": 860,
+      "keywords": {
+        "world model": 135,
+        "world models": 434,
+        "video generation": 235,
+        "video prediction": 9,
+        "video": 9,
+        "dynamics": 8,
+        "latent dynamics": 30
+      }
+    },
+    "Robotics_Embodied": {
+      "label": "Robotics / Embodied AI",
+      "total_keyword_hits": 799,
+      "keywords": {
+        "robotics": 115,
+        "robot": 5,
+        "robot learning": 229,
+        "embodied ai": 164,
+        "manipulation": 26,
+        "vision-language-action": 17,
+        "vla": 71,
+        "autonomous driving": 172
+      }
+    },
+    "Reasoning_CoT": {
+      "label": "Reasoning / CoT / Test-Time Scaling",
+      "total_keyword_hits": 646,
+      "keywords": {
+        "reasoning": 302,
+        "chain-of-thought": 94,
+        "cot": 6,
+        "test-time compute": 84,
+        "test-time scaling": 146,
+        "inference-time": 1,
+        "self-reflection": 13
+      }
+    },
+    "Privacy_Federated": {
+      "label": "Privacy / Federated Learning",
+      "total_keyword_hits": 431,
+      "keywords": {
+        "privacy": 100,
+        "differential privacy": 107,
+        "federated learning": 223,
+        "federated": 1
+      }
+    },
+    "TimeSeries_Forecasting": {
+      "label": "Time Series / Dynamical Systems",
+      "total_keyword_hits": 395,
+      "keywords": {
+        "time series": 105,
+        "time series forecasting": 181,
+        "forecasting": 28,
+        "dynamical systems": 81
+      }
+    },
+    "Graph_Learning": {
+      "label": "Graph Learning",
+      "total_keyword_hits": 380,
+      "keywords": {
+        "graph neural network": 59,
+        "graph neural networks": 298,
+        "gnn": 15,
+        "graph transformer": 8
+      }
+    },
+    "3D_Spatial": {
+      "label": "3D / Spatial / Rendering",
+      "total_keyword_hits": 298,
+      "keywords": {
+        "3d": 21,
+        "nerf": 1,
+        "3d gaussian splatting": 125,
+        "gaussian splatting": 50,
+        "point cloud": 10,
+        "3d reconstruction": 67,
+        "neural rendering": 21,
+        "spatial": 3
+      }
+    },
+    "Scientific_ML": {
+      "label": "Scientific ML / AI4Science",
+      "total_keyword_hits": 167,
+      "keywords": {
+        "protein": 9,
+        "ai for science": 130,
+        "physics-informed": 2,
+        "pde": 19,
+        "climate": 1,
+        "materials science": 6
+      }
+    }
+  }
+}

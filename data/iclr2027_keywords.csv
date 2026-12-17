@@ -1,0 +1,301 @@
+keyword,count,pct_of_papers
+large language models,2516,7.64
+reinforcement learning,1704,5.17
+llm agents,1102,3.34
+representation learning,745,2.26
+benchmark,684,2.08
+vision-language models,681,2.07
+diffusion models,641,1.95
+mechanistic interpretability,624,1.89
+llm,589,1.79
+flow matching,553,1.68
+interpretability,456,1.38
+world models,434,1.32
+large language model,433,1.31
+continual learning,357,1.08
+knowledge distillation,343,1.04
+multimodal large language models,334,1.01
+uncertainty quantification,329,1.0
+multi-agent systems,327,0.99
+efficient inference,319,0.97
+on-policy distillation,315,0.96
+ai safety,313,0.95
+reasoning,302,0.92
+graph neural networks,298,0.9
+generative models,287,0.87
+self-supervised learning,279,0.85
+vision-language-action models,267,0.81
+retrieval-augmented generation,260,0.79
+post-training,259,0.79
+in-context learning,247,0.75
+evaluation,243,0.74
+agent memory,242,0.73
+video generation,235,0.71
+llms,231,0.7
+robot learning,229,0.69
+language models,224,0.68
+federated learning,223,0.68
+agent,222,0.67
+optimization,213,0.65
+parameter-efficient fine-tuning,208,0.63
+activation steering,207,0.63
+agent evaluation,201,0.61
+transformers,198,0.6
+scientific machine learning,197,0.6
+multimodal learning,190,0.58
+benchmarking,186,0.56
+credit assignment,186,0.56
+llm-as-a-judge,186,0.56
+time series forecasting,181,0.55
+distribution shift,179,0.54
+diffusion language models,177,0.54
+deep learning,174,0.53
+mixture-of-experts,173,0.53
+tool use,172,0.52
+autonomous driving,172,0.52
+machine unlearning,171,0.52
+speculative decoding,164,0.5
+model compression,164,0.5
+quantization,164,0.5
+embodied ai,164,0.5
+llm evaluation,159,0.48
+optimal transport,158,0.48
+test-time adaptation,156,0.47
+foundation models,156,0.47
+contrastive learning,154,0.47
+robustness,151,0.46
+evaluation methodology,151,0.46
+coding agents,150,0.46
+online learning,149,0.45
+test-time scaling,146,0.44
+diffusion model,145,0.44
+transfer learning,144,0.44
+generalization,141,0.43
+agents,140,0.42
+alignment,140,0.42
+sparse autoencoders,138,0.42
+calibration,137,0.42
+world model,135,0.41
+low-rank adaptation,134,0.41
+diffusion,132,0.4
+post-training quantization,131,0.4
+ai for science,130,0.39
+mixture of experts,130,0.39
+robot manipulation,129,0.39
+reinforcement learning with verifiable rewards,128,0.39
+grpo,127,0.39
+conformal prediction,126,0.38
+sparse attention,126,0.38
+neural operators,125,0.38
+3d gaussian splatting,125,0.38
+lora,123,0.37
+computer vision,122,0.37
+image generation,122,0.37
+causal inference,122,0.37
+selective prediction,121,0.37
+imitation learning,120,0.36
+catastrophic forgetting,120,0.36
+kv cache,119,0.36
+mathematical reasoning,119,0.36
+supervised fine-tuning,118,0.36
+multi-agent reinforcement learning,118,0.36
+large language model agents,117,0.36
+learning theory,117,0.36
+robotic manipulation,117,0.36
+llm agent,117,0.36
+robotics,115,0.35
+generative modeling,114,0.35
+memory,114,0.35
+adversarial robustness,114,0.35
+multimodal reasoning,112,0.34
+training dynamics,112,0.34
+synthetic data,112,0.34
+identifiability,112,0.34
+llm safety,111,0.34
+long-term memory,111,0.34
+fine-tuning,109,0.33
+benchmarks,109,0.33
+code generation,108,0.33
+differential privacy,107,0.32
+time series,105,0.32
+machine learning,105,0.32
+transformer,104,0.32
+video understanding,103,0.31
+data selection,103,0.31
+kv cache compression,101,0.31
+safety,100,0.3
+privacy,100,0.3
+spatial reasoning,100,0.3
+text-to-image generation,100,0.3
+representation geometry,100,0.3
+self-distillation,97,0.29
+anomaly detection,97,0.29
+offline reinforcement learning,97,0.29
+llm reasoning,96,0.29
+reproducibility,96,0.29
+geometric deep learning,95,0.29
+distillation,95,0.29
+chain-of-thought,94,0.29
+rlvr,94,0.29
+preference optimization,94,0.29
+model merging,94,0.29
+scaling laws,93,0.28
+visual grounding,92,0.28
+agentic ai,92,0.28
+out-of-distribution generalization,92,0.28
+activation patching,91,0.28
+latent reasoning,90,0.27
+rl,90,0.27
+attention,90,0.27
+on-policy self-distillation,88,0.27
+self-evolving agents,88,0.27
+vlm,87,0.26
+reward hacking,87,0.26
+active learning,86,0.26
+linear attention,86,0.26
+inverse problems,86,0.26
+policy optimization,86,0.26
+combinatorial optimization,85,0.26
+benchmark evaluation,85,0.26
+agent safety,85,0.26
+test-time compute,84,0.25
+jepa,84,0.25
+spiking neural networks,83,0.25
+ai agents,83,0.25
+pretraining,83,0.25
+multi-task learning,82,0.25
+domain adaptation,81,0.25
+muon,81,0.25
+dynamical systems,81,0.25
+tabular foundation models,80,0.24
+llm post-training,80,0.24
+generative model,80,0.24
+planning,80,0.24
+explainable ai,79,0.24
+agentic reinforcement learning,77,0.23
+vision transformers,77,0.23
+bayesian optimization,77,0.23
+causal interventions,75,0.23
+model selection,75,0.23
+efficiency,75,0.23
+training-free,75,0.23
+recursive self-improvement,74,0.22
+multi-objective optimization,74,0.22
+novel view synthesis,73,0.22
+multimodal agents,73,0.22
+model-based reinforcement learning,73,0.22
+uncertainty estimation,72,0.22
+adaptive computation,72,0.22
+curriculum learning,72,0.22
+vla,71,0.22
+model evaluation,71,0.22
+prompt injection,70,0.21
+safety alignment,70,0.21
+long-context inference,70,0.21
+sample complexity,70,0.21
+efficient llm inference,69,0.21
+preference learning,69,0.21
+inference acceleration,69,0.21
+eeg,69,0.21
+shortcut learning,68,0.21
+retrieval,68,0.21
+3d reconstruction,67,0.2
+long-horizon agents,67,0.2
+datasets and benchmarks,67,0.2
+scientific discovery,67,0.2
+dataset,66,0.2
+agent skills,66,0.2
+time-series forecasting,66,0.2
+causal intervention,65,0.2
+tool-using agents,65,0.2
+causal discovery,65,0.2
+information theory,65,0.2
+test-time training,64,0.19
+vision language models,63,0.19
+compositional generalization,63,0.19
+reasoning models,63,0.19
+multi-agent system,63,0.19
+partial differential equations,63,0.19
+world action models,62,0.19
+mllm,62,0.19
+representation analysis,62,0.19
+language modeling,62,0.19
+discrete diffusion,62,0.19
+exploration,62,0.19
+agent security,62,0.19
+llm serving,61,0.19
+prompt optimization,61,0.19
+learning dynamics,61,0.19
+state space models,61,0.19
+agent harness,61,0.19
+graph representation learning,61,0.19
+image editing,60,0.18
+multimodal,59,0.18
+recommender systems,59,0.18
+graph neural network,59,0.18
+harness,59,0.18
+looped transformers,59,0.18
+remote sensing,59,0.18
+fairness,58,0.18
+information retrieval,58,0.18
+multi-agent,58,0.18
+agentic rl,58,0.18
+stochastic optimization,58,0.18
+representation engineering,58,0.18
+memorization,58,0.18
+domain generalization,58,0.18
+probabilistic forecasting,58,0.18
+meta-learning,58,0.18
+formal verification,58,0.18
+representation alignment,57,0.17
+direct preference optimization,57,0.17
+diffusion transformers,56,0.17
+few-shot learning,56,0.17
+vision-language model,56,0.17
+multimodal large language model,56,0.17
+personalization,56,0.17
+operator learning,56,0.17
+counterfactual evaluation,56,0.17
+game theory,56,0.17
+hallucination,55,0.17
+visual reasoning,55,0.17
+gui agents,55,0.17
+self-improvement,55,0.17
+recurrent neural networks,55,0.17
+multimodal representation learning,54,0.16
+synthetic data generation,53,0.16
+explainability,53,0.16
+symbolic regression,53,0.16
+abstention,53,0.16
+coding agent,53,0.16
+hallucination detection,53,0.16
+context compression,53,0.16
+verification,52,0.16
+language agents,52,0.16
+context management,52,0.16
+unsupervised learning,52,0.16
+linear probing,52,0.16
+protein language models,52,0.16
+parameter-efficient adaptation,51,0.15
+reward modeling,51,0.15
+instruction following,51,0.15
+clip,51,0.15
+bayesian inference,51,0.15
+gaussian splatting,50,0.15
+large vision-language models,50,0.15
+language model,49,0.15
+llm inference,49,0.15
+foundation model,49,0.15
+sampling,49,0.15
+language model agents,49,0.15
+generative recommendation,48,0.15
+streaming video understanding,48,0.15
+3d generation,48,0.15
+long-horizon tasks,48,0.15
+few-step generation,47,0.14
+chain-of-thought reasoning,47,0.14
+neural combinatorial optimization,47,0.14
+inference efficiency,46,0.14
+compression,46,0.14
+multi-hop question answering,46,0.14
+model editing,46,0.14

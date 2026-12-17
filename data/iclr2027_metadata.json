@@ -1,0 +1,19 @@
+{
+  "conference": "ICLR 2027",
+  "source_dataset": "nielsr/iclr-2027-reviews",
+  "source_url": "https://huggingface.co/datasets/nielsr/iclr-2027-reviews",
+  "source_license": "CC BY 4.0",
+  "source_revision": "41c025eaa56865ddf45e40406ac89f94432cf367",
+  "source_last_modified": "2026-12-17T12:25:49.000Z",
+  "source_last_modified_hkt": "2026-12-17 20:25 HKT",
+  "snapshot_rows": 42762,
+  "analysis_phase": "pre_decision",
+  "analysis_population": "active submissions",
+  "analysis_rows": 32951,
+  "status_counts": {
+    "Withdrawn_Submission": 7561,
+    "Submission": 32951,
+    "Desk_Rejected_Submission": 2250
+  },
+  "note": "Final decisions are scheduled for 2026-12-16 (AOE). This snapshot analyzes active submissions until acceptance labels appear."
+}

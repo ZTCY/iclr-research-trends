@@ -1,0 +1,22 @@
+area,count,pct_of_papers
+"foundation or frontier models, including LLMs",5420,16.45
+"applications to computer vision, audio, language, and other modalities",3698,11.22
+"alignment, fairness, safety, privacy, and societal considerations",2585,7.84
+datasets and benchmarks,2448,7.43
+generative models,2154,6.54
+reinforcement learning,1921,5.83
+"unsupervised, self-supervised, semi-supervised, and supervised representation learning",1628,4.94
+"applications to physical sciences (physics, chemistry, biology, etc.)",1584,4.81
+"applications to robotics, autonomy, planning",1554,4.72
+interpretability and explainable AI,1409,4.28
+optimization,1335,4.05
+learning theory,1162,3.53
+learning on time series and dynamical systems,931,2.83
+"other topics in machine learning (i.e., none of the above)",888,2.69
+"transfer learning, meta learning, and lifelong learning",869,2.64
+learning on graphs and other geometries & topologies,769,2.33
+"probabilistic methods (Bayesian methods, variational inference, sampling, UQ, etc.)",737,2.24
+applications to neuroscience & cognitive science,577,1.75
+"infrastructure, software libraries, hardware, systems, etc.",570,1.73
+"neurosymbolic & hybrid AI systems (physics-informed, logic & formal reasoning, etc.)",441,1.34
+causal reasoning,271,0.82

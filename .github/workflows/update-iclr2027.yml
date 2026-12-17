@@ -1,0 +1,101 @@
+name: Update ICLR 2027 trends
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */6 * * *"
+
+permissions:
+  actions: read
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Refresh public OpenReview snapshot
+        run: python scripts/update_iclr2027.py
+
+      - name: Build dashboard data
+        run: python scripts/build_site.py
+
+      - name: Commit changed aggregates
+        run: |
+          if git diff --quiet -- data charts site/data README.md; then
+            echo "No source changes detected."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data charts site/data README.md
+          git commit -m "data: refresh ICLR 2027 trends"
+          # Rebuild on concurrent edits instead of overwriting newer aggregates.
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            git fetch origin main
+            if git merge-base --is-ancestor HEAD FETCH_HEAD; then
+              git merge --ff-only FETCH_HEAD
+              exit 0
+            fi
+            if [ "$attempt" = 3 ] || [ "$(git rev-parse HEAD^)" = "$(git rev-parse FETCH_HEAD)" ]; then
+              exit 1
+            fi
+            git switch --detach FETCH_HEAD
+            pip install -r requirements.txt
+            python scripts/update_iclr2027.py
+            python scripts/build_site.py
+            git add data charts site/data README.md
+            git diff --cached --quiet && exit 0
+            git commit -m "data: refresh ICLR 2027 trends"
+          done
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Stage dashboard files
+        run: |
+          mkdir "$RUNNER_TEMP/iclr-pages"
+          cp -R index.html favicon.svg assets charts data site "$RUNNER_TEMP/iclr-pages/"
+
+      - name: Upload dashboard
+        id: upload
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/iclr-pages
+
+      # A finalized upload can take a few seconds to appear in the run listing.
+      - name: Wait for this Pages artifact to be visible
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_ID: ${{ steps.upload.outputs.artifact_id }}
+        run: |
+          for delay in 1 2 4 8 16; do
+            sleep "$delay"
+            if gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=github-pages" \
+              --jq '.artifacts[].id' | grep -Fxq "${ARTIFACT_ID:?Missing Pages upload ID}"; then
+              exit 0
+            fi
+          done
+          echo "::error::Pages artifact $ARTIFACT_ID was not visible after 31 seconds"
+          exit 1
+
+      - name: Deploy dashboard
+        uses: actions/deploy-pages@v4

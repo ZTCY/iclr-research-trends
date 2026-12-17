@@ -1,0 +1,99 @@
+keyword,total,oral,other,oral_rate,other_rate,enrichment
+memorization,12,3,9,0.034884,0.00414,8.43
+generative modeling,10,2,8,0.023256,0.00368,6.32
+compositional generalization,10,2,8,0.023256,0.00368,6.32
+causal discovery,10,2,8,0.023256,0.00368,6.32
+generalization,35,5,30,0.05814,0.013799,4.21
+unsupervised learning,14,2,12,0.023256,0.00552,4.21
+fairness,26,3,23,0.034884,0.01058,3.3
+transformers,36,4,32,0.046512,0.014719,3.16
+evaluation,18,2,16,0.023256,0.00736,3.16
+clip,18,2,16,0.023256,0.00736,3.16
+llm,19,2,17,0.023256,0.00782,2.97
+distillation,10,1,9,0.011628,0.00414,2.81
+language modeling,10,1,9,0.011628,0.00414,2.81
+prompting,10,1,9,0.011628,0.00414,2.81
+neuroscience,10,1,9,0.011628,0.00414,2.81
+foundation models,10,1,9,0.011628,0.00414,2.81
+multi-agent reinforcement learning,10,1,9,0.011628,0.00414,2.81
+video generation,10,1,9,0.011628,0.00414,2.81
+explainability,11,1,10,0.011628,0.0046,2.53
+compression,11,1,10,0.011628,0.0046,2.53
+image classification,11,1,10,0.011628,0.0046,2.53
+transfer learning,23,2,21,0.023256,0.00966,2.41
+planning,12,1,11,0.011628,0.00506,2.3
+attention,12,1,11,0.011628,0.00506,2.3
+code generation,12,1,11,0.011628,0.00506,2.3
+sparsity,12,1,11,0.011628,0.00506,2.3
+diffusion,12,1,11,0.011628,0.00506,2.3
+language models,37,3,34,0.034884,0.015639,2.23
+interpretability,37,3,34,0.034884,0.015639,2.23
+domain adaptation,13,1,12,0.011628,0.00552,2.11
+diffusion models,94,7,87,0.081395,0.040018,2.03
+natural language processing,28,2,26,0.023256,0.01196,1.94
+nlp,14,1,13,0.011628,0.00598,1.94
+distribution shift,15,1,14,0.011628,0.00644,1.81
+llms,15,1,14,0.011628,0.00644,1.81
+differential privacy,15,1,14,0.011628,0.00644,1.81
+data augmentation,16,1,15,0.011628,0.0069,1.69
+in-context learning,34,2,32,0.023256,0.014719,1.58
+fine-tuning,17,1,16,0.011628,0.00736,1.58
+large language models,163,9,154,0.104651,0.070837,1.48
+alignment,19,1,18,0.011628,0.00828,1.4
+generative models,42,2,40,0.023256,0.018399,1.26
+continual learning,22,1,21,0.011628,0.00966,1.2
+large language model,67,3,64,0.034884,0.029439,1.18
+deep reinforcement learning,23,1,22,0.011628,0.01012,1.15
+language model,25,1,24,0.011628,0.01104,1.05
+machine learning,25,1,24,0.011628,0.01104,1.05
+diffusion model,52,2,50,0.023256,0.022999,1.01
+graph neural networks,56,2,54,0.023256,0.024839,0.94
+optimization,29,1,28,0.011628,0.012879,0.9
+benchmark,29,1,28,0.011628,0.012879,0.9
+reinforcement learning,119,4,115,0.046512,0.052898,0.88
+robustness,37,1,36,0.011628,0.016559,0.7
+representation learning,79,2,77,0.023256,0.035419,0.66
+federated learning,41,1,40,0.011628,0.018399,0.63
+transformer,42,1,41,0.011628,0.018859,0.62
+self-supervised learning,51,1,50,0.011628,0.022999,0.51
+deep learning,66,1,65,0.011628,0.029899,0.39
+contrastive learning,35,0,35,0.0,0.016099,0.0
+neural networks,28,0,28,0.0,0.012879,0.0
+offline reinforcement learning,23,0,23,0.0,0.01058,0.0
+computer vision,22,0,22,0.0,0.01012,0.0
+optimal transport,21,0,21,0.0,0.00966,0.0
+generative model,21,0,21,0.0,0.00966,0.0
+pruning,18,0,18,0.0,0.00828,0.0
+imitation learning,18,0,18,0.0,0.00828,0.0
+robotics,17,0,17,0.0,0.00782,0.0
+instruction tuning,16,0,16,0.0,0.00736,0.0
+causal inference,16,0,16,0.0,0.00736,0.0
+reasoning,16,0,16,0.0,0.00736,0.0
+adversarial robustness,16,0,16,0.0,0.00736,0.0
+knowledge distillation,15,0,15,0.0,0.0069,0.0
+vision-language models,15,0,15,0.0,0.0069,0.0
+graph neural network,14,0,14,0.0,0.00644,0.0
+nerf,14,0,14,0.0,0.00644,0.0
+pretraining,13,0,13,0.0,0.00598,0.0
+learning theory,13,0,13,0.0,0.00598,0.0
+rlhf,13,0,13,0.0,0.00598,0.0
+bayesian optimization,13,0,13,0.0,0.00598,0.0
+adversarial training,13,0,13,0.0,0.00598,0.0
+time series,13,0,13,0.0,0.00598,0.0
+parameter-efficient fine-tuning,13,0,13,0.0,0.00598,0.0
+online learning,11,0,11,0.0,0.00506,0.0
+safety,11,0,11,0.0,0.00506,0.0
+calibration,11,0,11,0.0,0.00506,0.0
+few-shot learning,11,0,11,0.0,0.00506,0.0
+uncertainty quantification,11,0,11,0.0,0.00506,0.0
+multi-task learning,11,0,11,0.0,0.00506,0.0
+dataset,11,0,11,0.0,0.00506,0.0
+spiking neural networks,11,0,11,0.0,0.00506,0.0
+time series forecasting,11,0,11,0.0,0.00506,0.0
+recurrent neural networks,10,0,10,0.0,0.0046,0.0
+foundation model,10,0,10,0.0,0.0046,0.0
+backdoor attack,10,0,10,0.0,0.0046,0.0
+theory,10,0,10,0.0,0.0046,0.0
+zero-shot,10,0,10,0.0,0.0046,0.0
+diversity,10,0,10,0.0,0.0046,0.0
+deep neural networks,10,0,10,0.0,0.0046,0.0
