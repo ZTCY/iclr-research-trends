@@ -32,7 +32,7 @@ The [scheduled workflow](.github/workflows/update-iclr2027.yml) checks the mirro
 every six hours. The revision date describes the source used for the analysis.
 
 <!-- ICLR2027:START -->
-_OpenReview mirror revision date: **2026-12-18 08:23 HKT**._
+_OpenReview mirror revision date: **2026-12-18 20:23 HKT**._
 
 | Public record status | Records |
 | --- | ---: |
