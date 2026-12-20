@@ -1,8 +1,8 @@
 # ICLR 2027 public submission record
 
 - **Source:** [nielsr/iclr-2027-reviews](https://huggingface.co/datasets/nielsr/iclr-2027-reviews)
-- **Source revision:** `8fe95a623b421f6c999912e9219d389d9076741e`
-- **Source last modified:** `2026-12-20 20:23 HKT`
+- **Source revision:** `9327bcfeb5c759588e93a604557e80a186d9e612`
+- **Source last modified:** `2026-12-21 02:23 HKT`
 - **Public records:** 42,762
 - **Analysis population:** active submissions (32,951)
 - **Decision status:** Final decisions are scheduled for 2026-12-16 (AOE). This snapshot analyzes active submissions until acceptance labels appear.
