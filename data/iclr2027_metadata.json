@@ -1,19 +1,22 @@
 {
   "conference": "ICLR 2027",
-  "source_dataset": "nielsr/iclr-2027-reviews",
-  "source_url": "https://huggingface.co/datasets/nielsr/iclr-2027-reviews",
-  "source_license": "CC BY 4.0",
-  "source_revision": "9327bcfeb5c759588e93a604557e80a186d9e612",
-  "source_last_modified": "2026-12-20T18:23:45.000Z",
-  "source_last_modified_hkt": "2026-12-21 02:23 HKT",
+  "source_dataset": "ngocquanofficial/iclr2027-submissions",
+  "source_url": "https://huggingface.co/datasets/ngocquanofficial/iclr2027-submissions",
+  "source_file": "data/papers_full.csv.gz",
+  "source_license": "Mixed terms (OpenReview decisions: CC BY 4.0)",
+  "source_revision": "063d1e8e2404221fee796fbeb90058763265818e",
+  "source_last_modified": "2026-12-22T04:16:52.000Z",
+  "source_last_modified_hkt": "2026-12-22 12:16 HKT",
   "snapshot_rows": 42762,
-  "analysis_phase": "pre_decision",
-  "analysis_population": "active submissions",
-  "analysis_rows": 32951,
+  "analysis_phase": "accepted_papers",
+  "analysis_population": "accepted papers",
+  "analysis_rows": 10876,
   "status_counts": {
-    "Withdrawn_Submission": 7561,
-    "Submission": 32951,
-    "Desk_Rejected_Submission": 2250
+    "Reject": 22056,
+    "Accept": 10876,
+    "Withdrawn": 7561,
+    "Desk Rejected": 2250,
+    "Conditional Accept": 19
   },
-  "note": "Final decisions are scheduled for 2026-12-16 (AOE). This snapshot analyzes active submissions until acceptance labels appear."
+  "note": "Only Accept decisions enter the topic analysis. Conditional acceptances, withdrawals and rejections are excluded."
 }

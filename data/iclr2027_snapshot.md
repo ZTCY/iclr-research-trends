@@ -1,56 +1,58 @@
-# ICLR 2027 public submission record
+# ICLR 2027 decisions and accepted papers
 
-- **Source:** [nielsr/iclr-2027-reviews](https://huggingface.co/datasets/nielsr/iclr-2027-reviews)
-- **Source revision:** `9327bcfeb5c759588e93a604557e80a186d9e612`
-- **Source last modified:** `2026-12-21 02:23 HKT`
+- **Source:** [ngocquanofficial/iclr2027-submissions](https://huggingface.co/datasets/ngocquanofficial/iclr2027-submissions/tree/063d1e8e2404221fee796fbeb90058763265818e)
+- **Source revision:** `063d1e8e2404221fee796fbeb90058763265818e`
+- **Source last modified:** `2026-12-22 12:16 HKT`
 - **Public records:** 42,762
-- **Analysis population:** active submissions (32,951)
-- **Decision status:** Final decisions are scheduled for 2026-12-16 (AOE). This snapshot analyzes active submissions until acceptance labels appear.
+- **Analysis population:** accepted papers (10,876)
+- **Selection:** Only Accept decisions enter the topic analysis. Conditional acceptances, withdrawals and rejections are excluded.
 
 ## Status
 
 | Status | Count |
 | --- | ---: |
-| Submission | 32,951 |
-| Withdrawn_Submission | 7,561 |
-| Desk_Rejected_Submission | 2,250 |
+| Reject | 22,056 |
+| Accept | 10,876 |
+| Withdrawn | 7,561 |
+| Desk Rejected | 2,250 |
+| Conditional Accept | 19 |
 
 ## Top primary areas
 
 | Area | Papers |
 | --- | ---: |
-| foundation or frontier models, including LLMs | 5,420 |
-| applications to computer vision, audio, language, and other modalities | 3,698 |
-| alignment, fairness, safety, privacy, and societal considerations | 2,585 |
-| datasets and benchmarks | 2,448 |
-| generative models | 2,154 |
+| foundation or frontier models, including LLMs | 1,797 |
+| applications to computer vision, audio, language, and other modalities | 1,455 |
+| generative models | 926 |
+| datasets and benchmarks | 828 |
+| alignment, fairness, safety, privacy, and societal considerations | 758 |
 
 ## Top keywords
 
 | Keyword | Papers |
 | --- | ---: |
-| large language models | 2,516 |
-| reinforcement learning | 1,704 |
-| llm agents | 1,102 |
-| representation learning | 745 |
-| benchmark | 684 |
-| vision-language models | 681 |
-| diffusion models | 641 |
-| mechanistic interpretability | 624 |
-| llm | 589 |
-| flow matching | 553 |
+| large language models | 821 |
+| reinforcement learning | 678 |
+| llm agents | 354 |
+| diffusion models | 276 |
+| benchmark | 274 |
+| representation learning | 246 |
+| flow matching | 241 |
+| vision-language models | 236 |
+| llm | 218 |
+| multimodal large language models | 180 |
 
 ## Top thematic groups
 
 | Theme | Keyword hits |
 | --- | ---: |
-| LLM (General) | 4,104 |
-| Reinforcement Learning & RLHF | 2,168 |
-| Agents / Tool Use | 1,838 |
-| Diffusion & Flow Models | 1,562 |
-| Efficient Training & Inference | 1,372 |
-| Interpretability | 1,157 |
-| Multimodal / Vision-Language | 1,137 |
-| Alignment / Safety | 1,034 |
-| World Models / Video Generation | 860 |
-| Robotics / Embodied AI | 799 |
+| LLM (General) | 1,383 |
+| Reinforcement Learning & RLHF | 850 |
+| Diffusion & Flow Models | 684 |
+| Agents / Tool Use | 631 |
+| Efficient Training & Inference | 502 |
+| Multimodal / Vision-Language | 420 |
+| Interpretability | 384 |
+| World Models / Video Generation | 382 |
+| Robotics / Embodied AI | 367 |
+| Alignment / Safety | 364 |

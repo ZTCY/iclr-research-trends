@@ -1,17 +1,17 @@
 group,iclr2027_hits_per_100_papers,iclr2026_hits_per_100_papers,delta_per_100_papers
-Agents / Tool Use,5.58,2.84,2.74
-World Models / Video Generation,2.61,1.94,0.67
-Interpretability,3.51,3.16,0.36
-Robotics / Embodied AI,2.42,2.24,0.18
-Time Series / Dynamical Systems,1.2,1.27,-0.07
-Graph Learning,1.15,1.33,-0.17
-Scientific ML / AI4Science,0.51,0.69,-0.18
-Multimodal / Vision-Language,3.45,3.79,-0.34
-Efficient Training & Inference,4.16,4.54,-0.37
-Privacy / Federated Learning,1.31,1.72,-0.41
-3D / Spatial / Rendering,0.9,1.49,-0.59
-Alignment / Safety,3.14,4.57,-1.44
-Reasoning / CoT / Test-Time Scaling,1.96,4.07,-2.11
-Diffusion & Flow Models,4.74,7.64,-2.9
-Reinforcement Learning & RLHF,6.58,10.31,-3.73
-LLM (General),12.45,18.63,-6.18
+Agents / Tool Use,5.8,2.84,2.96
+World Models / Video Generation,3.51,1.94,1.57
+Robotics / Embodied AI,3.37,2.24,1.13
+Interpretability,3.53,3.16,0.38
+Efficient Training & Inference,4.62,4.54,0.08
+Multimodal / Vision-Language,3.86,3.79,0.07
+3D / Spatial / Rendering,1.45,1.49,-0.04
+Time Series / Dynamical Systems,1.21,1.27,-0.06
+Graph Learning,1.15,1.33,-0.18
+Scientific ML / AI4Science,0.47,0.69,-0.22
+Privacy / Federated Learning,1.23,1.72,-0.49
+Alignment / Safety,3.35,4.57,-1.23
+Diffusion & Flow Models,6.29,7.64,-1.35
+Reasoning / CoT / Test-Time Scaling,2.09,4.07,-1.98
+Reinforcement Learning & RLHF,7.82,10.31,-2.49
+LLM (General),12.72,18.63,-5.92

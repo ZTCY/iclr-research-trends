@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A reproducible analysis of ICLR 2024–2026 accepted papers and the ICLR 2027 public submission record, using versioned OpenReview-derived datasets.">
+  <meta name="description" content="A reproducible analysis of ICLR 2024–2027 accepted papers, using versioned OpenReview-derived datasets.">
   <title>ICLR Research Trends</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/styles.css?v=20261205-trend-selection">
+  <link rel="stylesheet" href="assets/styles.css?v=2027-decisions">
 </head>
 <body>
   <header class="site-header">
@@ -26,7 +26,7 @@
   </header>
 
   <main id="main">
-    <p class="chart-source">ICLR 2024–2026 accepted papers and the ICLR 2027 public submission record. <a href="#methodology">Sources and methods</a></p>
+    <p class="chart-source">ICLR 2024–2027 accepted papers. <a href="#methodology">Sources and methods</a></p>
     <p class="chart-note chart-scroll-note">Scroll charts horizontally on narrow screens. Select an image to open the full-size chart.</p>
     <noscript><p>The dashboard requires JavaScript. <a href="https://github.com/ZTCY/iclr-research-trends/tree/main/data">Browse the analysis files on GitHub</a>.</p></noscript>
     <p id="load-status" role="status">Loading trend data…</p>
@@ -34,8 +34,8 @@
       <div class="eyebrow">PUBLIC SUBMISSION RECORD</div>
       <div class="hero-grid">
         <div>
-          <h1>ICLR 2027 research topics</h1>
-          <p class="lede">Author keywords, primary areas, and research themes in the public OpenReview record. The analysis population follows the labeled status in the cited data revision.</p>
+          <h1>ICLR 2027 accepted papers</h1>
+          <p class="lede">Explore author keywords and primary areas in accepted papers, then compare research themes with ICLR 2026.</p>
         </div>
         <aside class="phase-card" id="phase-2027"></aside>
       </div>
@@ -62,10 +62,10 @@
         <figure class="chart-card"><img id="chart-2027-areas" alt="ICLR 2027 top 12 primary areas by paper count"><figcaption>Primary areas are reported by authors. Papers with an unavailable label are grouped as Unknown.</figcaption></figure>
         <figure class="chart-card"><img id="chart-2027-groups" alt="ICLR 2027 themes by keyword hits"><figcaption>Theme bars sum exact-match keyword hits. One paper may contribute several hits.</figcaption></figure>
       </div>
-      <figure class="chart-card"><img id="chart-2027-status" alt="ICLR 2027 public record count by status"><figcaption>The status chart includes all public records in the cited data revision.</figcaption></figure>
+      <figure class="chart-card"><img id="chart-2027-status" alt="ICLR 2027 public record count by status"><figcaption>Submission outcomes include all public records. Only papers marked Accept contribute to the topic charts.</figcaption></figure>
       <article class="table-card comparison">
         <div class="section-heading compact">
-          <div><span class="eyebrow">DIRECTIONAL COMPARISON</span><h2 id="comparison-title-2027">2027 vs. 2026</h2></div>
+          <div><span class="eyebrow">YEAR-OVER-YEAR</span><h2 id="comparison-title-2027">2027 vs. 2026</h2></div>
           <span class="caveat" id="comparison-note-2027">Keyword hits per 100 papers.</span>
         </div>
         <div class="table-scroll"><table id="comparison-2027"></table></div>
@@ -186,23 +186,23 @@
       <div class="metric-grid" id="trend-years"></div>
       <article class="chart-card trend-panel">
         <div class="section-heading compact">
-          <div><span class="eyebrow">TRAJECTORIES</span><h2>Largest 2024–2026 changes</h2></div>
+          <div><span class="eyebrow">TRAJECTORIES</span><h2>Largest 2024–2027 changes</h2></div>
           <span id="trend-caveat" class="caveat"></span>
         </div>
         <p id="trend-selection" class="trend-selection" role="status">Select a line or point to identify its theme.</p>
         <div id="trend-chart" class="trend-chart"></div>
-        <p class="chart-note">The dashed segment links the 2027 public record to 2026. Use the legend to show or hide themes. Select the highlighted line again or press Esc to clear it.</p>
+        <p class="chart-note">Use the legend to show or hide themes. Select the highlighted line again or press Esc to clear it.</p>
         <div id="trend-legend" class="trend-legend" role="group" aria-label="Theme visibility"></div>
       </article>
       <div class="two-column mover-columns">
         <article class="table-card">
           <h3>Rising themes</h3>
-          <p class="table-note">Largest increases in keyword hits per 100 accepted papers, 2024 → 2026.</p>
+          <p class="table-note">Largest increases in keyword hits per 100 accepted papers, 2024 → 2027.</p>
           <div id="trend-risers" class="mover-list"></div>
         </article>
         <article class="table-card">
           <h3>Cooling themes</h3>
-          <p class="table-note">Largest decreases in keyword hits per 100 accepted papers, 2024 → 2026.</p>
+          <p class="table-note">Largest decreases in keyword hits per 100 accepted papers, 2024 → 2027.</p>
           <div id="trend-fallers" class="mover-list"></div>
         </article>
       </div>
@@ -216,16 +216,16 @@
     </section>
     <section id="methodology" class="table-card comparison" aria-labelledby="methodology-title">
       <h2 id="methodology-title">Sources and methods</h2>
-      <p>The edition views identify the source revision and analysis sample. ICLR 2024–2026 cover accepted-paper datasets. The ICLR 2027 view uses active public submissions before acceptance labels appear. Public-record status counts also include withdrawals and desk rejections when present.</p>
+      <p>All four editions use accepted papers. For 2027, the OpenReview decision field identifies accepted papers even when the submission status still reads under review. The mirror does not distinguish Oral and Poster presentations.</p>
       <p>Counts represent papers unless a chart or table specifies keyword hits. A paper contributes once per distinct author keyword and can contribute to several themes. Theme rates divide hits by all papers in the corresponding analysis sample. Keyword reporting practices and changes in the sample affect comparisons across years.</p>
-      <p>Oral enrichment is the ratio of keyword prevalence among Oral papers to prevalence among other accepted papers. Read it as an association within the analyzed sample. <a href="https://github.com/ZTCY/iclr-research-trends#methodology">Detailed methods and reproducibility</a></p>
+      <p>Oral enrichment is the ratio of keyword prevalence among Oral papers to prevalence among other accepted papers. Read it as an association within the analyzed sample. <a href="https://github.com/ZTCY/iclr-research-trends#how-to-interpret-the-numbers">Detailed methods and reproducibility</a></p>
     </section>
   </main>
 
   <footer>
-    <p>Built from public OpenReview records. ICLR 2027 records are provided by <a href="https://huggingface.co/datasets/nielsr/iclr-2027-reviews">nielsr/iclr-2027-reviews</a> under CC BY 4.0.</p>
+    <p>ICLR 2027 decisions from OpenReview via the <a href="https://huggingface.co/datasets/ngocquanofficial/iclr2027-submissions">ngocquanofficial mirror</a> (decisions under CC BY 4.0).</p>
     <p><a href="https://github.com/ZTCY/iclr-research-trends">Source code and data</a></p>
   </footer>
-  <script src="assets/app.js?v=20261205-trend-selection"></script>
+  <script src="assets/app.js?v=2027-decisions"></script>
 </body>
 </html>

@@ -1,301 +1,301 @@
 keyword,count,pct_of_papers
-large language models,2516,7.64
-reinforcement learning,1704,5.17
-llm agents,1102,3.34
-representation learning,745,2.26
-benchmark,684,2.08
-vision-language models,681,2.07
-diffusion models,641,1.95
-mechanistic interpretability,624,1.89
-llm,589,1.79
-flow matching,553,1.68
-interpretability,456,1.38
-world models,434,1.32
-large language model,433,1.31
-continual learning,357,1.08
-knowledge distillation,343,1.04
-multimodal large language models,334,1.01
-uncertainty quantification,329,1.0
-multi-agent systems,327,0.99
-efficient inference,319,0.97
-on-policy distillation,315,0.96
-ai safety,313,0.95
-reasoning,302,0.92
-graph neural networks,298,0.9
-generative models,287,0.87
-self-supervised learning,279,0.85
-vision-language-action models,267,0.81
-retrieval-augmented generation,260,0.79
-post-training,259,0.79
-in-context learning,247,0.75
-evaluation,243,0.74
-agent memory,242,0.73
-video generation,235,0.71
-llms,231,0.7
-robot learning,229,0.69
-language models,224,0.68
-federated learning,223,0.68
-agent,222,0.67
-optimization,213,0.65
-parameter-efficient fine-tuning,208,0.63
-activation steering,207,0.63
-agent evaluation,201,0.61
-transformers,198,0.6
-scientific machine learning,197,0.6
-multimodal learning,190,0.58
-benchmarking,186,0.56
-credit assignment,186,0.56
-llm-as-a-judge,186,0.56
-time series forecasting,181,0.55
-distribution shift,179,0.54
-diffusion language models,177,0.54
-deep learning,174,0.53
-mixture-of-experts,173,0.53
-tool use,172,0.52
-autonomous driving,172,0.52
-machine unlearning,171,0.52
-speculative decoding,164,0.5
-model compression,164,0.5
-quantization,164,0.5
-embodied ai,164,0.5
-llm evaluation,159,0.48
-optimal transport,158,0.48
-test-time adaptation,156,0.47
-foundation models,156,0.47
-contrastive learning,154,0.47
-robustness,151,0.46
-evaluation methodology,151,0.46
-coding agents,150,0.46
-online learning,149,0.45
-test-time scaling,146,0.44
-diffusion model,145,0.44
-transfer learning,144,0.44
-generalization,141,0.43
-agents,140,0.42
-alignment,140,0.42
-sparse autoencoders,138,0.42
-calibration,137,0.42
-world model,135,0.41
-low-rank adaptation,134,0.41
-diffusion,132,0.4
-post-training quantization,131,0.4
-ai for science,130,0.39
-mixture of experts,130,0.39
-robot manipulation,129,0.39
-reinforcement learning with verifiable rewards,128,0.39
-grpo,127,0.39
-conformal prediction,126,0.38
-sparse attention,126,0.38
-neural operators,125,0.38
-3d gaussian splatting,125,0.38
-lora,123,0.37
-computer vision,122,0.37
-image generation,122,0.37
-causal inference,122,0.37
-selective prediction,121,0.37
-imitation learning,120,0.36
-catastrophic forgetting,120,0.36
-kv cache,119,0.36
-mathematical reasoning,119,0.36
-supervised fine-tuning,118,0.36
-multi-agent reinforcement learning,118,0.36
-large language model agents,117,0.36
-learning theory,117,0.36
-robotic manipulation,117,0.36
-llm agent,117,0.36
-robotics,115,0.35
-generative modeling,114,0.35
-memory,114,0.35
-adversarial robustness,114,0.35
-multimodal reasoning,112,0.34
-training dynamics,112,0.34
-synthetic data,112,0.34
-identifiability,112,0.34
-llm safety,111,0.34
-long-term memory,111,0.34
-fine-tuning,109,0.33
-benchmarks,109,0.33
-code generation,108,0.33
-differential privacy,107,0.32
-time series,105,0.32
-machine learning,105,0.32
-transformer,104,0.32
-video understanding,103,0.31
-data selection,103,0.31
-kv cache compression,101,0.31
-safety,100,0.3
-privacy,100,0.3
-spatial reasoning,100,0.3
-text-to-image generation,100,0.3
-representation geometry,100,0.3
-self-distillation,97,0.29
-anomaly detection,97,0.29
-offline reinforcement learning,97,0.29
-llm reasoning,96,0.29
-reproducibility,96,0.29
-geometric deep learning,95,0.29
-distillation,95,0.29
-chain-of-thought,94,0.29
-rlvr,94,0.29
-preference optimization,94,0.29
-model merging,94,0.29
-scaling laws,93,0.28
-visual grounding,92,0.28
-agentic ai,92,0.28
-out-of-distribution generalization,92,0.28
-activation patching,91,0.28
-latent reasoning,90,0.27
-rl,90,0.27
-attention,90,0.27
-on-policy self-distillation,88,0.27
-self-evolving agents,88,0.27
-vlm,87,0.26
-reward hacking,87,0.26
-active learning,86,0.26
-linear attention,86,0.26
-inverse problems,86,0.26
-policy optimization,86,0.26
-combinatorial optimization,85,0.26
-benchmark evaluation,85,0.26
-agent safety,85,0.26
-test-time compute,84,0.25
-jepa,84,0.25
-spiking neural networks,83,0.25
-ai agents,83,0.25
-pretraining,83,0.25
-multi-task learning,82,0.25
-domain adaptation,81,0.25
-muon,81,0.25
-dynamical systems,81,0.25
-tabular foundation models,80,0.24
-llm post-training,80,0.24
-generative model,80,0.24
-planning,80,0.24
-explainable ai,79,0.24
-agentic reinforcement learning,77,0.23
-vision transformers,77,0.23
-bayesian optimization,77,0.23
-causal interventions,75,0.23
-model selection,75,0.23
-efficiency,75,0.23
-training-free,75,0.23
-recursive self-improvement,74,0.22
-multi-objective optimization,74,0.22
-novel view synthesis,73,0.22
-multimodal agents,73,0.22
-model-based reinforcement learning,73,0.22
-uncertainty estimation,72,0.22
-adaptive computation,72,0.22
-curriculum learning,72,0.22
-vla,71,0.22
-model evaluation,71,0.22
-prompt injection,70,0.21
-safety alignment,70,0.21
-long-context inference,70,0.21
-sample complexity,70,0.21
-efficient llm inference,69,0.21
-preference learning,69,0.21
-inference acceleration,69,0.21
-eeg,69,0.21
-shortcut learning,68,0.21
-retrieval,68,0.21
-3d reconstruction,67,0.2
-long-horizon agents,67,0.2
-datasets and benchmarks,67,0.2
-scientific discovery,67,0.2
-dataset,66,0.2
-agent skills,66,0.2
-time-series forecasting,66,0.2
-causal intervention,65,0.2
-tool-using agents,65,0.2
-causal discovery,65,0.2
-information theory,65,0.2
-test-time training,64,0.19
-vision language models,63,0.19
-compositional generalization,63,0.19
-reasoning models,63,0.19
-multi-agent system,63,0.19
-partial differential equations,63,0.19
-world action models,62,0.19
-mllm,62,0.19
-representation analysis,62,0.19
-language modeling,62,0.19
-discrete diffusion,62,0.19
-exploration,62,0.19
-agent security,62,0.19
-llm serving,61,0.19
-prompt optimization,61,0.19
-learning dynamics,61,0.19
-state space models,61,0.19
-agent harness,61,0.19
-graph representation learning,61,0.19
-image editing,60,0.18
-multimodal,59,0.18
-recommender systems,59,0.18
-graph neural network,59,0.18
-harness,59,0.18
-looped transformers,59,0.18
-remote sensing,59,0.18
-fairness,58,0.18
-information retrieval,58,0.18
-multi-agent,58,0.18
-agentic rl,58,0.18
-stochastic optimization,58,0.18
-representation engineering,58,0.18
-memorization,58,0.18
-domain generalization,58,0.18
-probabilistic forecasting,58,0.18
-meta-learning,58,0.18
-formal verification,58,0.18
-representation alignment,57,0.17
-direct preference optimization,57,0.17
-diffusion transformers,56,0.17
-few-shot learning,56,0.17
-vision-language model,56,0.17
-multimodal large language model,56,0.17
-personalization,56,0.17
-operator learning,56,0.17
-counterfactual evaluation,56,0.17
-game theory,56,0.17
-hallucination,55,0.17
-visual reasoning,55,0.17
-gui agents,55,0.17
-self-improvement,55,0.17
-recurrent neural networks,55,0.17
-multimodal representation learning,54,0.16
-synthetic data generation,53,0.16
-explainability,53,0.16
-symbolic regression,53,0.16
-abstention,53,0.16
-coding agent,53,0.16
-hallucination detection,53,0.16
-context compression,53,0.16
-verification,52,0.16
-language agents,52,0.16
-context management,52,0.16
-unsupervised learning,52,0.16
-linear probing,52,0.16
-protein language models,52,0.16
-parameter-efficient adaptation,51,0.15
-reward modeling,51,0.15
-instruction following,51,0.15
-clip,51,0.15
-bayesian inference,51,0.15
-gaussian splatting,50,0.15
-large vision-language models,50,0.15
-language model,49,0.15
-llm inference,49,0.15
-foundation model,49,0.15
-sampling,49,0.15
-language model agents,49,0.15
-generative recommendation,48,0.15
-streaming video understanding,48,0.15
-3d generation,48,0.15
-long-horizon tasks,48,0.15
-few-step generation,47,0.14
-chain-of-thought reasoning,47,0.14
-neural combinatorial optimization,47,0.14
-inference efficiency,46,0.14
-compression,46,0.14
-multi-hop question answering,46,0.14
-model editing,46,0.14
+large language models,821,7.55
+reinforcement learning,678,6.23
+llm agents,354,3.25
+diffusion models,276,2.54
+benchmark,274,2.52
+representation learning,246,2.26
+flow matching,241,2.22
+vision-language models,236,2.17
+llm,218,2.0
+multimodal large language models,180,1.66
+interpretability,175,1.61
+mechanistic interpretability,174,1.6
+large language model,168,1.54
+world models,149,1.37
+on-policy distillation,146,1.34
+video generation,141,1.3
+efficient inference,124,1.14
+vision-language-action models,121,1.11
+continual learning,119,1.09
+generative models,116,1.07
+robot learning,112,1.03
+ai safety,110,1.01
+post-training,107,0.98
+graph neural networks,104,0.96
+uncertainty quantification,104,0.96
+reasoning,103,0.95
+knowledge distillation,102,0.94
+self-supervised learning,95,0.87
+multi-agent systems,94,0.86
+agent,93,0.86
+llms,84,0.77
+evaluation,82,0.75
+in-context learning,81,0.74
+image generation,77,0.71
+embodied ai,76,0.7
+multimodal learning,75,0.69
+agent memory,75,0.69
+benchmarking,74,0.68
+transformers,73,0.67
+diffusion language models,73,0.67
+autonomous driving,72,0.66
+world model,69,0.63
+credit assignment,69,0.63
+diffusion model,68,0.63
+speculative decoding,67,0.62
+quantization,67,0.62
+mixture-of-experts,66,0.61
+optimization,66,0.61
+robot manipulation,65,0.6
+test-time adaptation,63,0.58
+federated learning,63,0.58
+activation steering,62,0.57
+test-time scaling,61,0.56
+generative modeling,61,0.56
+time series forecasting,60,0.55
+3d gaussian splatting,60,0.55
+coding agents,59,0.54
+agent evaluation,58,0.53
+reinforcement learning with verifiable rewards,58,0.53
+robotics,58,0.53
+foundation models,57,0.52
+generalization,56,0.51
+agents,56,0.51
+alignment,56,0.51
+diffusion,56,0.51
+language models,56,0.51
+robotic manipulation,55,0.51
+optimal transport,54,0.5
+parameter-efficient fine-tuning,54,0.5
+sparse attention,54,0.5
+llm agent,54,0.5
+robustness,53,0.49
+model compression,53,0.49
+distribution shift,53,0.49
+deep learning,53,0.49
+scientific machine learning,53,0.49
+online learning,52,0.48
+retrieval-augmented generation,52,0.48
+on-policy self-distillation,51,0.47
+contrastive learning,50,0.46
+kv cache compression,49,0.45
+sparse autoencoders,46,0.42
+computer vision,46,0.42
+post-training quantization,45,0.41
+llm evaluation,45,0.41
+spatial reasoning,45,0.41
+scaling laws,45,0.41
+3d reconstruction,45,0.41
+latent reasoning,44,0.4
+causal inference,44,0.4
+text-to-image generation,44,0.4
+pretraining,44,0.4
+neural operators,43,0.4
+world action models,43,0.4
+tool use,43,0.4
+image editing,43,0.4
+machine unlearning,42,0.39
+self-distillation,42,0.39
+video understanding,42,0.39
+llm post-training,42,0.39
+imitation learning,42,0.39
+generative model,42,0.39
+model merging,41,0.38
+multimodal reasoning,41,0.38
+novel view synthesis,41,0.38
+conformal prediction,41,0.38
+distillation,40,0.37
+synthetic data,40,0.37
+grpo,40,0.37
+offline reinforcement learning,40,0.37
+learning theory,39,0.36
+supervised fine-tuning,39,0.36
+muon,39,0.36
+llm-as-a-judge,39,0.36
+kv cache,38,0.35
+safety,38,0.35
+visual grounding,37,0.34
+differential privacy,37,0.34
+transfer learning,37,0.34
+llm reasoning,37,0.34
+efficiency,36,0.33
+time series,36,0.33
+transformer,36,0.33
+training-free,36,0.33
+mixture of experts,36,0.33
+linear attention,36,0.33
+vlm,36,0.33
+geometric deep learning,35,0.32
+benchmarks,35,0.32
+lora,35,0.32
+ai for science,35,0.32
+rl,34,0.31
+chain-of-thought,34,0.31
+vla,34,0.31
+privacy,34,0.31
+rlvr,34,0.31
+data selection,34,0.31
+preference optimization,34,0.31
+combinatorial optimization,34,0.31
+memory,34,0.31
+attention,33,0.3
+multimodal agents,33,0.3
+mathematical reasoning,33,0.3
+adversarial robustness,33,0.3
+mllm,33,0.3
+multimodal large language model,33,0.3
+efficient llm inference,33,0.3
+catastrophic forgetting,32,0.29
+policy optimization,32,0.29
+inference acceleration,31,0.29
+multi-task learning,31,0.29
+fine-tuning,31,0.29
+inverse problems,31,0.29
+discrete diffusion,30,0.28
+agentic reinforcement learning,30,0.28
+code generation,30,0.28
+3d generation,30,0.28
+safety alignment,29,0.27
+bayesian optimization,29,0.27
+planning,29,0.27
+sample complexity,29,0.27
+low-rank adaptation,29,0.27
+multi-agent reinforcement learning,29,0.27
+calibration,28,0.26
+looped transformers,28,0.26
+multi-agent system,28,0.26
+long-term memory,28,0.26
+exploration,28,0.26
+self-evolving agents,28,0.26
+tabular foundation models,28,0.26
+long-context inference,27,0.25
+large language model agents,27,0.25
+preference learning,27,0.25
+ai agents,27,0.25
+spiking neural networks,27,0.25
+jepa,27,0.25
+visual reasoning,26,0.24
+explainability,26,0.24
+agent safety,26,0.24
+identifiability,26,0.24
+agentic rl,26,0.24
+multimodal,26,0.24
+curriculum learning,26,0.24
+variational inference,25,0.23
+fairness,25,0.23
+reward hacking,25,0.23
+gaussian splatting,25,0.23
+representation geometry,25,0.23
+dynamical systems,25,0.23
+world action model,25,0.23
+vision language models,25,0.23
+vision transformers,25,0.23
+machine learning,25,0.23
+causal discovery,25,0.23
+remote sensing,25,0.23
+long-horizon tasks,25,0.23
+sampling,24,0.22
+information retrieval,24,0.22
+anomaly detection,24,0.22
+test-time training,24,0.22
+coding agent,24,0.22
+shortcut learning,24,0.22
+harness,24,0.22
+agent skills,24,0.22
+recursive self-improvement,24,0.22
+llm safety,23,0.21
+dataset,23,0.21
+domain generalization,23,0.21
+active learning,23,0.21
+diffusion transformers,23,0.21
+meta-learning,23,0.21
+long-horizon agents,23,0.21
+autoregressive video generation,23,0.21
+learning dynamics,23,0.21
+agentic ai,23,0.21
+unified multimodal models,23,0.21
+retrieval,22,0.2
+agent harness,22,0.2
+few-step generation,22,0.2
+parallel decoding,22,0.2
+model selection,22,0.2
+out-of-distribution generalization,22,0.2
+foundation model,22,0.2
+memorization,22,0.2
+reasoning models,22,0.2
+adaptive computation,22,0.2
+test-time compute,22,0.2
+vision-language model,22,0.2
+video diffusion models,22,0.2
+language modeling,22,0.2
+prompt injection,22,0.2
+information theory,21,0.19
+large vision-language models,21,0.19
+time series foundation models,21,0.19
+unsupervised learning,21,0.19
+llm serving,21,0.19
+scientific discovery,21,0.19
+spatial intelligence,21,0.19
+multi-agent,21,0.19
+training dynamics,21,0.19
+training-free inference,21,0.19
+visual question answering,21,0.19
+streaming video understanding,21,0.19
+representation alignment,20,0.18
+multi-objective optimization,20,0.18
+long context,20,0.18
+world-action models,20,0.18
+evaluation methodology,20,0.18
+neuroscience,20,0.18
+activation patching,20,0.18
+reward modeling,20,0.18
+implicit bias,20,0.18
+model evaluation,20,0.18
+partial differential equations,20,0.18
+video world models,20,0.18
+domain adaptation,20,0.18
+long video generation,20,0.18
+tool-using agents,20,0.18
+tokenization,19,0.17
+graph neural network,19,0.17
+bayesian inference,19,0.17
+dexterous manipulation,19,0.17
+multimodal representation learning,19,0.17
+model-based reinforcement learning,19,0.17
+representation engineering,19,0.17
+graph representation learning,19,0.17
+state space models,19,0.17
+agent security,19,0.17
+compression,19,0.17
+benchmark evaluation,19,0.17
+stochastic optimization,19,0.17
+explainable ai,19,0.17
+self-improvement,19,0.17
+pruning,18,0.17
+gui agents,18,0.17
+diffusion transformer,18,0.17
+controllable generation,18,0.17
+diffusion language model,18,0.17
+eeg,18,0.17
+goal-conditioned reinforcement learning,18,0.17
+operator learning,18,0.17
+formal verification,18,0.17
+ai-generated image detection,18,0.17
+inference-time scaling,18,0.17
+instruction following,18,0.17
+clip,18,0.17
+spatial transcriptomics,18,0.17
+neural decoding,18,0.17
+process reward models,18,0.17
+efficient training,18,0.17
+ai alignment,18,0.17
+datasets and benchmarks,18,0.17
+computer-use agents,17,0.16
+long video understanding,17,0.16
+feature learning,17,0.16
+reward model,17,0.16
+fmri,17,0.16
+generative recommendation,17,0.16
+steering,17,0.16
+contextual bandits,17,0.16

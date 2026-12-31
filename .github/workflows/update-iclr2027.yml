@@ -29,6 +29,9 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      - name: Check decision handling
+        run: python -m unittest discover -s tests
+
       - name: Refresh public OpenReview snapshot
         run: python scripts/update_iclr2027.py
 
@@ -37,13 +40,13 @@ jobs:
 
       - name: Commit changed aggregates
         run: |
-          if git diff --quiet -- data charts site/data README.md; then
+          if git diff --quiet -- data charts site/data docs/readme-hero.png README.md; then
             echo "No source changes detected."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data charts site/data README.md
+          git add data charts site/data docs/readme-hero.png README.md
           git commit -m "data: refresh ICLR 2027 trends"
           # Rebuild on concurrent edits instead of overwriting newer aggregates.
           for attempt in 1 2 3; do
@@ -62,7 +65,7 @@ jobs:
             pip install -r requirements.txt
             python scripts/update_iclr2027.py
             python scripts/build_site.py
-            git add data charts site/data README.md
+            git add data charts site/data docs/readme-hero.png README.md
             git diff --cached --quiet && exit 0
             git commit -m "data: refresh ICLR 2027 trends"
           done

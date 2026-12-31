@@ -2,9 +2,9 @@
 
 [![ICLR Research Trends, 2024–2027. Open the interactive dashboard.](docs/readme-hero.png)](https://ztcy.github.io/iclr-research-trends/)
 
-Explore what authors study and how research topics change across ICLR editions.
-The dashboard analyzes accepted-paper datasets for **2024–2026** and a versioned
-mirror of the **2027 public submission record**.
+Compare author keywords, primary areas, and research themes across **ICLR 2024–2027**.
+All four editions use accepted papers. The 2027 view also shows submission
+outcomes across the full OpenReview snapshot.
 
 [📊 Open the dashboard](https://ztcy.github.io/iclr-research-trends/) · [📈 Compare themes over time](https://ztcy.github.io/iclr-research-trends/#history) · [📁 Browse the data](https://github.com/ZTCY/iclr-research-trends/tree/main/data)
 
@@ -20,7 +20,7 @@ mirror of the **2027 public submission record**.
 | [2024](https://ztcy.github.io/iclr-research-trends/#2024) | 2,260 accepted papers | [ICLR2024 mirror, July 8, 2026 revision](https://huggingface.co/datasets/ai-conferences/ICLR2024/tree/e0a8df3d2eea836331c50e0deae07ab31cc6a753) |
 | [2025](https://ztcy.github.io/iclr-research-trends/#2025) | 3,703 accepted papers | [ICLR2025 mirror, July 8, 2026 revision](https://huggingface.co/datasets/ai-conferences/ICLR2025/tree/0562291ff7f9fb1a7b845a7b3960177355f41a58) |
 | [2026](https://ztcy.github.io/iclr-research-trends/#2026) | 5,356 accepted papers | [ICLR2026 affiliations dataset, May 9, 2026 commit](https://github.com/DmytroLopushanskyy/iclr2026-affiliations/tree/aaba2cfca6c66daf19003d9bfaace30ba61fe126) |
-| [2027](https://ztcy.github.io/iclr-research-trends/#2027) | See the snapshot below | [OpenReview mirror](https://huggingface.co/datasets/nielsr/iclr-2027-reviews) · [Exact source revision](data/iclr2027_metadata.json) |
+| [2027](https://ztcy.github.io/iclr-research-trends/#2027) | 10,876 accepted papers | [OpenReview mirror](https://huggingface.co/datasets/ngocquanofficial/iclr2027-submissions) · [Exact source revision](data/iclr2027_metadata.json) |
 
 Sample sizes count records in each cited dataset. Conference-level figures use
 different reporting counts. See the [2026 program-chair retrospective](https://blog.iclr.cc/2026/03/31/a-retrospective-on-the-iclr-2026-review-process/)
@@ -32,23 +32,26 @@ The [scheduled workflow](.github/workflows/update-iclr2027.yml) checks the mirro
 every six hours. The revision date describes the source used for the analysis.
 
 <!-- ICLR2027:START -->
-_OpenReview mirror revision date: **2026-12-21 02:23 HKT**._
+_OpenReview mirror revision date: **2026-12-22 12:16 HKT**._
 
-| Public record status | Records |
+| Submission outcome | Records |
 | --- | ---: |
-| Withdrawn Submission | 7,561 |
-| Submission | 32,951 |
-| Desk Rejected Submission | 2,250 |
+| Reject | 22,056 |
+| Accept | 10,876 |
+| Withdrawn | 7,561 |
+| Desk Rejected | 2,250 |
+| Conditional Accept | 19 |
 
-**Analysis population:** active submissions (32,951 papers). **Public records:** 42,762.
+**Analysis population:** accepted papers (10,876 papers). **Public records:** 42,762.
 
-Final decisions are scheduled for 2026-12-16 (AOE). This snapshot analyzes active submissions until acceptance labels appear.
+Only Accept decisions enter the topic analysis. Conditional acceptances, withdrawals and rejections are excluded.
 <!-- ICLR2027:END -->
 
-The status table counts all public records in the cited revision. Topic analysis
-uses active submissions until the mirror contains acceptance labels, then uses
-records labeled accepted. See the [snapshot details](data/iclr2027_snapshot.md) and
-the [2027–2026 comparison](data/iclr2027_vs_iclr2026_groups.csv).
+The mirror's `papers_full.csv.gz` still labels reviewed papers as `under_review`.
+The [updater](scripts/update_iclr2027.py) counts each OpenReview forum once,
+excludes withdrawals and desk rejections, and selects only `decision == "Accept"`.
+The snapshot has no Oral/Poster breakdown. See the [snapshot details](data/iclr2027_snapshot.md)
+and [2027–2026 comparison](data/iclr2027_vs_iclr2026_groups.csv).
 
 ## How to interpret the numbers
 
@@ -58,10 +61,8 @@ the [2027–2026 comparison](data/iclr2027_vs_iclr2026_groups.csv).
 | **Theme hits per 100 papers** | Sum occurrences of keywords that match the [shared theme dictionary](scripts/trend_taxonomy.py) and divide by the sample size, then multiply by 100. One paper can contribute multiple hits to the same theme. The resulting rate measures keyword use within the sample. |
 | **Oral enrichment** | Divide keyword prevalence among Oral papers by prevalence among other accepted papers, including Spotlight where present. Eligible keywords appear in at least 10 papers and have nonzero prevalence in the comparison group. A value of 1× means equal prevalence. |
 
-History ranks increases and decreases across **2024–2026 accepted-paper samples**.
-The dashed segment adds the 2027 snapshot for context. Comparisons with active
-submissions reflect a different selection stage. Keyword reporting, dictionary
-coverage, and dataset coverage also affect year-to-year rates.
+History ranks changes in keyword hits per 100 accepted papers from **2024 to 2027**.
+Keyword reporting, dictionary coverage, and dataset coverage can affect the comparison.
 
 ## Run locally
 
@@ -101,5 +102,6 @@ Raw inputs go in `_source/`. Rebuilt outputs are written to [data/](data/),
 
 Cite this repository at the commit you used and cite the source dataset for
 each edition in your analysis. The code is [MIT licensed](LICENSE). Source
-datasets retain their own terms. The [2027 public mirror](https://huggingface.co/datasets/nielsr/iclr-2027-reviews)
-is distributed under CC BY 4.0.
+datasets retain their own terms. The [2027 mirror](https://huggingface.co/datasets/ngocquanofficial/iclr2027-submissions#license-and-use)
+credits ICLR and OpenReview for the decisions (CC BY 4.0). The repository
+publishes aggregate statistics only. Individual papers retain their authors' terms.

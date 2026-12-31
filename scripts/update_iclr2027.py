@@ -1,12 +1,5 @@
 #!/usr/bin/env python3
-"""Download and summarize the public ICLR 2027 OpenReview snapshot.
-
-The source dataset is refreshed independently on Hugging Face. This script
-keeps the raw parquet out of Git and commits only reproducible aggregates.
-Before the decision release it analyzes active submissions. After decisions
-appear, it automatically switches to accepted papers when they can be
-identified from the venue/status fields.
-"""
+"""Summarize ICLR 2027 decisions without redistributing paper or review text."""
 
 from __future__ import annotations
 
@@ -19,30 +12,26 @@ import shutil
 import time
 import urllib.error
 import urllib.request
-from email.utils import parsedate_to_datetime
 from collections import Counter
 from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
-from typing import Iterable
 
 import pandas as pd
 
 from chart_style import save_horizontal_bar
-
 from trend_taxonomy import TREND_GROUPS, normalize_keywords
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 CHART_DIR = ROOT / "charts"
 SOURCE_DIR = ROOT / "_source" / "iclr2027"
-SOURCE_FILE = SOURCE_DIR / "submissions.parquet"
+SOURCE_FILE = SOURCE_DIR / "papers_full.csv.gz"
 
-DATASET_ID = "nielsr/iclr-2027-reviews"
+DATASET_ID = "ngocquanofficial/iclr2027-submissions"
 DATASET_API = f"https://huggingface.co/api/datasets/{DATASET_ID}"
-DATASET_PARQUET = (
-    f"https://huggingface.co/datasets/{DATASET_ID}"
-    "/resolve/main/data/submissions.parquet?download=true"
-)
+DATASET_URL = f"https://huggingface.co/datasets/{DATASET_ID}"
+
 
 def read_source(request, timeout, consume):
     """Retry transient errors during both connection and response transfer."""
@@ -80,12 +69,12 @@ def request_json(url: str) -> dict:
     return read_source(request, timeout=60, consume=json.load)
 
 
-def download_parquet(revision: str | None) -> dict:
+def download_papers(revision: str | None) -> dict:
     SOURCE_DIR.mkdir(parents=True, exist_ok=True)
     metadata = request_json(f"{DATASET_API}/revision/{revision}" if revision else DATASET_API)
-    temporary = SOURCE_FILE.with_suffix(".parquet.tmp")
+    temporary = SOURCE_FILE.with_suffix(".gz.tmp")
     request = urllib.request.Request(
-        DATASET_PARQUET.replace("/resolve/main/", f"/resolve/{metadata['sha']}/"),
+        f"{DATASET_URL}/resolve/{metadata['sha']}/data/{SOURCE_FILE.name}?download=true",
         headers={"User-Agent": "ZTCY/iclr-research-trends"},
     )
 
@@ -102,20 +91,24 @@ def download_parquet(revision: str | None) -> dict:
     return metadata
 
 
-def select_population(frame: pd.DataFrame) -> tuple[pd.DataFrame, bool]:
-    status = frame["status"].fillna("").str.strip().str.lower().str.replace("_", " ")
-    venue = frame["venue"].fillna("").str.strip().str.lower()
-    accepted_labels = r"(?:accept(?:ed)?(?: \((?:oral|poster|spotlight)\))?|oral|poster|spotlight)"
-    excluded = r"withdrawn|rejected"
-    accepted = (
-        status.str.fullmatch(accepted_labels)
-        | venue.str.fullmatch(rf"iclr 2027(?: conference)? {accepted_labels}")
-    ) & ~status.str.contains(excluded) & ~venue.str.contains(excluded)
-    decisions_available = bool(accepted.any())
-    population = frame[accepted] if decisions_available else frame[status.eq("submission")]
-    if population.empty:
-        raise ValueError("No supported ICLR 2027 submission or acceptance labels in the source")
-    return population, decisions_available
+def select_population(frame: pd.DataFrame) -> tuple[pd.DataFrame, Counter]:
+    """Use decisions for reviewed papers. The mirror still labels them under_review."""
+    ids = frame["forum"].fillna("").str.strip()
+    if ids.eq("").any() or not ids.is_unique:
+        raise ValueError("Expected one record per OpenReview forum")
+
+    status = frame["status"].fillna("").str.strip().str.lower()
+    decision = frame["decision"].fillna("").str.strip()
+    excluded = status.map({"withdrawn": "Withdrawn", "desk_rejected": "Desk Rejected"})
+    outcome = excluded.fillna(decision)
+    reviewed = excluded.isna()
+    if not status[reviewed].isin(["under_review", "accepted", "rejected", "conditional_accept"]).all():
+        raise ValueError("Unrecognized submission status")
+    if not decision[reviewed].isin(["Accept", "Reject", "Conditional Accept"]).all():
+        raise ValueError("Missing or unknown decision for a reviewed submission")
+    if not outcome.eq("Accept").any() or not outcome.eq("Reject").any():
+        raise ValueError("Incomplete decision snapshot")
+    return frame.loc[outcome.eq("Accept")].copy(), Counter(outcome)
 
 
 def write_counter_csv(
@@ -151,7 +144,7 @@ def build_charts(
     save_horizontal_bar(
         [key.replace("_", " ") for key, _ in status_items],
         [count for _, count in status_items],
-        "ICLR 2027 public submission status",
+        "ICLR 2027 submission outcomes",
         status_source,
         CHART_DIR / "iclr2027_status_breakdown.png",
         xlabel="Public records",
@@ -206,7 +199,7 @@ def update_readme_snapshot(readme_path: Path, snapshot: dict) -> None:
                 f"**{snapshot['source_last_modified_hkt']}**._"
             ),
             "",
-            "| Public record status | Records |",
+            "| Submission outcome | Records |",
             "| --- | ---: |",
             status_rows,
             "",
@@ -227,21 +220,36 @@ def update_readme_snapshot(readme_path: Path, snapshot: dict) -> None:
         readme,
         flags=re.DOTALL,
     )
-    if substitutions:
-        readme_path.write_text(updated, encoding="utf-8")
+    if substitutions != 1:
+        raise ValueError("Expected one ICLR 2027 README block")
+    updated, rows = re.subn(
+        r"(\| \[2027\]\([^\n]+?\) \| )[^|]+\|",
+        lambda match: f"{match[1]}{snapshot['analysis_rows']:,} accepted papers |",
+        updated,
+    )
+    if rows != 1:
+        raise ValueError("Expected one ICLR 2027 coverage row")
+    readme_path.write_text(updated, encoding="utf-8")
 
 
 def main(revision: str | None = None) -> None:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     CHART_DIR.mkdir(parents=True, exist_ok=True)
 
-    metadata = download_parquet(revision)
-    frame = pd.read_parquet(SOURCE_FILE)
-    frame["keywords_list"] = frame["keywords"].map(normalize_keywords)
-    population, decisions_available = select_population(frame)
-    population_label = "accepted papers" if decisions_available else "active submissions"
+    metadata = download_papers(revision)
+    frame = pd.read_csv(
+        SOURCE_FILE,
+        usecols=["forum", "status", "decision", "primary_area", "keywords"],
+        keep_default_na=False,
+        dtype=str,
+    )
+    population, status_counts = select_population(frame)
+    # Guard scheduled refreshes against a truncated but otherwise valid export.
+    if len(frame) < 42_762:
+        raise ValueError("Fewer forums than in the December 2026 decision snapshot")
+    population["keywords_list"] = population["keywords"].map(normalize_keywords)
+    population_label = "accepted papers"
 
-    status_counts = Counter(frame["status"].fillna("Unknown").astype(str))
     area_counts = Counter(
         population["primary_area"].fillna("").str.strip().replace("", "Unknown")
     )
@@ -382,28 +390,25 @@ def main(revision: str | None = None) -> None:
         len(population),
     )
 
-    source_license = "CC BY 4.0"
+    source_license = "Mixed terms (OpenReview decisions: CC BY 4.0)"
     decision_note = (
-        "This snapshot analyzes records with a published acceptance label."
-        if decisions_available
-        else "Final decisions are scheduled for 2026-12-16 (AOE). "
-        "This snapshot analyzes active submissions until acceptance labels appear."
+        "Only Accept decisions enter the topic analysis. Conditional acceptances, "
+        "withdrawals and rejections are excluded."
     )
     snapshot = {
         "conference": "ICLR 2027",
         "source_dataset": DATASET_ID,
-        "source_url": f"https://huggingface.co/datasets/{DATASET_ID}",
+        "source_url": DATASET_URL,
+        "source_file": f"data/{SOURCE_FILE.name}",
         "source_license": source_license,
         "source_revision": metadata.get("sha"),
         "source_last_modified": source_date,
         "source_last_modified_hkt": source_date_display,
         "snapshot_rows": len(frame),
-        "analysis_phase": (
-            "decisions_available" if decisions_available else "pre_decision"
-        ),
+        "analysis_phase": "accepted_papers",
         "analysis_population": population_label,
         "analysis_rows": len(population),
-        "status_counts": dict(status_counts),
+        "status_counts": dict(status_counts.most_common()),
         "note": decision_note,
     }
     with (DATA_DIR / "iclr2027_metadata.json").open("w", encoding="utf-8") as handle:
@@ -418,14 +423,14 @@ def main(revision: str | None = None) -> None:
         for _, group in sorted_groups[:10]
     ]
     snapshot_md = [
-        "# ICLR 2027 public submission record",
+        "# ICLR 2027 decisions and accepted papers",
         "",
-        f"- **Source:** [{DATASET_ID}]({snapshot['source_url']})",
+        f"- **Source:** [{DATASET_ID}]({DATASET_URL}/tree/{metadata['sha']})",
         f"- **Source revision:** `{snapshot['source_revision']}`",
         f"- **Source last modified:** `{source_date_display}`",
         f"- **Public records:** {len(frame):,}",
         f"- **Analysis population:** {population_label} ({len(population):,})",
-        f"- **Decision status:** {decision_note}",
+        f"- **Selection:** {decision_note}",
         "",
         "## Status",
         "",

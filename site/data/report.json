@@ -1,6 +1,6 @@
 {
   "title": "ICLR Research Trends",
-  "subtitle": "Accepted-paper and public submission topic analysis across ICLR 2024–2027.",
+  "subtitle": "Research topics in accepted papers at ICLR 2024–2027.",
   "sourceRepository": "https://github.com/ZTCY/iclr-research-trends",
   "years": {
     "2024": {
@@ -6735,1686 +6735,1694 @@
     "2027": {
       "year": 2027,
       "label": "ICLR 2027",
-      "phase": "pre_decision",
-      "population": "active submissions",
-      "paperCount": 32951,
+      "phase": "accepted_papers",
+      "population": "accepted papers",
+      "paperCount": 10876,
       "publicRecords": 42762,
-      "sourceRevision": "9327bcfeb5c759588e93a604557e80a186d9e612",
-      "sourceDate": "2026-12-21 02:23 HKT",
-      "sourceUrl": "https://huggingface.co/datasets/nielsr/iclr-2027-reviews",
-      "sourceLicense": "CC BY 4.0",
-      "description": "Final decisions are scheduled for 2026-12-16 (AOE). This snapshot analyzes active submissions until acceptance labels appear.",
+      "sourceRevision": "063d1e8e2404221fee796fbeb90058763265818e",
+      "sourceDate": "2026-12-22 12:16 HKT",
+      "sourceUrl": "https://huggingface.co/datasets/ngocquanofficial/iclr2027-submissions",
+      "sourceLicense": "Mixed terms (OpenReview decisions: CC BY 4.0)",
+      "description": "Only Accept decisions enter the topic analysis. Conditional acceptances, withdrawals and rejections are excluded.",
       "status": [
         {
-          "label": "Withdrawn Submission",
+          "label": "Reject",
+          "count": 22056
+        },
+        {
+          "label": "Accept",
+          "count": 10876
+        },
+        {
+          "label": "Withdrawn",
           "count": 7561
         },
         {
-          "label": "Submission",
-          "count": 32951
+          "label": "Desk Rejected",
+          "count": 2250
         },
         {
-          "label": "Desk Rejected Submission",
-          "count": 2250
+          "label": "Conditional Accept",
+          "count": 19
         }
       ],
       "areas": [
         {
           "label": "foundation or frontier models, including LLMs",
-          "count": 5420,
-          "pct": 16.45
+          "count": 1797,
+          "pct": 16.52
         },
         {
           "label": "applications to computer vision, audio, language, and other modalities",
-          "count": 3698,
-          "pct": 11.22
-        },
-        {
-          "label": "alignment, fairness, safety, privacy, and societal considerations",
-          "count": 2585,
-          "pct": 7.84
-        },
-        {
-          "label": "datasets and benchmarks",
-          "count": 2448,
-          "pct": 7.43
+          "count": 1455,
+          "pct": 13.38
         },
         {
           "label": "generative models",
-          "count": 2154,
-          "pct": 6.54
+          "count": 926,
+          "pct": 8.51
         },
         {
-          "label": "reinforcement learning",
-          "count": 1921,
-          "pct": 5.83
+          "label": "datasets and benchmarks",
+          "count": 828,
+          "pct": 7.61
         },
         {
-          "label": "unsupervised, self-supervised, semi-supervised, and supervised representation learning",
-          "count": 1628,
-          "pct": 4.94
-        },
-        {
-          "label": "applications to physical sciences (physics, chemistry, biology, etc.)",
-          "count": 1584,
-          "pct": 4.81
+          "label": "alignment, fairness, safety, privacy, and societal considerations",
+          "count": 758,
+          "pct": 6.97
         },
         {
           "label": "applications to robotics, autonomy, planning",
-          "count": 1554,
-          "pct": 4.72
+          "count": 634,
+          "pct": 5.83
         },
         {
-          "label": "interpretability and explainable AI",
-          "count": 1409,
-          "pct": 4.28
+          "label": "reinforcement learning",
+          "count": 596,
+          "pct": 5.48
+        },
+        {
+          "label": "applications to physical sciences (physics, chemistry, biology, etc.)",
+          "count": 476,
+          "pct": 4.38
+        },
+        {
+          "label": "unsupervised, self-supervised, semi-supervised, and supervised representation learning",
+          "count": 469,
+          "pct": 4.31
         },
         {
           "label": "optimization",
-          "count": 1335,
-          "pct": 4.05
+          "count": 412,
+          "pct": 3.79
         },
         {
           "label": "learning theory",
-          "count": 1162,
-          "pct": 3.53
+          "count": 396,
+          "pct": 3.64
+        },
+        {
+          "label": "interpretability and explainable AI",
+          "count": 373,
+          "pct": 3.43
         },
         {
           "label": "learning on time series and dynamical systems",
-          "count": 931,
-          "pct": 2.83
+          "count": 248,
+          "pct": 2.28
         },
         {
           "label": "other topics in machine learning (i.e., none of the above)",
-          "count": 888,
-          "pct": 2.69
-        },
-        {
-          "label": "transfer learning, meta learning, and lifelong learning",
-          "count": 869,
-          "pct": 2.64
-        },
-        {
-          "label": "learning on graphs and other geometries & topologies",
-          "count": 769,
-          "pct": 2.33
+          "count": 242,
+          "pct": 2.23
         },
         {
           "label": "probabilistic methods (Bayesian methods, variational inference, sampling, UQ, etc.)",
-          "count": 737,
-          "pct": 2.24
+          "count": 234,
+          "pct": 2.15
+        },
+        {
+          "label": "learning on graphs and other geometries & topologies",
+          "count": 232,
+          "pct": 2.13
+        },
+        {
+          "label": "transfer learning, meta learning, and lifelong learning",
+          "count": 227,
+          "pct": 2.09
         },
         {
           "label": "applications to neuroscience & cognitive science",
-          "count": 577,
-          "pct": 1.75
+          "count": 206,
+          "pct": 1.89
         },
         {
           "label": "infrastructure, software libraries, hardware, systems, etc.",
-          "count": 570,
-          "pct": 1.73
+          "count": 186,
+          "pct": 1.71
         },
         {
           "label": "neurosymbolic & hybrid AI systems (physics-informed, logic & formal reasoning, etc.)",
-          "count": 441,
-          "pct": 1.34
+          "count": 109,
+          "pct": 1.0
         },
         {
           "label": "causal reasoning",
-          "count": 271,
-          "pct": 0.82
+          "count": 72,
+          "pct": 0.66
         }
       ],
       "keywords": [
         {
           "label": "large language models",
-          "count": 2516,
-          "pct": 7.64
+          "count": 821,
+          "pct": 7.55
         },
         {
           "label": "reinforcement learning",
-          "count": 1704,
-          "pct": 5.17
+          "count": 678,
+          "pct": 6.23
         },
         {
           "label": "llm agents",
-          "count": 1102,
-          "pct": 3.34
-        },
-        {
-          "label": "representation learning",
-          "count": 745,
-          "pct": 2.26
-        },
-        {
-          "label": "benchmark",
-          "count": 684,
-          "pct": 2.08
-        },
-        {
-          "label": "vision-language models",
-          "count": 681,
-          "pct": 2.07
+          "count": 354,
+          "pct": 3.25
         },
         {
           "label": "diffusion models",
-          "count": 641,
-          "pct": 1.95
+          "count": 276,
+          "pct": 2.54
         },
         {
-          "label": "mechanistic interpretability",
-          "count": 624,
-          "pct": 1.89
+          "label": "benchmark",
+          "count": 274,
+          "pct": 2.52
         },
         {
-          "label": "llm",
-          "count": 589,
-          "pct": 1.79
+          "label": "representation learning",
+          "count": 246,
+          "pct": 2.26
         },
         {
           "label": "flow matching",
-          "count": 553,
-          "pct": 1.68
+          "count": 241,
+          "pct": 2.22
         },
         {
-          "label": "interpretability",
-          "count": 456,
-          "pct": 1.38
+          "label": "vision-language models",
+          "count": 236,
+          "pct": 2.17
         },
         {
-          "label": "world models",
-          "count": 434,
-          "pct": 1.32
-        },
-        {
-          "label": "large language model",
-          "count": 433,
-          "pct": 1.31
-        },
-        {
-          "label": "continual learning",
-          "count": 357,
-          "pct": 1.08
-        },
-        {
-          "label": "knowledge distillation",
-          "count": 343,
-          "pct": 1.04
+          "label": "llm",
+          "count": 218,
+          "pct": 2.0
         },
         {
           "label": "multimodal large language models",
-          "count": 334,
-          "pct": 1.01
+          "count": 180,
+          "pct": 1.66
         },
         {
-          "label": "uncertainty quantification",
-          "count": 329,
-          "pct": 1.0
+          "label": "interpretability",
+          "count": 175,
+          "pct": 1.61
         },
         {
-          "label": "multi-agent systems",
-          "count": 327,
-          "pct": 0.99
+          "label": "mechanistic interpretability",
+          "count": 174,
+          "pct": 1.6
         },
         {
-          "label": "efficient inference",
-          "count": 319,
-          "pct": 0.97
+          "label": "large language model",
+          "count": 168,
+          "pct": 1.54
+        },
+        {
+          "label": "world models",
+          "count": 149,
+          "pct": 1.37
         },
         {
           "label": "on-policy distillation",
-          "count": 315,
-          "pct": 0.96
-        },
-        {
-          "label": "ai safety",
-          "count": 313,
-          "pct": 0.95
-        },
-        {
-          "label": "reasoning",
-          "count": 302,
-          "pct": 0.92
-        },
-        {
-          "label": "graph neural networks",
-          "count": 298,
-          "pct": 0.9
-        },
-        {
-          "label": "generative models",
-          "count": 287,
-          "pct": 0.87
-        },
-        {
-          "label": "self-supervised learning",
-          "count": 279,
-          "pct": 0.85
-        },
-        {
-          "label": "vision-language-action models",
-          "count": 267,
-          "pct": 0.81
-        },
-        {
-          "label": "retrieval-augmented generation",
-          "count": 260,
-          "pct": 0.79
-        },
-        {
-          "label": "post-training",
-          "count": 259,
-          "pct": 0.79
-        },
-        {
-          "label": "in-context learning",
-          "count": 247,
-          "pct": 0.75
-        },
-        {
-          "label": "evaluation",
-          "count": 243,
-          "pct": 0.74
-        },
-        {
-          "label": "agent memory",
-          "count": 242,
-          "pct": 0.73
+          "count": 146,
+          "pct": 1.34
         },
         {
           "label": "video generation",
-          "count": 235,
-          "pct": 0.71
+          "count": 141,
+          "pct": 1.3
         },
         {
-          "label": "llms",
-          "count": 231,
-          "pct": 0.7
+          "label": "efficient inference",
+          "count": 124,
+          "pct": 1.14
+        },
+        {
+          "label": "vision-language-action models",
+          "count": 121,
+          "pct": 1.11
+        },
+        {
+          "label": "continual learning",
+          "count": 119,
+          "pct": 1.09
+        },
+        {
+          "label": "generative models",
+          "count": 116,
+          "pct": 1.07
         },
         {
           "label": "robot learning",
-          "count": 229,
-          "pct": 0.69
+          "count": 112,
+          "pct": 1.03
         },
         {
-          "label": "language models",
-          "count": 224,
-          "pct": 0.68
+          "label": "ai safety",
+          "count": 110,
+          "pct": 1.01
         },
         {
-          "label": "federated learning",
-          "count": 223,
-          "pct": 0.68
+          "label": "post-training",
+          "count": 107,
+          "pct": 0.98
+        },
+        {
+          "label": "graph neural networks",
+          "count": 104,
+          "pct": 0.96
+        },
+        {
+          "label": "uncertainty quantification",
+          "count": 104,
+          "pct": 0.96
+        },
+        {
+          "label": "reasoning",
+          "count": 103,
+          "pct": 0.95
+        },
+        {
+          "label": "knowledge distillation",
+          "count": 102,
+          "pct": 0.94
+        },
+        {
+          "label": "self-supervised learning",
+          "count": 95,
+          "pct": 0.87
+        },
+        {
+          "label": "multi-agent systems",
+          "count": 94,
+          "pct": 0.86
         },
         {
           "label": "agent",
-          "count": 222,
-          "pct": 0.67
+          "count": 93,
+          "pct": 0.86
         },
         {
-          "label": "optimization",
-          "count": 213,
-          "pct": 0.65
+          "label": "llms",
+          "count": 84,
+          "pct": 0.77
         },
         {
-          "label": "parameter-efficient fine-tuning",
-          "count": 208,
-          "pct": 0.63
+          "label": "evaluation",
+          "count": 82,
+          "pct": 0.75
         },
         {
-          "label": "activation steering",
-          "count": 207,
-          "pct": 0.63
+          "label": "in-context learning",
+          "count": 81,
+          "pct": 0.74
         },
         {
-          "label": "agent evaluation",
-          "count": 201,
-          "pct": 0.61
+          "label": "image generation",
+          "count": 77,
+          "pct": 0.71
         },
         {
-          "label": "transformers",
-          "count": 198,
-          "pct": 0.6
-        },
-        {
-          "label": "scientific machine learning",
-          "count": 197,
-          "pct": 0.6
+          "label": "embodied ai",
+          "count": 76,
+          "pct": 0.7
         },
         {
           "label": "multimodal learning",
-          "count": 190,
-          "pct": 0.58
+          "count": 75,
+          "pct": 0.69
+        },
+        {
+          "label": "agent memory",
+          "count": 75,
+          "pct": 0.69
         },
         {
           "label": "benchmarking",
-          "count": 186,
-          "pct": 0.56
+          "count": 74,
+          "pct": 0.68
+        },
+        {
+          "label": "transformers",
+          "count": 73,
+          "pct": 0.67
+        },
+        {
+          "label": "diffusion language models",
+          "count": 73,
+          "pct": 0.67
+        },
+        {
+          "label": "autonomous driving",
+          "count": 72,
+          "pct": 0.66
+        },
+        {
+          "label": "world model",
+          "count": 69,
+          "pct": 0.63
         },
         {
           "label": "credit assignment",
-          "count": 186,
+          "count": 69,
+          "pct": 0.63
+        },
+        {
+          "label": "diffusion model",
+          "count": 68,
+          "pct": 0.63
+        },
+        {
+          "label": "speculative decoding",
+          "count": 67,
+          "pct": 0.62
+        },
+        {
+          "label": "quantization",
+          "count": 67,
+          "pct": 0.62
+        },
+        {
+          "label": "mixture-of-experts",
+          "count": 66,
+          "pct": 0.61
+        },
+        {
+          "label": "optimization",
+          "count": 66,
+          "pct": 0.61
+        },
+        {
+          "label": "robot manipulation",
+          "count": 65,
+          "pct": 0.6
+        },
+        {
+          "label": "test-time adaptation",
+          "count": 63,
+          "pct": 0.58
+        },
+        {
+          "label": "federated learning",
+          "count": 63,
+          "pct": 0.58
+        },
+        {
+          "label": "activation steering",
+          "count": 62,
+          "pct": 0.57
+        },
+        {
+          "label": "test-time scaling",
+          "count": 61,
           "pct": 0.56
         },
         {
-          "label": "llm-as-a-judge",
-          "count": 186,
+          "label": "generative modeling",
+          "count": 61,
           "pct": 0.56
         },
         {
           "label": "time series forecasting",
-          "count": 181,
+          "count": 60,
           "pct": 0.55
         },
         {
-          "label": "distribution shift",
-          "count": 179,
+          "label": "3d gaussian splatting",
+          "count": 60,
+          "pct": 0.55
+        },
+        {
+          "label": "coding agents",
+          "count": 59,
           "pct": 0.54
         },
         {
-          "label": "diffusion language models",
-          "count": 177,
-          "pct": 0.54
-        },
-        {
-          "label": "deep learning",
-          "count": 174,
+          "label": "agent evaluation",
+          "count": 58,
           "pct": 0.53
         },
         {
-          "label": "mixture-of-experts",
-          "count": 173,
+          "label": "reinforcement learning with verifiable rewards",
+          "count": 58,
           "pct": 0.53
         },
         {
-          "label": "tool use",
-          "count": 172,
-          "pct": 0.52
-        },
-        {
-          "label": "autonomous driving",
-          "count": 172,
-          "pct": 0.52
-        },
-        {
-          "label": "machine unlearning",
-          "count": 171,
-          "pct": 0.52
-        },
-        {
-          "label": "speculative decoding",
-          "count": 164,
-          "pct": 0.5
-        },
-        {
-          "label": "model compression",
-          "count": 164,
-          "pct": 0.5
-        },
-        {
-          "label": "quantization",
-          "count": 164,
-          "pct": 0.5
-        },
-        {
-          "label": "embodied ai",
-          "count": 164,
-          "pct": 0.5
-        },
-        {
-          "label": "llm evaluation",
-          "count": 159,
-          "pct": 0.48
-        },
-        {
-          "label": "optimal transport",
-          "count": 158,
-          "pct": 0.48
-        },
-        {
-          "label": "test-time adaptation",
-          "count": 156,
-          "pct": 0.47
+          "label": "robotics",
+          "count": 58,
+          "pct": 0.53
         },
         {
           "label": "foundation models",
-          "count": 156,
+          "count": 57,
+          "pct": 0.52
+        },
+        {
+          "label": "generalization",
+          "count": 56,
+          "pct": 0.51
+        },
+        {
+          "label": "agents",
+          "count": 56,
+          "pct": 0.51
+        },
+        {
+          "label": "alignment",
+          "count": 56,
+          "pct": 0.51
+        },
+        {
+          "label": "diffusion",
+          "count": 56,
+          "pct": 0.51
+        },
+        {
+          "label": "language models",
+          "count": 56,
+          "pct": 0.51
+        },
+        {
+          "label": "robotic manipulation",
+          "count": 55,
+          "pct": 0.51
+        },
+        {
+          "label": "optimal transport",
+          "count": 54,
+          "pct": 0.5
+        },
+        {
+          "label": "parameter-efficient fine-tuning",
+          "count": 54,
+          "pct": 0.5
+        },
+        {
+          "label": "sparse attention",
+          "count": 54,
+          "pct": 0.5
+        },
+        {
+          "label": "llm agent",
+          "count": 54,
+          "pct": 0.5
+        },
+        {
+          "label": "robustness",
+          "count": 53,
+          "pct": 0.49
+        },
+        {
+          "label": "model compression",
+          "count": 53,
+          "pct": 0.49
+        },
+        {
+          "label": "distribution shift",
+          "count": 53,
+          "pct": 0.49
+        },
+        {
+          "label": "deep learning",
+          "count": 53,
+          "pct": 0.49
+        },
+        {
+          "label": "scientific machine learning",
+          "count": 53,
+          "pct": 0.49
+        },
+        {
+          "label": "online learning",
+          "count": 52,
+          "pct": 0.48
+        },
+        {
+          "label": "retrieval-augmented generation",
+          "count": 52,
+          "pct": 0.48
+        },
+        {
+          "label": "on-policy self-distillation",
+          "count": 51,
           "pct": 0.47
         },
         {
           "label": "contrastive learning",
-          "count": 154,
-          "pct": 0.47
-        },
-        {
-          "label": "robustness",
-          "count": 151,
+          "count": 50,
           "pct": 0.46
         },
         {
-          "label": "evaluation methodology",
-          "count": 151,
-          "pct": 0.46
-        },
-        {
-          "label": "coding agents",
-          "count": 150,
-          "pct": 0.46
-        },
-        {
-          "label": "online learning",
-          "count": 149,
+          "label": "kv cache compression",
+          "count": 49,
           "pct": 0.45
         },
         {
-          "label": "test-time scaling",
-          "count": 146,
-          "pct": 0.44
-        },
-        {
-          "label": "diffusion model",
-          "count": 145,
-          "pct": 0.44
-        },
-        {
-          "label": "transfer learning",
-          "count": 144,
-          "pct": 0.44
-        },
-        {
-          "label": "generalization",
-          "count": 141,
-          "pct": 0.43
-        },
-        {
-          "label": "agents",
-          "count": 140,
-          "pct": 0.42
-        },
-        {
-          "label": "alignment",
-          "count": 140,
-          "pct": 0.42
-        },
-        {
           "label": "sparse autoencoders",
-          "count": 138,
+          "count": 46,
           "pct": 0.42
-        },
-        {
-          "label": "calibration",
-          "count": 137,
-          "pct": 0.42
-        },
-        {
-          "label": "world model",
-          "count": 135,
-          "pct": 0.41
-        },
-        {
-          "label": "low-rank adaptation",
-          "count": 134,
-          "pct": 0.41
-        },
-        {
-          "label": "diffusion",
-          "count": 132,
-          "pct": 0.4
-        },
-        {
-          "label": "post-training quantization",
-          "count": 131,
-          "pct": 0.4
-        },
-        {
-          "label": "ai for science",
-          "count": 130,
-          "pct": 0.39
-        },
-        {
-          "label": "mixture of experts",
-          "count": 130,
-          "pct": 0.39
-        },
-        {
-          "label": "robot manipulation",
-          "count": 129,
-          "pct": 0.39
-        },
-        {
-          "label": "reinforcement learning with verifiable rewards",
-          "count": 128,
-          "pct": 0.39
-        },
-        {
-          "label": "grpo",
-          "count": 127,
-          "pct": 0.39
-        },
-        {
-          "label": "conformal prediction",
-          "count": 126,
-          "pct": 0.38
-        },
-        {
-          "label": "sparse attention",
-          "count": 126,
-          "pct": 0.38
-        },
-        {
-          "label": "neural operators",
-          "count": 125,
-          "pct": 0.38
-        },
-        {
-          "label": "3d gaussian splatting",
-          "count": 125,
-          "pct": 0.38
-        },
-        {
-          "label": "lora",
-          "count": 123,
-          "pct": 0.37
         },
         {
           "label": "computer vision",
-          "count": 122,
-          "pct": 0.37
+          "count": 46,
+          "pct": 0.42
         },
         {
-          "label": "image generation",
-          "count": 122,
-          "pct": 0.37
+          "label": "post-training quantization",
+          "count": 45,
+          "pct": 0.41
+        },
+        {
+          "label": "llm evaluation",
+          "count": 45,
+          "pct": 0.41
+        },
+        {
+          "label": "spatial reasoning",
+          "count": 45,
+          "pct": 0.41
+        },
+        {
+          "label": "scaling laws",
+          "count": 45,
+          "pct": 0.41
+        },
+        {
+          "label": "3d reconstruction",
+          "count": 45,
+          "pct": 0.41
+        },
+        {
+          "label": "latent reasoning",
+          "count": 44,
+          "pct": 0.4
         },
         {
           "label": "causal inference",
-          "count": 122,
-          "pct": 0.37
+          "count": 44,
+          "pct": 0.4
         },
         {
-          "label": "selective prediction",
-          "count": 121,
-          "pct": 0.37
+          "label": "text-to-image generation",
+          "count": 44,
+          "pct": 0.4
+        },
+        {
+          "label": "pretraining",
+          "count": 44,
+          "pct": 0.4
+        },
+        {
+          "label": "neural operators",
+          "count": 43,
+          "pct": 0.4
+        },
+        {
+          "label": "world action models",
+          "count": 43,
+          "pct": 0.4
+        },
+        {
+          "label": "tool use",
+          "count": 43,
+          "pct": 0.4
+        },
+        {
+          "label": "image editing",
+          "count": 43,
+          "pct": 0.4
+        },
+        {
+          "label": "machine unlearning",
+          "count": 42,
+          "pct": 0.39
+        },
+        {
+          "label": "self-distillation",
+          "count": 42,
+          "pct": 0.39
+        },
+        {
+          "label": "video understanding",
+          "count": 42,
+          "pct": 0.39
+        },
+        {
+          "label": "llm post-training",
+          "count": 42,
+          "pct": 0.39
         },
         {
           "label": "imitation learning",
-          "count": 120,
-          "pct": 0.36
+          "count": 42,
+          "pct": 0.39
         },
         {
-          "label": "catastrophic forgetting",
-          "count": 120,
-          "pct": 0.36
+          "label": "generative model",
+          "count": 42,
+          "pct": 0.39
         },
         {
-          "label": "kv cache",
-          "count": 119,
-          "pct": 0.36
+          "label": "model merging",
+          "count": 41,
+          "pct": 0.38
         },
         {
-          "label": "mathematical reasoning",
-          "count": 119,
+          "label": "multimodal reasoning",
+          "count": 41,
+          "pct": 0.38
+        },
+        {
+          "label": "novel view synthesis",
+          "count": 41,
+          "pct": 0.38
+        },
+        {
+          "label": "conformal prediction",
+          "count": 41,
+          "pct": 0.38
+        },
+        {
+          "label": "distillation",
+          "count": 40,
+          "pct": 0.37
+        },
+        {
+          "label": "synthetic data",
+          "count": 40,
+          "pct": 0.37
+        },
+        {
+          "label": "grpo",
+          "count": 40,
+          "pct": 0.37
+        },
+        {
+          "label": "offline reinforcement learning",
+          "count": 40,
+          "pct": 0.37
+        },
+        {
+          "label": "learning theory",
+          "count": 39,
           "pct": 0.36
         },
         {
           "label": "supervised fine-tuning",
-          "count": 118,
+          "count": 39,
           "pct": 0.36
         },
         {
-          "label": "multi-agent reinforcement learning",
-          "count": 118,
+          "label": "muon",
+          "count": 39,
           "pct": 0.36
         },
         {
-          "label": "large language model agents",
-          "count": 117,
+          "label": "llm-as-a-judge",
+          "count": 39,
           "pct": 0.36
         },
         {
-          "label": "learning theory",
-          "count": 117,
-          "pct": 0.36
-        },
-        {
-          "label": "robotic manipulation",
-          "count": 117,
-          "pct": 0.36
-        },
-        {
-          "label": "llm agent",
-          "count": 117,
-          "pct": 0.36
-        },
-        {
-          "label": "robotics",
-          "count": 115,
+          "label": "kv cache",
+          "count": 38,
           "pct": 0.35
         },
         {
-          "label": "generative modeling",
-          "count": 114,
+          "label": "safety",
+          "count": 38,
           "pct": 0.35
         },
         {
-          "label": "memory",
-          "count": 114,
-          "pct": 0.35
-        },
-        {
-          "label": "adversarial robustness",
-          "count": 114,
-          "pct": 0.35
-        },
-        {
-          "label": "multimodal reasoning",
-          "count": 112,
+          "label": "visual grounding",
+          "count": 37,
           "pct": 0.34
-        },
-        {
-          "label": "training dynamics",
-          "count": 112,
-          "pct": 0.34
-        },
-        {
-          "label": "synthetic data",
-          "count": 112,
-          "pct": 0.34
-        },
-        {
-          "label": "identifiability",
-          "count": 112,
-          "pct": 0.34
-        },
-        {
-          "label": "llm safety",
-          "count": 111,
-          "pct": 0.34
-        },
-        {
-          "label": "long-term memory",
-          "count": 111,
-          "pct": 0.34
-        },
-        {
-          "label": "fine-tuning",
-          "count": 109,
-          "pct": 0.33
-        },
-        {
-          "label": "benchmarks",
-          "count": 109,
-          "pct": 0.33
-        },
-        {
-          "label": "code generation",
-          "count": 108,
-          "pct": 0.33
         },
         {
           "label": "differential privacy",
-          "count": 107,
-          "pct": 0.32
+          "count": 37,
+          "pct": 0.34
+        },
+        {
+          "label": "transfer learning",
+          "count": 37,
+          "pct": 0.34
+        },
+        {
+          "label": "llm reasoning",
+          "count": 37,
+          "pct": 0.34
+        },
+        {
+          "label": "efficiency",
+          "count": 36,
+          "pct": 0.33
         },
         {
           "label": "time series",
-          "count": 105,
-          "pct": 0.32
-        },
-        {
-          "label": "machine learning",
-          "count": 105,
-          "pct": 0.32
+          "count": 36,
+          "pct": 0.33
         },
         {
           "label": "transformer",
-          "count": 104,
+          "count": 36,
+          "pct": 0.33
+        },
+        {
+          "label": "training-free",
+          "count": 36,
+          "pct": 0.33
+        },
+        {
+          "label": "mixture of experts",
+          "count": 36,
+          "pct": 0.33
+        },
+        {
+          "label": "linear attention",
+          "count": 36,
+          "pct": 0.33
+        },
+        {
+          "label": "vlm",
+          "count": 36,
+          "pct": 0.33
+        },
+        {
+          "label": "geometric deep learning",
+          "count": 35,
           "pct": 0.32
         },
         {
-          "label": "video understanding",
-          "count": 103,
+          "label": "benchmarks",
+          "count": 35,
+          "pct": 0.32
+        },
+        {
+          "label": "lora",
+          "count": 35,
+          "pct": 0.32
+        },
+        {
+          "label": "ai for science",
+          "count": 35,
+          "pct": 0.32
+        },
+        {
+          "label": "rl",
+          "count": 34,
+          "pct": 0.31
+        },
+        {
+          "label": "chain-of-thought",
+          "count": 34,
+          "pct": 0.31
+        },
+        {
+          "label": "vla",
+          "count": 34,
+          "pct": 0.31
+        },
+        {
+          "label": "privacy",
+          "count": 34,
+          "pct": 0.31
+        },
+        {
+          "label": "rlvr",
+          "count": 34,
           "pct": 0.31
         },
         {
           "label": "data selection",
-          "count": 103,
+          "count": 34,
           "pct": 0.31
-        },
-        {
-          "label": "kv cache compression",
-          "count": 101,
-          "pct": 0.31
-        },
-        {
-          "label": "safety",
-          "count": 100,
-          "pct": 0.3
-        },
-        {
-          "label": "privacy",
-          "count": 100,
-          "pct": 0.3
-        },
-        {
-          "label": "spatial reasoning",
-          "count": 100,
-          "pct": 0.3
-        },
-        {
-          "label": "text-to-image generation",
-          "count": 100,
-          "pct": 0.3
-        },
-        {
-          "label": "representation geometry",
-          "count": 100,
-          "pct": 0.3
-        },
-        {
-          "label": "self-distillation",
-          "count": 97,
-          "pct": 0.29
-        },
-        {
-          "label": "anomaly detection",
-          "count": 97,
-          "pct": 0.29
-        },
-        {
-          "label": "offline reinforcement learning",
-          "count": 97,
-          "pct": 0.29
-        },
-        {
-          "label": "llm reasoning",
-          "count": 96,
-          "pct": 0.29
-        },
-        {
-          "label": "reproducibility",
-          "count": 96,
-          "pct": 0.29
-        },
-        {
-          "label": "geometric deep learning",
-          "count": 95,
-          "pct": 0.29
-        },
-        {
-          "label": "distillation",
-          "count": 95,
-          "pct": 0.29
-        },
-        {
-          "label": "chain-of-thought",
-          "count": 94,
-          "pct": 0.29
-        },
-        {
-          "label": "rlvr",
-          "count": 94,
-          "pct": 0.29
         },
         {
           "label": "preference optimization",
-          "count": 94,
-          "pct": 0.29
-        },
-        {
-          "label": "model merging",
-          "count": 94,
-          "pct": 0.29
-        },
-        {
-          "label": "scaling laws",
-          "count": 93,
-          "pct": 0.28
-        },
-        {
-          "label": "visual grounding",
-          "count": 92,
-          "pct": 0.28
-        },
-        {
-          "label": "agentic ai",
-          "count": 92,
-          "pct": 0.28
-        },
-        {
-          "label": "out-of-distribution generalization",
-          "count": 92,
-          "pct": 0.28
-        },
-        {
-          "label": "activation patching",
-          "count": 91,
-          "pct": 0.28
-        },
-        {
-          "label": "latent reasoning",
-          "count": 90,
-          "pct": 0.27
-        },
-        {
-          "label": "rl",
-          "count": 90,
-          "pct": 0.27
-        },
-        {
-          "label": "attention",
-          "count": 90,
-          "pct": 0.27
-        },
-        {
-          "label": "on-policy self-distillation",
-          "count": 88,
-          "pct": 0.27
-        },
-        {
-          "label": "self-evolving agents",
-          "count": 88,
-          "pct": 0.27
-        },
-        {
-          "label": "vlm",
-          "count": 87,
-          "pct": 0.26
-        },
-        {
-          "label": "reward hacking",
-          "count": 87,
-          "pct": 0.26
-        },
-        {
-          "label": "active learning",
-          "count": 86,
-          "pct": 0.26
-        },
-        {
-          "label": "linear attention",
-          "count": 86,
-          "pct": 0.26
-        },
-        {
-          "label": "inverse problems",
-          "count": 86,
-          "pct": 0.26
-        },
-        {
-          "label": "policy optimization",
-          "count": 86,
-          "pct": 0.26
+          "count": 34,
+          "pct": 0.31
         },
         {
           "label": "combinatorial optimization",
-          "count": 85,
+          "count": 34,
+          "pct": 0.31
+        },
+        {
+          "label": "memory",
+          "count": 34,
+          "pct": 0.31
+        },
+        {
+          "label": "attention",
+          "count": 33,
+          "pct": 0.3
+        },
+        {
+          "label": "multimodal agents",
+          "count": 33,
+          "pct": 0.3
+        },
+        {
+          "label": "mathematical reasoning",
+          "count": 33,
+          "pct": 0.3
+        },
+        {
+          "label": "adversarial robustness",
+          "count": 33,
+          "pct": 0.3
+        },
+        {
+          "label": "mllm",
+          "count": 33,
+          "pct": 0.3
+        },
+        {
+          "label": "multimodal large language model",
+          "count": 33,
+          "pct": 0.3
+        },
+        {
+          "label": "efficient llm inference",
+          "count": 33,
+          "pct": 0.3
+        },
+        {
+          "label": "catastrophic forgetting",
+          "count": 32,
+          "pct": 0.29
+        },
+        {
+          "label": "policy optimization",
+          "count": 32,
+          "pct": 0.29
+        },
+        {
+          "label": "inference acceleration",
+          "count": 31,
+          "pct": 0.29
+        },
+        {
+          "label": "multi-task learning",
+          "count": 31,
+          "pct": 0.29
+        },
+        {
+          "label": "fine-tuning",
+          "count": 31,
+          "pct": 0.29
+        },
+        {
+          "label": "inverse problems",
+          "count": 31,
+          "pct": 0.29
+        },
+        {
+          "label": "discrete diffusion",
+          "count": 30,
+          "pct": 0.28
+        },
+        {
+          "label": "agentic reinforcement learning",
+          "count": 30,
+          "pct": 0.28
+        },
+        {
+          "label": "code generation",
+          "count": 30,
+          "pct": 0.28
+        },
+        {
+          "label": "3d generation",
+          "count": 30,
+          "pct": 0.28
+        },
+        {
+          "label": "safety alignment",
+          "count": 29,
+          "pct": 0.27
+        },
+        {
+          "label": "bayesian optimization",
+          "count": 29,
+          "pct": 0.27
+        },
+        {
+          "label": "planning",
+          "count": 29,
+          "pct": 0.27
+        },
+        {
+          "label": "sample complexity",
+          "count": 29,
+          "pct": 0.27
+        },
+        {
+          "label": "low-rank adaptation",
+          "count": 29,
+          "pct": 0.27
+        },
+        {
+          "label": "multi-agent reinforcement learning",
+          "count": 29,
+          "pct": 0.27
+        },
+        {
+          "label": "calibration",
+          "count": 28,
           "pct": 0.26
         },
         {
-          "label": "benchmark evaluation",
-          "count": 85,
+          "label": "looped transformers",
+          "count": 28,
           "pct": 0.26
         },
         {
-          "label": "agent safety",
-          "count": 85,
+          "label": "multi-agent system",
+          "count": 28,
           "pct": 0.26
         },
         {
-          "label": "test-time compute",
-          "count": 84,
+          "label": "long-term memory",
+          "count": 28,
+          "pct": 0.26
+        },
+        {
+          "label": "exploration",
+          "count": 28,
+          "pct": 0.26
+        },
+        {
+          "label": "self-evolving agents",
+          "count": 28,
+          "pct": 0.26
+        },
+        {
+          "label": "tabular foundation models",
+          "count": 28,
+          "pct": 0.26
+        },
+        {
+          "label": "long-context inference",
+          "count": 27,
           "pct": 0.25
         },
         {
-          "label": "jepa",
-          "count": 84,
+          "label": "large language model agents",
+          "count": 27,
           "pct": 0.25
         },
         {
-          "label": "spiking neural networks",
-          "count": 83,
+          "label": "preference learning",
+          "count": 27,
           "pct": 0.25
         },
         {
           "label": "ai agents",
-          "count": 83,
+          "count": 27,
           "pct": 0.25
         },
         {
-          "label": "pretraining",
-          "count": 83,
+          "label": "spiking neural networks",
+          "count": 27,
           "pct": 0.25
         },
         {
-          "label": "multi-task learning",
-          "count": 82,
+          "label": "jepa",
+          "count": 27,
           "pct": 0.25
         },
         {
-          "label": "domain adaptation",
-          "count": 81,
-          "pct": 0.25
+          "label": "visual reasoning",
+          "count": 26,
+          "pct": 0.24
         },
         {
-          "label": "muon",
-          "count": 81,
-          "pct": 0.25
+          "label": "explainability",
+          "count": 26,
+          "pct": 0.24
+        },
+        {
+          "label": "agent safety",
+          "count": 26,
+          "pct": 0.24
+        },
+        {
+          "label": "identifiability",
+          "count": 26,
+          "pct": 0.24
+        },
+        {
+          "label": "agentic rl",
+          "count": 26,
+          "pct": 0.24
+        },
+        {
+          "label": "multimodal",
+          "count": 26,
+          "pct": 0.24
+        },
+        {
+          "label": "curriculum learning",
+          "count": 26,
+          "pct": 0.24
+        },
+        {
+          "label": "variational inference",
+          "count": 25,
+          "pct": 0.23
+        },
+        {
+          "label": "fairness",
+          "count": 25,
+          "pct": 0.23
+        },
+        {
+          "label": "reward hacking",
+          "count": 25,
+          "pct": 0.23
+        },
+        {
+          "label": "gaussian splatting",
+          "count": 25,
+          "pct": 0.23
+        },
+        {
+          "label": "representation geometry",
+          "count": 25,
+          "pct": 0.23
         },
         {
           "label": "dynamical systems",
-          "count": 81,
-          "pct": 0.25
+          "count": 25,
+          "pct": 0.23
         },
         {
-          "label": "tabular foundation models",
-          "count": 80,
-          "pct": 0.24
+          "label": "world action model",
+          "count": 25,
+          "pct": 0.23
         },
         {
-          "label": "llm post-training",
-          "count": 80,
-          "pct": 0.24
-        },
-        {
-          "label": "generative model",
-          "count": 80,
-          "pct": 0.24
-        },
-        {
-          "label": "planning",
-          "count": 80,
-          "pct": 0.24
-        },
-        {
-          "label": "explainable ai",
-          "count": 79,
-          "pct": 0.24
-        },
-        {
-          "label": "agentic reinforcement learning",
-          "count": 77,
+          "label": "vision language models",
+          "count": 25,
           "pct": 0.23
         },
         {
           "label": "vision transformers",
-          "count": 77,
+          "count": 25,
           "pct": 0.23
         },
         {
-          "label": "bayesian optimization",
-          "count": 77,
+          "label": "machine learning",
+          "count": 25,
           "pct": 0.23
         },
         {
-          "label": "causal interventions",
-          "count": 75,
+          "label": "causal discovery",
+          "count": 25,
           "pct": 0.23
         },
         {
-          "label": "model selection",
-          "count": 75,
+          "label": "remote sensing",
+          "count": 25,
           "pct": 0.23
         },
         {
-          "label": "efficiency",
-          "count": 75,
+          "label": "long-horizon tasks",
+          "count": 25,
           "pct": 0.23
         },
         {
-          "label": "training-free",
-          "count": 75,
-          "pct": 0.23
-        },
-        {
-          "label": "recursive self-improvement",
-          "count": 74,
+          "label": "sampling",
+          "count": 24,
           "pct": 0.22
         },
         {
-          "label": "multi-objective optimization",
-          "count": 74,
+          "label": "information retrieval",
+          "count": 24,
           "pct": 0.22
         },
         {
-          "label": "novel view synthesis",
-          "count": 73,
+          "label": "anomaly detection",
+          "count": 24,
           "pct": 0.22
         },
         {
-          "label": "multimodal agents",
-          "count": 73,
+          "label": "test-time training",
+          "count": 24,
           "pct": 0.22
         },
         {
-          "label": "model-based reinforcement learning",
-          "count": 73,
+          "label": "coding agent",
+          "count": 24,
           "pct": 0.22
-        },
-        {
-          "label": "uncertainty estimation",
-          "count": 72,
-          "pct": 0.22
-        },
-        {
-          "label": "adaptive computation",
-          "count": 72,
-          "pct": 0.22
-        },
-        {
-          "label": "curriculum learning",
-          "count": 72,
-          "pct": 0.22
-        },
-        {
-          "label": "vla",
-          "count": 71,
-          "pct": 0.22
-        },
-        {
-          "label": "model evaluation",
-          "count": 71,
-          "pct": 0.22
-        },
-        {
-          "label": "prompt injection",
-          "count": 70,
-          "pct": 0.21
-        },
-        {
-          "label": "safety alignment",
-          "count": 70,
-          "pct": 0.21
-        },
-        {
-          "label": "long-context inference",
-          "count": 70,
-          "pct": 0.21
-        },
-        {
-          "label": "sample complexity",
-          "count": 70,
-          "pct": 0.21
-        },
-        {
-          "label": "efficient llm inference",
-          "count": 69,
-          "pct": 0.21
-        },
-        {
-          "label": "preference learning",
-          "count": 69,
-          "pct": 0.21
-        },
-        {
-          "label": "inference acceleration",
-          "count": 69,
-          "pct": 0.21
-        },
-        {
-          "label": "eeg",
-          "count": 69,
-          "pct": 0.21
         },
         {
           "label": "shortcut learning",
-          "count": 68,
+          "count": 24,
+          "pct": 0.22
+        },
+        {
+          "label": "harness",
+          "count": 24,
+          "pct": 0.22
+        },
+        {
+          "label": "agent skills",
+          "count": 24,
+          "pct": 0.22
+        },
+        {
+          "label": "recursive self-improvement",
+          "count": 24,
+          "pct": 0.22
+        },
+        {
+          "label": "llm safety",
+          "count": 23,
+          "pct": 0.21
+        },
+        {
+          "label": "dataset",
+          "count": 23,
+          "pct": 0.21
+        },
+        {
+          "label": "domain generalization",
+          "count": 23,
+          "pct": 0.21
+        },
+        {
+          "label": "active learning",
+          "count": 23,
+          "pct": 0.21
+        },
+        {
+          "label": "diffusion transformers",
+          "count": 23,
+          "pct": 0.21
+        },
+        {
+          "label": "meta-learning",
+          "count": 23,
+          "pct": 0.21
+        },
+        {
+          "label": "long-horizon agents",
+          "count": 23,
+          "pct": 0.21
+        },
+        {
+          "label": "autoregressive video generation",
+          "count": 23,
+          "pct": 0.21
+        },
+        {
+          "label": "learning dynamics",
+          "count": 23,
+          "pct": 0.21
+        },
+        {
+          "label": "agentic ai",
+          "count": 23,
+          "pct": 0.21
+        },
+        {
+          "label": "unified multimodal models",
+          "count": 23,
           "pct": 0.21
         },
         {
           "label": "retrieval",
-          "count": 68,
-          "pct": 0.21
-        },
-        {
-          "label": "3d reconstruction",
-          "count": 67,
+          "count": 22,
           "pct": 0.2
         },
         {
-          "label": "long-horizon agents",
-          "count": 67,
+          "label": "agent harness",
+          "count": 22,
           "pct": 0.2
         },
         {
-          "label": "datasets and benchmarks",
-          "count": 67,
+          "label": "few-step generation",
+          "count": 22,
           "pct": 0.2
         },
         {
-          "label": "scientific discovery",
-          "count": 67,
+          "label": "parallel decoding",
+          "count": 22,
           "pct": 0.2
         },
         {
-          "label": "dataset",
-          "count": 66,
+          "label": "model selection",
+          "count": 22,
           "pct": 0.2
         },
         {
-          "label": "agent skills",
-          "count": 66,
+          "label": "out-of-distribution generalization",
+          "count": 22,
           "pct": 0.2
         },
         {
-          "label": "time-series forecasting",
-          "count": 66,
+          "label": "foundation model",
+          "count": 22,
           "pct": 0.2
         },
         {
-          "label": "causal intervention",
-          "count": 65,
+          "label": "memorization",
+          "count": 22,
           "pct": 0.2
         },
         {
-          "label": "tool-using agents",
-          "count": 65,
+          "label": "reasoning models",
+          "count": 22,
           "pct": 0.2
         },
         {
-          "label": "causal discovery",
-          "count": 65,
+          "label": "adaptive computation",
+          "count": 22,
+          "pct": 0.2
+        },
+        {
+          "label": "test-time compute",
+          "count": 22,
+          "pct": 0.2
+        },
+        {
+          "label": "vision-language model",
+          "count": 22,
+          "pct": 0.2
+        },
+        {
+          "label": "video diffusion models",
+          "count": 22,
+          "pct": 0.2
+        },
+        {
+          "label": "language modeling",
+          "count": 22,
+          "pct": 0.2
+        },
+        {
+          "label": "prompt injection",
+          "count": 22,
           "pct": 0.2
         },
         {
           "label": "information theory",
-          "count": 65,
-          "pct": 0.2
-        },
-        {
-          "label": "test-time training",
-          "count": 64,
+          "count": 21,
           "pct": 0.19
         },
         {
-          "label": "vision language models",
-          "count": 63,
+          "label": "large vision-language models",
+          "count": 21,
           "pct": 0.19
         },
         {
-          "label": "compositional generalization",
-          "count": 63,
+          "label": "time series foundation models",
+          "count": 21,
           "pct": 0.19
         },
         {
-          "label": "reasoning models",
-          "count": 63,
-          "pct": 0.19
-        },
-        {
-          "label": "multi-agent system",
-          "count": 63,
-          "pct": 0.19
-        },
-        {
-          "label": "partial differential equations",
-          "count": 63,
-          "pct": 0.19
-        },
-        {
-          "label": "world action models",
-          "count": 62,
-          "pct": 0.19
-        },
-        {
-          "label": "mllm",
-          "count": 62,
-          "pct": 0.19
-        },
-        {
-          "label": "representation analysis",
-          "count": 62,
-          "pct": 0.19
-        },
-        {
-          "label": "language modeling",
-          "count": 62,
-          "pct": 0.19
-        },
-        {
-          "label": "discrete diffusion",
-          "count": 62,
-          "pct": 0.19
-        },
-        {
-          "label": "exploration",
-          "count": 62,
-          "pct": 0.19
-        },
-        {
-          "label": "agent security",
-          "count": 62,
+          "label": "unsupervised learning",
+          "count": 21,
           "pct": 0.19
         },
         {
           "label": "llm serving",
-          "count": 61,
+          "count": 21,
           "pct": 0.19
         },
         {
-          "label": "prompt optimization",
-          "count": 61,
+          "label": "scientific discovery",
+          "count": 21,
           "pct": 0.19
         },
         {
-          "label": "learning dynamics",
-          "count": 61,
+          "label": "spatial intelligence",
+          "count": 21,
           "pct": 0.19
-        },
-        {
-          "label": "state space models",
-          "count": 61,
-          "pct": 0.19
-        },
-        {
-          "label": "agent harness",
-          "count": 61,
-          "pct": 0.19
-        },
-        {
-          "label": "graph representation learning",
-          "count": 61,
-          "pct": 0.19
-        },
-        {
-          "label": "image editing",
-          "count": 60,
-          "pct": 0.18
-        },
-        {
-          "label": "multimodal",
-          "count": 59,
-          "pct": 0.18
-        },
-        {
-          "label": "recommender systems",
-          "count": 59,
-          "pct": 0.18
-        },
-        {
-          "label": "graph neural network",
-          "count": 59,
-          "pct": 0.18
-        },
-        {
-          "label": "harness",
-          "count": 59,
-          "pct": 0.18
-        },
-        {
-          "label": "looped transformers",
-          "count": 59,
-          "pct": 0.18
-        },
-        {
-          "label": "remote sensing",
-          "count": 59,
-          "pct": 0.18
-        },
-        {
-          "label": "fairness",
-          "count": 58,
-          "pct": 0.18
-        },
-        {
-          "label": "information retrieval",
-          "count": 58,
-          "pct": 0.18
         },
         {
           "label": "multi-agent",
-          "count": 58,
-          "pct": 0.18
+          "count": 21,
+          "pct": 0.19
         },
         {
-          "label": "agentic rl",
-          "count": 58,
-          "pct": 0.18
+          "label": "training dynamics",
+          "count": 21,
+          "pct": 0.19
         },
         {
-          "label": "stochastic optimization",
-          "count": 58,
-          "pct": 0.18
+          "label": "training-free inference",
+          "count": 21,
+          "pct": 0.19
         },
         {
-          "label": "representation engineering",
-          "count": 58,
-          "pct": 0.18
+          "label": "visual question answering",
+          "count": 21,
+          "pct": 0.19
         },
         {
-          "label": "memorization",
-          "count": 58,
-          "pct": 0.18
-        },
-        {
-          "label": "domain generalization",
-          "count": 58,
-          "pct": 0.18
-        },
-        {
-          "label": "probabilistic forecasting",
-          "count": 58,
-          "pct": 0.18
-        },
-        {
-          "label": "meta-learning",
-          "count": 58,
-          "pct": 0.18
-        },
-        {
-          "label": "formal verification",
-          "count": 58,
-          "pct": 0.18
+          "label": "streaming video understanding",
+          "count": 21,
+          "pct": 0.19
         },
         {
           "label": "representation alignment",
-          "count": 57,
+          "count": 20,
+          "pct": 0.18
+        },
+        {
+          "label": "multi-objective optimization",
+          "count": 20,
+          "pct": 0.18
+        },
+        {
+          "label": "long context",
+          "count": 20,
+          "pct": 0.18
+        },
+        {
+          "label": "world-action models",
+          "count": 20,
+          "pct": 0.18
+        },
+        {
+          "label": "evaluation methodology",
+          "count": 20,
+          "pct": 0.18
+        },
+        {
+          "label": "neuroscience",
+          "count": 20,
+          "pct": 0.18
+        },
+        {
+          "label": "activation patching",
+          "count": 20,
+          "pct": 0.18
+        },
+        {
+          "label": "reward modeling",
+          "count": 20,
+          "pct": 0.18
+        },
+        {
+          "label": "implicit bias",
+          "count": 20,
+          "pct": 0.18
+        },
+        {
+          "label": "model evaluation",
+          "count": 20,
+          "pct": 0.18
+        },
+        {
+          "label": "partial differential equations",
+          "count": 20,
+          "pct": 0.18
+        },
+        {
+          "label": "video world models",
+          "count": 20,
+          "pct": 0.18
+        },
+        {
+          "label": "domain adaptation",
+          "count": 20,
+          "pct": 0.18
+        },
+        {
+          "label": "long video generation",
+          "count": 20,
+          "pct": 0.18
+        },
+        {
+          "label": "tool-using agents",
+          "count": 20,
+          "pct": 0.18
+        },
+        {
+          "label": "tokenization",
+          "count": 19,
           "pct": 0.17
         },
         {
-          "label": "direct preference optimization",
-          "count": 57,
+          "label": "graph neural network",
+          "count": 19,
           "pct": 0.17
         },
         {
-          "label": "diffusion transformers",
-          "count": 56,
+          "label": "bayesian inference",
+          "count": 19,
           "pct": 0.17
         },
         {
-          "label": "few-shot learning",
-          "count": 56,
-          "pct": 0.17
-        },
-        {
-          "label": "vision-language model",
-          "count": 56,
-          "pct": 0.17
-        },
-        {
-          "label": "multimodal large language model",
-          "count": 56,
-          "pct": 0.17
-        },
-        {
-          "label": "personalization",
-          "count": 56,
-          "pct": 0.17
-        },
-        {
-          "label": "operator learning",
-          "count": 56,
-          "pct": 0.17
-        },
-        {
-          "label": "counterfactual evaluation",
-          "count": 56,
-          "pct": 0.17
-        },
-        {
-          "label": "game theory",
-          "count": 56,
-          "pct": 0.17
-        },
-        {
-          "label": "hallucination",
-          "count": 55,
-          "pct": 0.17
-        },
-        {
-          "label": "visual reasoning",
-          "count": 55,
-          "pct": 0.17
-        },
-        {
-          "label": "gui agents",
-          "count": 55,
-          "pct": 0.17
-        },
-        {
-          "label": "self-improvement",
-          "count": 55,
-          "pct": 0.17
-        },
-        {
-          "label": "recurrent neural networks",
-          "count": 55,
+          "label": "dexterous manipulation",
+          "count": 19,
           "pct": 0.17
         },
         {
           "label": "multimodal representation learning",
-          "count": 54,
-          "pct": 0.16
+          "count": 19,
+          "pct": 0.17
         },
         {
-          "label": "synthetic data generation",
-          "count": 53,
-          "pct": 0.16
+          "label": "model-based reinforcement learning",
+          "count": 19,
+          "pct": 0.17
         },
         {
-          "label": "explainability",
-          "count": 53,
-          "pct": 0.16
+          "label": "representation engineering",
+          "count": 19,
+          "pct": 0.17
         },
         {
-          "label": "symbolic regression",
-          "count": 53,
-          "pct": 0.16
+          "label": "graph representation learning",
+          "count": 19,
+          "pct": 0.17
         },
         {
-          "label": "abstention",
-          "count": 53,
-          "pct": 0.16
+          "label": "state space models",
+          "count": 19,
+          "pct": 0.17
         },
         {
-          "label": "coding agent",
-          "count": 53,
-          "pct": 0.16
-        },
-        {
-          "label": "hallucination detection",
-          "count": 53,
-          "pct": 0.16
-        },
-        {
-          "label": "context compression",
-          "count": 53,
-          "pct": 0.16
-        },
-        {
-          "label": "verification",
-          "count": 52,
-          "pct": 0.16
-        },
-        {
-          "label": "language agents",
-          "count": 52,
-          "pct": 0.16
-        },
-        {
-          "label": "context management",
-          "count": 52,
-          "pct": 0.16
-        },
-        {
-          "label": "unsupervised learning",
-          "count": 52,
-          "pct": 0.16
-        },
-        {
-          "label": "linear probing",
-          "count": 52,
-          "pct": 0.16
-        },
-        {
-          "label": "protein language models",
-          "count": 52,
-          "pct": 0.16
-        },
-        {
-          "label": "parameter-efficient adaptation",
-          "count": 51,
-          "pct": 0.15
-        },
-        {
-          "label": "reward modeling",
-          "count": 51,
-          "pct": 0.15
-        },
-        {
-          "label": "instruction following",
-          "count": 51,
-          "pct": 0.15
-        },
-        {
-          "label": "clip",
-          "count": 51,
-          "pct": 0.15
-        },
-        {
-          "label": "bayesian inference",
-          "count": 51,
-          "pct": 0.15
-        },
-        {
-          "label": "gaussian splatting",
-          "count": 50,
-          "pct": 0.15
-        },
-        {
-          "label": "large vision-language models",
-          "count": 50,
-          "pct": 0.15
-        },
-        {
-          "label": "language model",
-          "count": 49,
-          "pct": 0.15
-        },
-        {
-          "label": "llm inference",
-          "count": 49,
-          "pct": 0.15
-        },
-        {
-          "label": "foundation model",
-          "count": 49,
-          "pct": 0.15
-        },
-        {
-          "label": "sampling",
-          "count": 49,
-          "pct": 0.15
-        },
-        {
-          "label": "language model agents",
-          "count": 49,
-          "pct": 0.15
-        },
-        {
-          "label": "generative recommendation",
-          "count": 48,
-          "pct": 0.15
-        },
-        {
-          "label": "streaming video understanding",
-          "count": 48,
-          "pct": 0.15
-        },
-        {
-          "label": "3d generation",
-          "count": 48,
-          "pct": 0.15
-        },
-        {
-          "label": "long-horizon tasks",
-          "count": 48,
-          "pct": 0.15
-        },
-        {
-          "label": "few-step generation",
-          "count": 47,
-          "pct": 0.14
-        },
-        {
-          "label": "chain-of-thought reasoning",
-          "count": 47,
-          "pct": 0.14
-        },
-        {
-          "label": "neural combinatorial optimization",
-          "count": 47,
-          "pct": 0.14
-        },
-        {
-          "label": "inference efficiency",
-          "count": 46,
-          "pct": 0.14
+          "label": "agent security",
+          "count": 19,
+          "pct": 0.17
         },
         {
           "label": "compression",
-          "count": 46,
-          "pct": 0.14
+          "count": 19,
+          "pct": 0.17
         },
         {
-          "label": "multi-hop question answering",
-          "count": 46,
-          "pct": 0.14
+          "label": "benchmark evaluation",
+          "count": 19,
+          "pct": 0.17
         },
         {
-          "label": "model editing",
-          "count": 46,
-          "pct": 0.14
+          "label": "stochastic optimization",
+          "count": 19,
+          "pct": 0.17
+        },
+        {
+          "label": "explainable ai",
+          "count": 19,
+          "pct": 0.17
+        },
+        {
+          "label": "self-improvement",
+          "count": 19,
+          "pct": 0.17
+        },
+        {
+          "label": "pruning",
+          "count": 18,
+          "pct": 0.17
+        },
+        {
+          "label": "gui agents",
+          "count": 18,
+          "pct": 0.17
+        },
+        {
+          "label": "diffusion transformer",
+          "count": 18,
+          "pct": 0.17
+        },
+        {
+          "label": "controllable generation",
+          "count": 18,
+          "pct": 0.17
+        },
+        {
+          "label": "diffusion language model",
+          "count": 18,
+          "pct": 0.17
+        },
+        {
+          "label": "eeg",
+          "count": 18,
+          "pct": 0.17
+        },
+        {
+          "label": "goal-conditioned reinforcement learning",
+          "count": 18,
+          "pct": 0.17
+        },
+        {
+          "label": "operator learning",
+          "count": 18,
+          "pct": 0.17
+        },
+        {
+          "label": "formal verification",
+          "count": 18,
+          "pct": 0.17
+        },
+        {
+          "label": "ai-generated image detection",
+          "count": 18,
+          "pct": 0.17
+        },
+        {
+          "label": "inference-time scaling",
+          "count": 18,
+          "pct": 0.17
+        },
+        {
+          "label": "instruction following",
+          "count": 18,
+          "pct": 0.17
+        },
+        {
+          "label": "clip",
+          "count": 18,
+          "pct": 0.17
+        },
+        {
+          "label": "spatial transcriptomics",
+          "count": 18,
+          "pct": 0.17
+        },
+        {
+          "label": "neural decoding",
+          "count": 18,
+          "pct": 0.17
+        },
+        {
+          "label": "process reward models",
+          "count": 18,
+          "pct": 0.17
+        },
+        {
+          "label": "efficient training",
+          "count": 18,
+          "pct": 0.17
+        },
+        {
+          "label": "ai alignment",
+          "count": 18,
+          "pct": 0.17
+        },
+        {
+          "label": "datasets and benchmarks",
+          "count": 18,
+          "pct": 0.17
+        },
+        {
+          "label": "computer-use agents",
+          "count": 17,
+          "pct": 0.16
+        },
+        {
+          "label": "long video understanding",
+          "count": 17,
+          "pct": 0.16
+        },
+        {
+          "label": "feature learning",
+          "count": 17,
+          "pct": 0.16
+        },
+        {
+          "label": "reward model",
+          "count": 17,
+          "pct": 0.16
+        },
+        {
+          "label": "fmri",
+          "count": 17,
+          "pct": 0.16
+        },
+        {
+          "label": "generative recommendation",
+          "count": 17,
+          "pct": 0.16
+        },
+        {
+          "label": "steering",
+          "count": 17,
+          "pct": 0.16
+        },
+        {
+          "label": "contextual bandits",
+          "count": 17,
+          "pct": 0.16
         }
       ],
       "groups": [
         {
           "id": "LLM_General",
           "label": "LLM (General)",
-          "hits": 4104,
+          "hits": 1383,
           "keywords": [
             {
               "keyword": "large language model",
-              "count": 433
+              "count": 168
             },
             {
               "keyword": "large language models",
-              "count": 2516
+              "count": 821
             },
             {
               "keyword": "llm",
-              "count": 589
+              "count": 218
             },
             {
               "keyword": "llms",
-              "count": 231
+              "count": 84
             },
             {
               "keyword": "language model",
-              "count": 49
+              "count": 14
             }
           ]
         },
         {
           "id": "Reinforcement_Learning",
           "label": "Reinforcement Learning & RLHF",
-          "hits": 2168,
+          "hits": 850,
           "keywords": [
             {
               "keyword": "reinforcement learning",
-              "count": 1704
+              "count": 678
             },
             {
               "keyword": "rl",
-              "count": 90
+              "count": 34
             },
             {
               "keyword": "rlhf",
-              "count": 37
+              "count": 11
             },
             {
               "keyword": "ppo",
-              "count": 16
+              "count": 4
             },
             {
               "keyword": "preference",
@@ -8423,321 +8431,252 @@
           ]
         },
         {
-          "id": "Agents_ToolUse",
-          "label": "Agents / Tool Use",
-          "hits": 1838,
+          "id": "Diffusion_Flow",
+          "label": "Diffusion & Flow Models",
+          "hits": 684,
           "keywords": [
             {
-              "keyword": "agent",
-              "count": 222
+              "keyword": "diffusion",
+              "count": 56
             },
             {
-              "keyword": "agents",
-              "count": 140
+              "keyword": "diffusion model",
+              "count": 68
             },
             {
-              "keyword": "multi-agent",
-              "count": 58
+              "keyword": "diffusion models",
+              "count": 276
             },
             {
-              "keyword": "tool use",
-              "count": 172
+              "keyword": "flow matching",
+              "count": 241
             },
             {
-              "keyword": "tool-using",
-              "count": 1
+              "keyword": "rectified flow",
+              "count": 11
             }
           ]
         },
         {
-          "id": "Diffusion_Flow",
-          "label": "Diffusion & Flow Models",
-          "hits": 1562,
+          "id": "Agents_ToolUse",
+          "label": "Agents / Tool Use",
+          "hits": 631,
           "keywords": [
             {
-              "keyword": "diffusion",
-              "count": 132
+              "keyword": "agent",
+              "count": 93
             },
             {
-              "keyword": "diffusion model",
-              "count": 145
+              "keyword": "agents",
+              "count": 56
             },
             {
-              "keyword": "diffusion models",
-              "count": 641
-            },
-            {
-              "keyword": "flow matching",
-              "count": 553
-            },
-            {
-              "keyword": "rectified flow",
+              "keyword": "multi-agent",
               "count": 21
+            },
+            {
+              "keyword": "tool use",
+              "count": 43
+            },
+            {
+              "keyword": "tool learning",
+              "count": 2
             }
           ]
         },
         {
           "id": "Efficient_Inference",
           "label": "Efficient Training & Inference",
-          "hits": 1372,
+          "hits": 502,
           "keywords": [
             {
               "keyword": "efficient",
-              "count": 9
+              "count": 3
             },
             {
               "keyword": "efficiency",
-              "count": 75
+              "count": 36
             },
             {
               "keyword": "compression",
-              "count": 46
+              "count": 19
             },
             {
               "keyword": "pruning",
-              "count": 42
+              "count": 18
             },
             {
               "keyword": "quantization",
-              "count": 164
-            }
-          ]
-        },
-        {
-          "id": "Interpretability",
-          "label": "Interpretability",
-          "hits": 1157,
-          "keywords": [
-            {
-              "keyword": "interpretability",
-              "count": 456
-            },
-            {
-              "keyword": "mechanistic interpretability",
-              "count": 624
-            },
-            {
-              "keyword": "explainability",
-              "count": 53
-            },
-            {
-              "keyword": "attribution",
-              "count": 24
+              "count": 67
             }
           ]
         },
         {
           "id": "Multimodal_VLM",
           "label": "Multimodal / Vision-Language",
-          "hits": 1137,
+          "hits": 420,
           "keywords": [
             {
               "keyword": "multimodal",
-              "count": 59
-            },
-            {
-              "keyword": "vision-language",
-              "count": 3
+              "count": 26
             },
             {
               "keyword": "vlm",
-              "count": 87
+              "count": 36
             },
             {
               "keyword": "vision-language model",
-              "count": 56
+              "count": 22
             },
             {
               "keyword": "vision-language models",
-              "count": 681
+              "count": 236
+            },
+            {
+              "keyword": "vision language model",
+              "count": 12
             }
           ]
         },
         {
-          "id": "Alignment_Safety",
-          "label": "Alignment / Safety",
-          "hits": 1034,
+          "id": "Interpretability",
+          "label": "Interpretability",
+          "hits": 384,
           "keywords": [
             {
-              "keyword": "alignment",
-              "count": 140
+              "keyword": "interpretability",
+              "count": 175
             },
             {
-              "keyword": "safety",
-              "count": 100
+              "keyword": "mechanistic interpretability",
+              "count": 174
             },
             {
-              "keyword": "ai safety",
-              "count": 313
+              "keyword": "explainability",
+              "count": 26
             },
             {
-              "keyword": "jailbreak",
-              "count": 32
-            },
-            {
-              "keyword": "red teaming",
-              "count": 30
+              "keyword": "attribution",
+              "count": 9
             }
           ]
         },
         {
           "id": "WorldModels_Video",
           "label": "World Models / Video Generation",
-          "hits": 860,
+          "hits": 382,
           "keywords": [
             {
               "keyword": "world model",
-              "count": 135
+              "count": 69
             },
             {
               "keyword": "world models",
-              "count": 434
+              "count": 149
             },
             {
               "keyword": "video generation",
-              "count": 235
+              "count": 141
             },
             {
               "keyword": "video prediction",
-              "count": 9
+              "count": 3
             },
             {
               "keyword": "video",
-              "count": 9
+              "count": 4
             }
           ]
         },
         {
           "id": "Robotics_Embodied",
           "label": "Robotics / Embodied AI",
-          "hits": 799,
+          "hits": 367,
           "keywords": [
             {
               "keyword": "robotics",
-              "count": 115
+              "count": 58
             },
             {
               "keyword": "robot",
-              "count": 5
+              "count": 3
             },
             {
               "keyword": "robot learning",
-              "count": 229
+              "count": 112
             },
             {
               "keyword": "embodied ai",
-              "count": 164
+              "count": 76
             },
             {
               "keyword": "manipulation",
-              "count": 26
+              "count": 10
+            }
+          ]
+        },
+        {
+          "id": "Alignment_Safety",
+          "label": "Alignment / Safety",
+          "hits": 364,
+          "keywords": [
+            {
+              "keyword": "alignment",
+              "count": 56
+            },
+            {
+              "keyword": "safety",
+              "count": 38
+            },
+            {
+              "keyword": "ai safety",
+              "count": 110
+            },
+            {
+              "keyword": "jailbreak",
+              "count": 15
+            },
+            {
+              "keyword": "red teaming",
+              "count": 9
             }
           ]
         },
         {
           "id": "Reasoning_CoT",
           "label": "Reasoning / CoT / Test-Time Scaling",
-          "hits": 646,
+          "hits": 227,
           "keywords": [
             {
               "keyword": "reasoning",
-              "count": 302
+              "count": 103
             },
             {
               "keyword": "chain-of-thought",
-              "count": 94
+              "count": 34
             },
             {
               "keyword": "cot",
-              "count": 6
+              "count": 2
             },
             {
               "keyword": "test-time compute",
-              "count": 84
+              "count": 22
             },
             {
               "keyword": "test-time scaling",
-              "count": 146
-            }
-          ]
-        },
-        {
-          "id": "Privacy_Federated",
-          "label": "Privacy / Federated Learning",
-          "hits": 431,
-          "keywords": [
-            {
-              "keyword": "privacy",
-              "count": 100
-            },
-            {
-              "keyword": "differential privacy",
-              "count": 107
-            },
-            {
-              "keyword": "federated learning",
-              "count": 223
-            },
-            {
-              "keyword": "federated",
-              "count": 1
-            }
-          ]
-        },
-        {
-          "id": "TimeSeries_Forecasting",
-          "label": "Time Series / Dynamical Systems",
-          "hits": 395,
-          "keywords": [
-            {
-              "keyword": "time series",
-              "count": 105
-            },
-            {
-              "keyword": "time series forecasting",
-              "count": 181
-            },
-            {
-              "keyword": "forecasting",
-              "count": 28
-            },
-            {
-              "keyword": "dynamical systems",
-              "count": 81
-            }
-          ]
-        },
-        {
-          "id": "Graph_Learning",
-          "label": "Graph Learning",
-          "hits": 380,
-          "keywords": [
-            {
-              "keyword": "graph neural network",
-              "count": 59
-            },
-            {
-              "keyword": "graph neural networks",
-              "count": 298
-            },
-            {
-              "keyword": "gnn",
-              "count": 15
-            },
-            {
-              "keyword": "graph transformer",
-              "count": 8
+              "count": 61
             }
           ]
         },
         {
           "id": "3D_Spatial",
           "label": "3D / Spatial / Rendering",
-          "hits": 298,
+          "hits": 158,
           "keywords": [
             {
               "keyword": "3d",
-              "count": 21
+              "count": 11
             },
             {
               "keyword": "nerf",
@@ -8745,42 +8684,107 @@
             },
             {
               "keyword": "3d gaussian splatting",
-              "count": 125
+              "count": 60
             },
             {
               "keyword": "gaussian splatting",
-              "count": 50
+              "count": 25
             },
             {
               "keyword": "point cloud",
-              "count": 10
+              "count": 4
+            }
+          ]
+        },
+        {
+          "id": "Privacy_Federated",
+          "label": "Privacy / Federated Learning",
+          "hits": 134,
+          "keywords": [
+            {
+              "keyword": "privacy",
+              "count": 34
+            },
+            {
+              "keyword": "differential privacy",
+              "count": 37
+            },
+            {
+              "keyword": "federated learning",
+              "count": 63
+            }
+          ]
+        },
+        {
+          "id": "TimeSeries_Forecasting",
+          "label": "Time Series / Dynamical Systems",
+          "hits": 132,
+          "keywords": [
+            {
+              "keyword": "time series",
+              "count": 36
+            },
+            {
+              "keyword": "time series forecasting",
+              "count": 60
+            },
+            {
+              "keyword": "forecasting",
+              "count": 11
+            },
+            {
+              "keyword": "dynamical systems",
+              "count": 25
+            }
+          ]
+        },
+        {
+          "id": "Graph_Learning",
+          "label": "Graph Learning",
+          "hits": 125,
+          "keywords": [
+            {
+              "keyword": "graph neural network",
+              "count": 19
+            },
+            {
+              "keyword": "graph neural networks",
+              "count": 104
+            },
+            {
+              "keyword": "gnn",
+              "count": 1
+            },
+            {
+              "keyword": "graph transformer",
+              "count": 1
             }
           ]
         },
         {
           "id": "Scientific_ML",
           "label": "Scientific ML / AI4Science",
-          "hits": 167,
+          "hits": 51,
           "keywords": [
             {
               "keyword": "protein",
-              "count": 9
+              "count": 6
             },
             {
               "keyword": "ai for science",
-              "count": 130
+              "count": 35
             },
             {
               "keyword": "physics-informed",
-              "count": 2
+              "count": 1
             },
             {
               "keyword": "pde",
-              "count": 19
+              "count": 5
             },
             {
-              "keyword": "climate",
-              "count": 1
+              "keyword": "materials science",
+              "count": 4
             }
           ]
         }
@@ -8788,99 +8792,99 @@
       "comparison": [
         {
           "label": "Agents / Tool Use",
-          "currentRate": 5.58,
+          "currentRate": 5.8,
           "baselineRate": 2.84,
-          "delta": 2.74
+          "delta": 2.96
         },
         {
           "label": "World Models / Video Generation",
-          "currentRate": 2.61,
-          "baselineRate": 1.94,
-          "delta": 0.67
-        },
-        {
-          "label": "Interpretability",
           "currentRate": 3.51,
-          "baselineRate": 3.16,
-          "delta": 0.36
+          "baselineRate": 1.94,
+          "delta": 1.57
         },
         {
           "label": "Robotics / Embodied AI",
-          "currentRate": 2.42,
+          "currentRate": 3.37,
           "baselineRate": 2.24,
-          "delta": 0.18
+          "delta": 1.13
+        },
+        {
+          "label": "Interpretability",
+          "currentRate": 3.53,
+          "baselineRate": 3.16,
+          "delta": 0.38
+        },
+        {
+          "label": "Efficient Training & Inference",
+          "currentRate": 4.62,
+          "baselineRate": 4.54,
+          "delta": 0.08
+        },
+        {
+          "label": "Multimodal / Vision-Language",
+          "currentRate": 3.86,
+          "baselineRate": 3.79,
+          "delta": 0.07
+        },
+        {
+          "label": "3D / Spatial / Rendering",
+          "currentRate": 1.45,
+          "baselineRate": 1.49,
+          "delta": -0.04
         },
         {
           "label": "Time Series / Dynamical Systems",
-          "currentRate": 1.2,
+          "currentRate": 1.21,
           "baselineRate": 1.27,
-          "delta": -0.07
+          "delta": -0.06
         },
         {
           "label": "Graph Learning",
           "currentRate": 1.15,
           "baselineRate": 1.33,
-          "delta": -0.17
-        },
-        {
-          "label": "Scientific ML / AI4Science",
-          "currentRate": 0.51,
-          "baselineRate": 0.69,
           "delta": -0.18
         },
         {
-          "label": "Multimodal / Vision-Language",
-          "currentRate": 3.45,
-          "baselineRate": 3.79,
-          "delta": -0.34
-        },
-        {
-          "label": "Efficient Training & Inference",
-          "currentRate": 4.16,
-          "baselineRate": 4.54,
-          "delta": -0.37
+          "label": "Scientific ML / AI4Science",
+          "currentRate": 0.47,
+          "baselineRate": 0.69,
+          "delta": -0.22
         },
         {
           "label": "Privacy / Federated Learning",
-          "currentRate": 1.31,
+          "currentRate": 1.23,
           "baselineRate": 1.72,
-          "delta": -0.41
-        },
-        {
-          "label": "3D / Spatial / Rendering",
-          "currentRate": 0.9,
-          "baselineRate": 1.49,
-          "delta": -0.59
+          "delta": -0.49
         },
         {
           "label": "Alignment / Safety",
-          "currentRate": 3.14,
+          "currentRate": 3.35,
           "baselineRate": 4.57,
-          "delta": -1.44
-        },
-        {
-          "label": "Reasoning / CoT / Test-Time Scaling",
-          "currentRate": 1.96,
-          "baselineRate": 4.07,
-          "delta": -2.11
+          "delta": -1.23
         },
         {
           "label": "Diffusion & Flow Models",
-          "currentRate": 4.74,
+          "currentRate": 6.29,
           "baselineRate": 7.64,
-          "delta": -2.9
+          "delta": -1.35
+        },
+        {
+          "label": "Reasoning / CoT / Test-Time Scaling",
+          "currentRate": 2.09,
+          "baselineRate": 4.07,
+          "delta": -1.98
         },
         {
           "label": "Reinforcement Learning & RLHF",
-          "currentRate": 6.58,
+          "currentRate": 7.82,
           "baselineRate": 10.31,
-          "delta": -3.73
+          "delta": -2.49
         },
         {
           "label": "LLM (General)",
-          "currentRate": 12.45,
+          "currentRate": 12.72,
           "baselineRate": 18.63,
-          "delta": -6.18
+          "delta": -5.92
         }
       ],
       "charts": {
@@ -8917,9 +8921,9 @@
       {
         "year": "2027",
         "label": "ICLR 2027",
-        "phase": "pre_decision",
-        "population": "active submissions",
-        "paperCount": 32951
+        "phase": "accepted_papers",
+        "population": "accepted papers",
+        "paperCount": 10876
       }
     ],
     "series": [
@@ -8931,9 +8935,9 @@
           "2024": 14.87,
           "2025": 18.2,
           "2026": 18.63,
-          "2027": 12.45
+          "2027": 12.72
         },
-        "delta": 3.76
+        "delta": -2.15
       },
       {
         "id": "Reinforcement_Learning",
@@ -8943,9 +8947,9 @@
           "2024": 8.23,
           "2025": 7.13,
           "2026": 10.31,
-          "2027": 6.58
+          "2027": 7.82
         },
-        "delta": 2.08
+        "delta": -0.41
       },
       {
         "id": "Diffusion_Flow",
@@ -8955,69 +8959,9 @@
           "2024": 7.21,
           "2025": 8.24,
           "2026": 7.64,
-          "2027": 4.74
+          "2027": 6.29
         },
-        "delta": 0.43
-      },
-      {
-        "id": "Alignment_Safety",
-        "label": "Alignment / Safety",
-        "styleIndex": 2,
-        "rates": {
-          "2024": 5.44,
-          "2025": 5.51,
-          "2026": 4.57,
-          "2027": 3.14
-        },
-        "delta": -0.87
-      },
-      {
-        "id": "Efficient_Inference",
-        "label": "Efficient Training & Inference",
-        "styleIndex": 4,
-        "rates": {
-          "2024": 4.38,
-          "2025": 4.37,
-          "2026": 4.54,
-          "2027": 4.16
-        },
-        "delta": 0.16
-      },
-      {
-        "id": "Reasoning_CoT",
-        "label": "Reasoning / CoT / Test-Time Scaling",
-        "styleIndex": 10,
-        "rates": {
-          "2024": 0.88,
-          "2025": 1.67,
-          "2026": 4.07,
-          "2027": 1.96
-        },
-        "delta": 3.19
-      },
-      {
-        "id": "Multimodal_VLM",
-        "label": "Multimodal / Vision-Language",
-        "styleIndex": 8,
-        "rates": {
-          "2024": 1.9,
-          "2025": 3.0,
-          "2026": 3.79,
-          "2027": 3.45
-        },
-        "delta": 1.89
-      },
-      {
-        "id": "Interpretability",
-        "label": "Interpretability",
-        "styleIndex": 6,
-        "rates": {
-          "2024": 2.61,
-          "2025": 3.43,
-          "2026": 3.16,
-          "2027": 3.51
-        },
-        "delta": 0.55
+        "delta": -0.92
       },
       {
         "id": "Agents_ToolUse",
@@ -9027,21 +8971,45 @@
           "2024": 0.66,
           "2025": 1.65,
           "2026": 2.84,
-          "2027": 5.58
+          "2027": 5.8
         },
-        "delta": 2.18
+        "delta": 5.14
       },
       {
-        "id": "Robotics_Embodied",
-        "label": "Robotics / Embodied AI",
-        "styleIndex": 12,
+        "id": "Efficient_Inference",
+        "label": "Efficient Training & Inference",
+        "styleIndex": 4,
         "rates": {
-          "2024": 1.95,
-          "2025": 1.51,
-          "2026": 2.24,
-          "2027": 2.42
+          "2024": 4.38,
+          "2025": 4.37,
+          "2026": 4.54,
+          "2027": 4.62
         },
-        "delta": 0.29
+        "delta": 0.24
+      },
+      {
+        "id": "Multimodal_VLM",
+        "label": "Multimodal / Vision-Language",
+        "styleIndex": 8,
+        "rates": {
+          "2024": 1.9,
+          "2025": 3.0,
+          "2026": 3.79,
+          "2027": 3.86
+        },
+        "delta": 1.96
+      },
+      {
+        "id": "Interpretability",
+        "label": "Interpretability",
+        "styleIndex": 6,
+        "rates": {
+          "2024": 2.61,
+          "2025": 3.43,
+          "2026": 3.16,
+          "2027": 3.53
+        },
+        "delta": 0.92
       },
       {
         "id": "WorldModels_Video",
@@ -9051,21 +9019,45 @@
           "2024": 1.02,
           "2025": 1.3,
           "2026": 1.94,
-          "2027": 2.61
+          "2027": 3.51
         },
-        "delta": 0.92
+        "delta": 2.49
       },
       {
-        "id": "Privacy_Federated",
-        "label": "Privacy / Federated Learning",
-        "styleIndex": 9,
+        "id": "Robotics_Embodied",
+        "label": "Robotics / Embodied AI",
+        "styleIndex": 12,
         "rates": {
-          "2024": 2.88,
-          "2025": 2.05,
-          "2026": 1.72,
-          "2027": 1.31
+          "2024": 1.95,
+          "2025": 1.51,
+          "2026": 2.24,
+          "2027": 3.37
         },
-        "delta": -1.16
+        "delta": 1.42
+      },
+      {
+        "id": "Alignment_Safety",
+        "label": "Alignment / Safety",
+        "styleIndex": 2,
+        "rates": {
+          "2024": 5.44,
+          "2025": 5.51,
+          "2026": 4.57,
+          "2027": 3.35
+        },
+        "delta": -2.09
+      },
+      {
+        "id": "Reasoning_CoT",
+        "label": "Reasoning / CoT / Test-Time Scaling",
+        "styleIndex": 10,
+        "rates": {
+          "2024": 0.88,
+          "2025": 1.67,
+          "2026": 4.07,
+          "2027": 2.09
+        },
+        "delta": 1.21
       },
       {
         "id": "3D_Spatial",
@@ -9075,9 +9067,33 @@
           "2024": 1.77,
           "2025": 1.92,
           "2026": 1.49,
-          "2027": 0.9
+          "2027": 1.45
         },
-        "delta": -0.28
+        "delta": -0.32
+      },
+      {
+        "id": "Privacy_Federated",
+        "label": "Privacy / Federated Learning",
+        "styleIndex": 9,
+        "rates": {
+          "2024": 2.88,
+          "2025": 2.05,
+          "2026": 1.72,
+          "2027": 1.23
+        },
+        "delta": -1.65
+      },
+      {
+        "id": "TimeSeries_Forecasting",
+        "label": "Time Series / Dynamical Systems",
+        "styleIndex": 14,
+        "rates": {
+          "2024": 1.55,
+          "2025": 1.22,
+          "2026": 1.27,
+          "2027": 1.21
+        },
+        "delta": -0.34
       },
       {
         "id": "Graph_Learning",
@@ -9089,19 +9105,7 @@
           "2026": 1.33,
           "2027": 1.15
         },
-        "delta": -2.25
-      },
-      {
-        "id": "TimeSeries_Forecasting",
-        "label": "Time Series / Dynamical Systems",
-        "styleIndex": 14,
-        "rates": {
-          "2024": 1.55,
-          "2025": 1.22,
-          "2026": 1.27,
-          "2027": 1.2
-        },
-        "delta": -0.28
+        "delta": -2.43
       },
       {
         "id": "Scientific_ML",
@@ -9111,36 +9115,12 @@
           "2024": 0.44,
           "2025": 0.51,
           "2026": 0.69,
-          "2027": 0.51
+          "2027": 0.47
         },
-        "delta": 0.25
+        "delta": 0.03
       }
     ],
     "risers": [
-      {
-        "id": "LLM_General",
-        "label": "LLM (General)",
-        "styleIndex": 7,
-        "rates": {
-          "2024": 14.87,
-          "2025": 18.2,
-          "2026": 18.63,
-          "2027": 12.45
-        },
-        "delta": 3.76
-      },
-      {
-        "id": "Reasoning_CoT",
-        "label": "Reasoning / CoT / Test-Time Scaling",
-        "styleIndex": 10,
-        "rates": {
-          "2024": 0.88,
-          "2025": 1.67,
-          "2026": 4.07,
-          "2027": 1.96
-        },
-        "delta": 3.19
-      },
       {
         "id": "Agents_ToolUse",
         "label": "Agents / Tool Use",
@@ -9149,21 +9129,21 @@
           "2024": 0.66,
           "2025": 1.65,
           "2026": 2.84,
-          "2027": 5.58
+          "2027": 5.8
         },
-        "delta": 2.18
+        "delta": 5.14
       },
       {
-        "id": "Reinforcement_Learning",
-        "label": "Reinforcement Learning & RLHF",
-        "styleIndex": 11,
+        "id": "WorldModels_Video",
+        "label": "World Models / Video Generation",
+        "styleIndex": 15,
         "rates": {
-          "2024": 8.23,
-          "2025": 7.13,
-          "2026": 10.31,
-          "2027": 6.58
+          "2024": 1.02,
+          "2025": 1.3,
+          "2026": 1.94,
+          "2027": 3.51
         },
-        "delta": 2.08
+        "delta": 2.49
       },
       {
         "id": "Multimodal_VLM",
@@ -9173,9 +9153,33 @@
           "2024": 1.9,
           "2025": 3.0,
           "2026": 3.79,
-          "2027": 3.45
+          "2027": 3.86
         },
-        "delta": 1.89
+        "delta": 1.96
+      },
+      {
+        "id": "Robotics_Embodied",
+        "label": "Robotics / Embodied AI",
+        "styleIndex": 12,
+        "rates": {
+          "2024": 1.95,
+          "2025": 1.51,
+          "2026": 2.24,
+          "2027": 3.37
+        },
+        "delta": 1.42
+      },
+      {
+        "id": "Reasoning_CoT",
+        "label": "Reasoning / CoT / Test-Time Scaling",
+        "styleIndex": 10,
+        "rates": {
+          "2024": 0.88,
+          "2025": 1.67,
+          "2026": 4.07,
+          "2027": 2.09
+        },
+        "delta": 1.21
       }
     ],
     "fallers": [
@@ -9189,19 +9193,19 @@
           "2026": 1.33,
           "2027": 1.15
         },
-        "delta": -2.25
+        "delta": -2.43
       },
       {
-        "id": "Privacy_Federated",
-        "label": "Privacy / Federated Learning",
-        "styleIndex": 9,
+        "id": "LLM_General",
+        "label": "LLM (General)",
+        "styleIndex": 7,
         "rates": {
-          "2024": 2.88,
-          "2025": 2.05,
-          "2026": 1.72,
-          "2027": 1.31
+          "2024": 14.87,
+          "2025": 18.2,
+          "2026": 18.63,
+          "2027": 12.72
         },
-        "delta": -1.16
+        "delta": -2.15
       },
       {
         "id": "Alignment_Safety",
@@ -9211,39 +9215,39 @@
           "2024": 5.44,
           "2025": 5.51,
           "2026": 4.57,
-          "2027": 3.14
+          "2027": 3.35
         },
-        "delta": -0.87
+        "delta": -2.09
       },
       {
-        "id": "TimeSeries_Forecasting",
-        "label": "Time Series / Dynamical Systems",
-        "styleIndex": 14,
+        "id": "Privacy_Federated",
+        "label": "Privacy / Federated Learning",
+        "styleIndex": 9,
         "rates": {
-          "2024": 1.55,
-          "2025": 1.22,
-          "2026": 1.27,
-          "2027": 1.2
+          "2024": 2.88,
+          "2025": 2.05,
+          "2026": 1.72,
+          "2027": 1.23
         },
-        "delta": -0.28
+        "delta": -1.65
       },
       {
-        "id": "3D_Spatial",
-        "label": "3D / Spatial / Rendering",
-        "styleIndex": 0,
+        "id": "Diffusion_Flow",
+        "label": "Diffusion & Flow Models",
+        "styleIndex": 3,
         "rates": {
-          "2024": 1.77,
-          "2025": 1.92,
-          "2026": 1.49,
-          "2027": 0.9
+          "2024": 7.21,
+          "2025": 8.24,
+          "2026": 7.64,
+          "2027": 6.29
         },
-        "delta": -0.28
+        "delta": -0.92
       }
     ],
-    "caveat": "Rankings use the 2024–2026 accepted-paper datasets. ICLR 2027 shows active submissions separately.",
+    "caveat": "Keyword hits per 100 accepted papers in each edition.",
     "changeYears": [
       2024,
-      2026
+      2027
     ]
   }
 }

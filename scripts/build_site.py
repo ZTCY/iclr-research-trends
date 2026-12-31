@@ -82,7 +82,7 @@ def build_global_trends(years: dict) -> dict:
                 "label": label,
                 "styleIndex": style_index,
                 "rates": rates,
-                "delta": round(rates["2026"] - rates["2024"], 2),
+                "delta": round(rates[year_order[-1]] - rates[year_order[0]], 2),
             }
         )
 
@@ -98,15 +98,38 @@ def build_global_trends(years: dict) -> dict:
             }
             for year in year_order
         ],
-        "series": sorted(series, key=lambda item: item["rates"]["2026"], reverse=True),
+        "series": sorted(series, key=lambda item: item["rates"][year_order[-1]], reverse=True),
         "risers": [item for item in movers if item["delta"] > 0][:5],
         "fallers": [item for item in reversed(movers) if item["delta"] < 0][:5],
-        "caveat": (
-            "Rankings use the 2024–2026 accepted-paper datasets. ICLR 2027 "
-            f"shows {years['2027']['population']} separately."
-        ),
-        "changeYears": [2024, 2026],
+        "caveat": "Keyword hits per 100 accepted papers in each edition.",
+        "changeYears": [int(year_order[0]), int(year_order[-1])],
     }
+
+
+def build_readme_chart(years: dict) -> None:
+    """Plot the actual analysis sample for each edition."""
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+
+    fig = plt.figure(figsize=(12, 3.25), facecolor="#112639")
+    fig.text(.05, .79, "OPENREVIEW   /   2024–2027", color="#92e0ed", weight="bold", fontsize=11)
+    fig.text(.05, .51, "ICLR Research Trends", color="white", weight="bold", fontsize=28)
+    fig.text(.05, .34, "Author keywords and themes in accepted papers", color="#cfdee8", fontsize=13)
+    fig.text(.05, .13, "Explore the dashboard  →", color="#92e0ed", weight="bold", fontsize=12)
+    fig.text(.59, .79, "ACCEPTED PAPERS IN SAMPLE", color="#cfdee8", weight="bold", fontsize=10)
+    ax = fig.add_axes([.59, .12, .35, .59], frameon=False)
+    counts = [entry["paperCount"] for entry in years.values()]
+    ax.barh(list(years), counts, height=.50, color=["#5293af"] * (len(years) - 1) + ["#92e0ed"])
+    ax.set_xlim(0, max(counts) * 1.35)
+    ax.invert_yaxis()
+    ax.set_axis_off()
+    for i, (year, count) in enumerate(zip(years, counts)):
+        ax.text(-.03, i, year, transform=ax.get_yaxis_transform(), ha="right", va="center", color="white", fontsize=11)
+        ax.annotate(f"{count:,}", (count, i), xytext=(7, 0), textcoords="offset points",
+                    va="center", color="white", fontsize=11, weight="bold")
+    fig.savefig(ROOT / "docs" / "readme-hero.png", dpi=150)
+    plt.close(fig)
 
 
 def main() -> None:
@@ -138,13 +161,16 @@ def main() -> None:
     comparison_2027 = read_csv(DATA_DIR / "iclr2027_vs_iclr2026_groups.csv")
     if (
         groups_2027["total_papers"] != meta_2027["analysis_rows"]
+        or meta_2027["analysis_phase"] != "accepted_papers"
+        or meta_2027["status_counts"].get("Accept") != meta_2027["analysis_rows"]
+        or sum(int(row["count"]) for row in areas_2027) != meta_2027["analysis_rows"]
         or sum(meta_2027["status_counts"].values()) != meta_2027["snapshot_rows"]
     ):
         raise ValueError("ICLR 2027 aggregates and snapshot metadata disagree")
 
     report = {
         "title": "ICLR Research Trends",
-        "subtitle": "Accepted-paper and public submission topic analysis across ICLR 2024–2027.",
+        "subtitle": "Research topics in accepted papers at ICLR 2024–2027.",
         "sourceRepository": "https://github.com/ZTCY/iclr-research-trends",
         "years": {
             "2024": {
@@ -372,6 +398,7 @@ def main() -> None:
         json.dumps(report, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
+    build_readme_chart(report["years"])
     print(f"Built {REPORT_PATH.relative_to(ROOT)}")
 
 

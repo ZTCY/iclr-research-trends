@@ -62,13 +62,13 @@ function showView(name) {
 function render2027(year) {
   const phase = document.querySelector("#phase-2027");
   phase.innerHTML = `
-    <span class="phase-label">ANALYSIS POPULATION</span>
-    <strong>${escapeHtml(year.population)}</strong>
+    <span class="phase-label">OPENREVIEW DECISIONS</span>
+    <strong>${numberFormat.format(year.paperCount)} accepted papers</strong>
     <p>${sourceDetails(year)}. ${escapeHtml(year.description)}</p>`;
 
   document.querySelector("#metrics-2027").innerHTML = [
     metric("Public records", numberFormat.format(year.publicRecords)),
-    metric("Analysis population", numberFormat.format(year.paperCount)),
+    metric("Accepted papers", numberFormat.format(year.paperCount)),
     metric("Primary areas", year.areas.length),
     metric("Themes tracked", year.groups.length),
   ].join("");
@@ -80,9 +80,7 @@ function render2027(year) {
   document.querySelector("#areas-2027").innerHTML = tableRows(year.areas.slice(0, 12), "count", "Area", "pct");
   document.querySelector("#keywords-2027").innerHTML = tableRows(year.keywords.slice(0, 25), "count", "Keyword", "pct");
   document.querySelector("#comparison-title-2027").textContent = `2027 ${year.population} vs. 2026 accepted papers`;
-  document.querySelector("#comparison-note-2027").textContent = year.phase === "pre_decision"
-    ? "Different populations. Keyword hits per 100 papers in each population."
-    : "Keyword hits per 100 accepted papers in each source.";
+  document.querySelector("#comparison-note-2027").textContent = "Keyword hits per 100 accepted papers in each source.";
   document.querySelector("#comparison-2027").innerHTML = `
     <thead><tr><th>Theme</th><th class="number">2027</th><th class="number">2026</th><th class="number">2027 − 2026</th></tr></thead>
     <tbody>${year.comparison.map((row) => `
@@ -246,8 +244,7 @@ function renderGlobalTrends(data) {
     const values = data.years.map((year) => item.rates[year.year]);
     const points = trajectories[index];
     return `<g class="trend-series" id="trend-line-${index}" role="button" tabindex="0" aria-label="${escapeHtml(item.label)}" aria-pressed="false">
-      <polyline points="${points.slice(0, -1).map((point) => point.join(",")).join(" ")}" fill="none" stroke="${color}" stroke-width="3" stroke-linecap="round" />
-      <polyline points="${points.slice(-2).map((point) => point.join(",")).join(" ")}" fill="none" stroke="${color}" stroke-width="3" stroke-dasharray="5 5" />
+      <polyline points="${points.map((point) => point.join(",")).join(" ")}" fill="none" stroke="${color}" stroke-width="3" stroke-linecap="round" />
       ${points.map(([x, y], yearIndex) => {
         const position = marker === "circle" ? `cx="${x}" cy="${y}" r="5"` : `x="${x - 4}" y="${y - 4}" width="8" height="8"`;
         return `<${marker} data-point ${position} fill="${color}" stroke="var(--surface)" stroke-width="1.5"><title>${escapeHtml(item.label)} · ${data.years[yearIndex].year} · ${pctFormat.format(values[yearIndex])} hits per 100 papers</title></${marker}>`;
